@@ -1,0 +1,65 @@
+upload_name,clean_name,category,doc_id,kind,amends,status,note
+269_2015_reff2020.pdf,IS-269-2015.pdf,cement,std:IS-269-2015,standard,,use,no text layer (D-41)
+269a1.pdf,IS-269-2015-A1.pdf,cement,amd:IS-269-2015:A1,amendment,std:IS-269-2015,use,
+455_2015_amd1_reff2020.pdf,IS-455-2015.pdf,cement,std:IS-455-2015,standard,,use,no text layer (D-41)
+455a1.pdf,IS-455-2015-A1.pdf,cement,amd:IS-455-2015:A1,amendment,std:IS-455-2015,use,
+455a2.pdf,IS-455-2015-A2.pdf,cement,amd:IS-455-2015:A2,amendment,std:IS-455-2015,use,
+1489_1_2015_amd1_reff2020.pdf,IS-1489-1-2015.pdf,cement,std:IS-1489-1-2015,standard,,use,
+1489_2_2015_reff2020.pdf,IS-1489-2-2015.pdf,cement,std:IS-1489-2-2015,standard,,use,partial text layer (D-41)
+8042_2015_reff2020.pdf,IS-8042-2015.pdf,cement,std:IS-8042-2015,standard,,use,
+8042a1.pdf,IS-8042-2015-A1.pdf,cement,amd:IS-8042-2015:A1,amendment,std:IS-8042-2015,use,
+8042a1 (1).pdf,,cement,,amendment,,skip,duplicate of 8042a1.pdf
+12330.pdf,IS-12330-1988.pdf,cement,std:IS-12330-1988,standard,,use,
+16415_2015_reff2020.pdf,IS-16415-2015.pdf,cement,std:IS-16415-2015,standard,,use,no text layer (D-41)
+16415a1.pdf,IS-16415-2015-A1.pdf,cement,amd:IS-16415-2015:A1,amendment,std:IS-16415-2015,use,
+18189_2023.pdf,IS-18189-2023.pdf,cement,std:IS-18189-2023,standard,,use,
+4031_3.pdf,IS-4031-3-1988.pdf,cement,std:IS-4031-3-1988,test_method,,use,
+4031_3a1.pdf,IS-4031-3-1988-A1.pdf,cement,amd:IS-4031-3-1988:A1,amendment,std:IS-4031-3-1988,use,
+4031_3a2.pdf,IS-4031-3-1988-A2.pdf,cement,amd:IS-4031-3-1988:A2,amendment,std:IS-4031-3-1988,use,
+4031_4.pdf,IS-4031-4-1988.pdf,cement,std:IS-4031-4-1988,test_method,,use,
+4031_4a2.pdf,IS-4031-4-1988-A2.pdf,cement,amd:IS-4031-4-1988:A2,amendment,std:IS-4031-4-1988,use,A1 not supplied
+4031_5.pdf,IS-4031-5-1988.pdf,cement,std:IS-4031-5-1988,test_method,,use,
+4031_5a1.pdf,IS-4031-5-1988-A1.pdf,cement,amd:IS-4031-5-1988:A1,amendment,std:IS-4031-5-1988,use,
+4031_5a2.pdf,IS-4031-5-1988-A2.pdf,cement,amd:IS-4031-5-1988:A2,amendment,std:IS-4031-5-1988,use,
+4031_6.pdf,IS-4031-6-1988.pdf,cement,std:IS-4031-6-1988,test_method,,use,
+COMPENDIUM-OF-CEMENT-STANDARDS.pdf,BIS-Cement-Compendium-2025.pdf,cement,ref:BIS-Cement-Compendium-2025,compendium,,use,fallback source for D-41
+459bb1ad-1786.pdf,IS-1786-2008.pdf,steel,std:IS-1786-2008,standard,,use,reaffirmed 2013/2018 reprint
+59fa2632-1786.pdf,,steel,,standard,,skip,older scan of IS 1786
+1786a2.pdf,IS-1786-2008-A2.pdf,steel,amd:IS-1786-2008:A2,amendment,std:IS-1786-2008,use,A1 not supplied
+1786a3.pdf,IS-1786-2008-A3.pdf,steel,amd:IS-1786-2008:A3,amendment,std:IS-1786-2008,use,
+1786a4.pdf,IS-1786-2008-A4.pdf,steel,amd:IS-1786-2008:A4,amendment,std:IS-1786-2008,use,
+PM-IS-1786-JULY-2020-Revised-4.pdf,BIS-PM-IS-1786-Rev4-2020.pdf,steel,ref:BIS-PM-IS-1786-Rev4,manual,,use,
+IS-1786-Product-Manual-Revision-2-.pdf,BIS-PM-IS-1786-Rev2-2019.pdf,_out_of_scope,,manual,,skip,superseded by Rev 4
+2062_2011_reff2021.pdf,IS-2062-2011.pdf,steel,std:IS-2062-2011,standard,,use,superseded by IS 2062 (Part 1):2025 (D-42)
+2062_1_2025.pdf,IS-2062-1-2025.pdf,steel,std:IS-2062-1-2025,standard,,use,
+432_1_2026.pdf,IS-432-1-2026.pdf,steel,std:IS-432-1-2026,standard,,use,supersedes IS 432 (Part 1):1982 (D-42)
+SO-No-191(E) (1).pdf,SO-191E-2003-Cement-QCO.pdf,law,reg:SO-191E-2003,order,,use,scan without text layer
+Steel-Steel-Product-QCO-2024.pdf,SO-574E-2024-Steel-QCO.pdf,law,reg:SO-574E-2024,order,,use,superseded by S.O. 3716(E)
+Steel-and-Steel-Products-QCO-2024.pdf,SO-3716E-2024-Steel-QCO.pdf,law,reg:SO-3716E-2024,order,,use,
+Steel and Steel Products (Quality Control) Amendment Order 2025-1.pdf,SO-5134E-2025-Steel-QCO-Amendment.pdf,law,reg:SO-5134E-2025,order,reg:SO-3716E-2024,use,
+Steel and Steel Products (Quality Control) Amendment Order 2026.pdf,SO-3300E-2026-Steel-QCO-Amendment.pdf,law,reg:SO-3300E-2026,order,reg:SO-3716E-2024,use,
+Mandatory-Hallmarking-Order-15.01.2020.pdf,SO-205E-2020-Hallmarking-Order.pdf,law,reg:SO-205E-2020,order,,use,
+277799.pdf,SO-5997E-2026-Hallmarking-Order-Amendment-4.pdf,law,reg:SO-5997E-2026,order,reg:SO-205E-2020,use,district list
+BIS-Act-2016.pdf,BIS-Act-2016.pdf,law,law:BIS-Act-2016,act,,use,
+BIS-Rules-2018_amendments_Sep_15102020.pdf,BIS-Rules-2018.pdf,law,law:BIS-Rules-2018,rules,,use,consolidated to Sep 2020; Rule 49 compensation
+BIS-HM-Amdt-Regulations-2021-Gazette.pdf,BIS-HM-Regulations-Amendment-2021.pdf,law,law:BIS-HM-Regs-2018:A2021,regulations,law:BIS-HM-Regs-2018,use,principal 2018 regulations not supplied
+BIS-HM-Amendment-Regulations-2022-1.pdf,BIS-HM-Regulations-Amendment-2022.pdf,law,law:BIS-HM-Regs-2018:A2022,regulations,law:BIS-HM-Regs-2018,use,fee schedule superseded by 2026
+Gazette-Notification-of-Hallmarking-Published.pdf,BIS-HM-Regulations-Amendment-2026.pdf,law,law:BIS-HM-Regs-2018:A2026,regulations,law:BIS-HM-Regs-2018,use,current fee schedule
+1417.pdf,IS-1417-2016.pdf,gold,std:IS-1417-2016,standard,,use,
+1417a1.pdf,IS-1417-2016-A1.pdf,gold,amd:IS-1417-2016:A1,amendment,std:IS-1417-2016,use,
+1417_amd2.pdf,IS-1417-2016-A2.pdf,gold,amd:IS-1417-2016:A2,amendment,std:IS-1417-2016,use,adds 9K
+1417_amd3.pdf,IS-1417-2016-A3.pdf,gold,amd:IS-1417-2016:A3,amendment,std:IS-1417-2016,use,
+implemetationofHUID_tgWc_2021-06-21.pdf,BIS-HUID-Circular-2021.pdf,gold,ref:BIS-HUID-Circular-2021,guidance,,use,
+brief-on-Hallmarking.pdf,BIS-Hallmarking-Brief-2026-10.pdf,gold,ref:BIS-Hallmarking-Brief-2026,guidance,,use,district count stale (392); Gazette says 398
+Guidelines-on-Testing-of-old-gold-lying-with-the-consumers-from-BIS-recognized-AHC-revised.pdf,BIS-Old-Gold-Testing-Guidelines.pdf,gold,ref:BIS-Old-Gold-Testing,guidance,,use,D-43
+Expression_of_Interst_from_BIS_Licensed_Jewellers_and_Refiners.pdf,BIS-GMS-EOI.pdf,_out_of_scope,,guidance,,skip,D-43
+GuidelinesForAHCs.pdf,BIS-AHC-Guidelines-2026.pdf,_out_of_scope,,guidance,,skip,D-43
+Guidelines_for_Refinery_or_Mint_08102018.pdf,BIS-Refinery-Mint-Guidelines-2018.pdf,_out_of_scope,,guidance,,skip,D-43
+Hm_Manual.pdf,BIS-AHC-Quality-Manual.pdf,_out_of_scope,,manual,,skip,D-43
+List-of-AH-Centres-qualifying-as-CPTC-under-GMS-.pdf,BIS-GMS-CPTC-AHC-List.pdf,_out_of_scope,,list,,skip,D-43
+List-of-BIS-Licensed-Gold-Refineries-2024.pdf,BIS-Gold-Refineries-2024.pdf,_out_of_scope,,list,,skip,D-43
+List_Jewellers_CPTC_GMS.pdf,BIS-GMS-CPTC-Jeweller-List.pdf,_out_of_scope,,list,,skip,D-43
+Policy_Qualifying_BIS_Licensed_Jewellers_Refiners_CPTC.pdf,BIS-GMS-CPTC-Policy-Jewellers.pdf,_out_of_scope,,guidance,,skip,D-43
+Revised_Policy_BIS_Recognized_AH_Centres_CPTC_under_GMS_MoF.pdf,BIS-GMS-CPTC-Policy-AHC.pdf,_out_of_scope,,guidance,,skip,D-43
+RevisedSTI_GoldCoin-bullion.pdf,BIS-STI-Gold-Coin-Bullion-2017.pdf,_out_of_scope,,guidance,,skip,D-43
+step_by_step_procedure.pdf,BIS-Jeweller-Registration-Steps.pdf,_out_of_scope,,guidance,,skip,D-43

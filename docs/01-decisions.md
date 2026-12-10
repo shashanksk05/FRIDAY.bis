@@ -277,6 +277,11 @@ Context: `docs/07-dataset-plan.md` (inventory, gaps, step plan).
 ### D-54 Parts and test methods — Decided: **summary + each requirement + each clause; test methods as plain summary + key facts** ★
 - Parts follow the setup that scored 96%/100% (D-11). Test-method standards (IS 4031 Parts 3–6) get a plain "how it's tested" summary and key numbers as rows, linked from each limit that uses them.
 
+### D-55 Web pages replaced by official PDFs; watermark stripped — Decided: owner supplied the PDFs (answer "take")
+- The owner could not find the five web pages (D-45). Claude proposed official documents covering the same consumer facts; the owner uploaded them: BIS Rules 2018 (Rule 49 compensation), Hallmarking Regulation amendments 2021, 2022 and 2026 (alteration rule, current fees), and the BIS *Brief on Hallmarking* (Oct 2026). D-45 is superseded.
+- Where sources disagree, the Gazette wins over the Brief (e.g. 398 districts in S.O. 5997(E) vs 392 in the Brief). Claims found only in the Brief (Kundan/Polki/Jadau exemption) are flagged, not stated as law.
+- **Privacy:** BIS standard PDFs carry a per-download watermark with the downloader's name, email and IP. Text extraction strips it, and it must never appear in committed files, citations or answers.
+
 ---
 
 ## Still to decide (ask the owner)

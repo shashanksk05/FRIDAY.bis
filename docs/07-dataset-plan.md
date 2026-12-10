@@ -40,9 +40,19 @@ Second upload (same day) closed most gaps:
 | 5 | IS 1786 amendments | **A2 (2013), A3 (2017), A4 (2019) received; A1 still missing.** A3 replaces clause 1.1, the chemistry table and Tables 3 and 4 outright (adds Fe 415S/500S/650/700, TS/YS ratios, max yield for S grades), so most of A1 is superseded. A new IS 1786 copy (reaffirmed 2013/2018 reprint) replaces the first one. Product Manual **Rev 4 (Jul 2020)** received in the third upload; it replaces Rev 2 (counts 4 amendments, sizes to 50 mm, same 3 m marking rule) |
 | 6 | BIS Act, 2016 | **Received** (17 pages, clean text) |
 | 7 | IS 4031 (Part 4) Amendment 1 | Optional, still missing |
-| 8 | Web pages printed to PDF (D-45) | **Not yet received**: hallmarking FAQ, hallmarking consumer protection, enforcement/complaints, BIS apps (BIS Care), Scheme-I list |
+| 8 | Web pages printed to PDF (D-45) | **Replaced by official PDFs (D-55)**, fourth upload: BIS Rules 2018 (Rule 49 compensation: 2× the purity shortfall plus testing charges), Hallmarking Regulation amendments 2021 (alteration up to 50% of weight or 2 g, whichever is lower), 2022 and 2026 (fee Rs 75 per article, minimum Rs 200), Brief on Hallmarking (Oct 2026) |
+| 9 | Principal BIS (Hallmarking) Regulations 2018 | Missing; only its amendments are in. Optional, since the amendments carry the consumer-facing rules |
+| 10 | BIS Care app page | Missing; optional (⌘P → Save as PDF from bis.gov.in) |
 
 Steel QCO entries are 151 (D-51 said 145, from the superseded order).
+
+Other points from the fourth upload:
+- IS 1417 has 8 grades: **24KF (999) is for bullion and coins only**; jewellery uses 7 (24KS 995, 23K 958, 22K 916, 20K 833, 18K 750, 14K 585, 9K 375).
+- The Brief says 392 districts; the Gazette S.O. 5997(E) says 398. **Use the Gazette.**
+- The Brief lists a Kundan/Polki/Jadau exemption that is not in the 2020 Order: flag it, don't state it as law.
+- Every BIS standard PDF carries a watermark with the downloader's name, email and IP; it is stripped at extraction (D-55).
+
+The upload-to-record map is `data/sources.seed.csv` (tracked): upload name, clean name, category, record ID, kind, what it amends, use or skip.
 
 ## 4. Steps
 
