@@ -1,0 +1,12 @@
+id,standard_id,code,plain_description,added_by,status,source_id,page,clause
+grade:IS-1786-2008:Fe415,std:IS-1786-2008,Fe 415,Basic grade: yield strength at least 415 MPa.,,current,src:IS-1786-2008-A3,1,1.1
+grade:IS-1786-2008:Fe415D,std:IS-1786-2008,Fe 415D,"Yield strength at least 415 MPa, with more stretch before breaking (D = higher ductility).",,current,src:IS-1786-2008-A3,1,1.1
+grade:IS-1786-2008:Fe415S,std:IS-1786-2008,Fe 415S,"Yield strength 415–540 MPa with the highest ductility (S = special, e.g. earthquake zones).",amd:IS-1786-2008:A3,current,src:IS-1786-2008-A3,1,1.1
+grade:IS-1786-2008:Fe500,std:IS-1786-2008,Fe 500,Yield strength at least 500 MPa.,,current,src:IS-1786-2008-A3,1,1.1
+grade:IS-1786-2008:Fe500D,std:IS-1786-2008,Fe 500D,Yield strength at least 500 MPa with higher ductility; widely used in houses and buildings.,,current,src:IS-1786-2008-A3,1,1.1
+grade:IS-1786-2008:Fe500S,std:IS-1786-2008,Fe 500S,"Yield strength 500–650 MPa with the highest ductility (S = special, e.g. earthquake zones).",amd:IS-1786-2008:A3,current,src:IS-1786-2008-A3,1,1.1
+grade:IS-1786-2008:Fe550,std:IS-1786-2008,Fe 550,Yield strength at least 550 MPa.,,current,src:IS-1786-2008-A3,1,1.1
+grade:IS-1786-2008:Fe550D,std:IS-1786-2008,Fe 550D,Yield strength at least 550 MPa with higher ductility.,,current,src:IS-1786-2008-A3,1,1.1
+grade:IS-1786-2008:Fe600,std:IS-1786-2008,Fe 600,Yield strength at least 600 MPa.,,current,src:IS-1786-2008-A3,1,1.1
+grade:IS-1786-2008:Fe650,std:IS-1786-2008,Fe 650,Yield strength at least 650 MPa (added in 2017).,amd:IS-1786-2008:A3,current,src:IS-1786-2008-A3,1,1.1
+grade:IS-1786-2008:Fe700,std:IS-1786-2008,Fe 700,Yield strength at least 700 MPa (added in 2017).,amd:IS-1786-2008:A3,current,src:IS-1786-2008-A3,1,1.1

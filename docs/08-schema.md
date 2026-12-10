@@ -133,6 +133,15 @@ reg:SO-5134E-2025,DEFERS,item:SO-3716E-2024:23,2025-11-20,2028-11-20,src:SO-5134
 ```
 Derived in preprocess (D-10), not hand-typed: `PART_OF`, `CITES` (every row to its `source_id`), and `HAS_REQUIREMENT` from `grade_id` / `standard_id`.
 
+## 3b. Adjustments from the first full extraction (IS 1786, 2026-12-11)
+
+- **One folder per standard:** `data/csv/<standard>/<table>.csv`. The loader concatenates folders, so each standard can be reviewed and diffed on its own; still one CSV per entity (D-06).
+- **Transcription script:** `data/transcribe/<standard>.py` holds the source tables typed once, as printed, and expands them into rows. Re-run it if columns change.
+- **`requirements.review_note`** added: why a row is flagged, or how it was checked (e.g. "checked on the page image").
+- **`regulation_items.hs_codes`** added (D-51 lists HS codes).
+- **`links.csv` holds only links no column already implies.** Preprocess derives `HAS_GRADE`, `HAS_REQUIREMENT`, `TESTED_BY`, `AMENDS`, `ITEM_OF`, `CITES` and `PART_OF` from the reference columns, so they can't be typed twice or disagree. Hand-written: `COVERED_BY`, `SUPERSEDED_BY`, `DEFERS`.
+- **Pages** are PDF page numbers of the file in `data/raw` (same as `data/extracted`), not the printed page numbers.
+
 ## 4. Choices made (session 2)
 
 - D-56: legal rules go in a separate `provisions` table.

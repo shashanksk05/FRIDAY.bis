@@ -21,7 +21,27 @@ def main() -> int:
     p_pg.add_argument("name", help="extracted file stem, e.g. IS-269-2015")
     p_pg.add_argument("page", type=int)
 
+    p_ck = sub.add_parser("check", help="validate one data/csv/<standard> folder and write its review sheet")
+    p_ck.add_argument("folder", help="folder name under data/csv, e.g. IS-1786-2008")
+
     args = parser.parse_args()
+
+    if args.cmd == "check":
+        from friday.preprocess.crosscheck import CSV_DIR, check_folder
+
+        folder = CSV_DIR / args.folder
+        if not folder.is_dir():
+            print(f"no such folder: {folder}", file=sys.stderr)
+            return 1
+        errors, checks, sheet = check_folder(folder)
+        for e in errors:
+            print(f"ERROR {e}")
+        for c in checks:
+            if c.status in ("not_found", "nearby"):
+                print(f"{c.status:9} {c.row['id']}  ({c.detail})")
+        counts = {s: sum(1 for c in checks if c.status == s) for s in ("found", "nearby", "not_found", "text")}
+        print(f"\n{len(checks)} requirement rows {counts}; {len(errors)} structural errors\nreview sheet: {sheet}")
+        return 1 if errors else 0
 
     if args.cmd == "intake":
         r = intake(args.upload_dir)

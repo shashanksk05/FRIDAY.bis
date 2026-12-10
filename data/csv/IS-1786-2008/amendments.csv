@@ -1,0 +1,4 @@
+id,standard_id,number,issued,summary,source_id
+amd:IS-1786-2008:A2,std:IS-1786-2008,2,2013-07,Editorial changes to Table 3 (TS/YS ratio heading and '≥ 1.25').,src:IS-1786-2008-A2
+amd:IS-1786-2008:A3,std:IS-1786-2008,3,2017-03,"Adds Fe 415S, Fe 500S, Fe 650 and Fe 700; replaces the chemistry table (adds carbon equivalent limits per grade), Table 3 (TS/YS ratios, maximum yield for S grades) and the bend and rebend mandrel tables.",src:IS-1786-2008-A3
+amd:IS-1786-2008:A4,std:IS-1786-2008,4,2019-07,"Updates referenced standards (IS 1608 Part 1, IS 1599:2012, IS 2062:2011, IS 9417:2018), removes 'maximum/minimum' from mandrel table headings and rewrites the BIS marking clause 13.4 for the BIS Act 2016.",src:IS-1786-2008-A4

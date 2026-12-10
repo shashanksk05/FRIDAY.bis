@@ -1,0 +1,3 @@
+from_id,rel,to_id,valid_from,valid_until,source_id,clause,note
+std:IS-1786-2008,COVERED_BY,item:SO-3716E-2024:11,2024-08-30,,src:SO-3716E-2024-Steel-QCO,"Schedule 1, Sl. 11",Not deferred by S.O. 5134(E) or S.O. 3300(E)
+reg:SO-574E-2024,SUPERSEDED_BY,reg:SO-3716E-2024,2024-08-30,,src:SO-3716E-2024-Steel-QCO,Preamble,
