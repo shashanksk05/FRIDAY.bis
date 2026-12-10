@@ -1,0 +1,2 @@
+from_id,rel,to_id,valid_from,valid_until,source_id,clause,note
+std:IS-2062-2011,SUPERSEDED_BY,std:IS-2062-1-2025,2025,,src:IS-2062-1-2025,Foreword,Eighth revision; the 2011 text was the seventh

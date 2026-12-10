@@ -1,0 +1,5 @@
+id,standard_id,title,plain_summary,source_id,page,clause
+tm:IS-1608-1:tensile,,Tensile test of metals (IS 1608 Part 1),"A test piece is pulled until it breaks to measure yield strength, tensile strength and elongation.",src:IS-2062-1-2025,7,10.2
+tm:IS-1599:bend,,Bend test of metals (IS 1599),A test piece is bent through 180° around a former of set diameter; it passes if it does not crack.,src:IS-2062-1-2025,11,11.3
+tm:IS-1757-1:charpy,,Charpy V-notch impact test (IS 1757 Part 1),"A notched bar is broken by a swinging hammer at a set temperature; the energy absorbed (J) shows toughness, especially in cold conditions.",src:IS-2062-1-2025,11,12.2
+tm:IS-228:chemical,,Chemical analysis of steel (IS 228 / IS 8811),Laboratory analysis of a sample taken while casting (ladle) or from the finished product.,src:IS-2062-1-2025,4,8

@@ -1,0 +1,12 @@
+id,standard_id,code,plain_description,added_by,status,source_id,page,clause
+grade:IS-2062-1-2025:E235,std:IS-2062-1-2025,E 235,"Lowest-strength structural steel (yield at least 235 MPa); added in 2025. Qualities A, BR, B0, C.",,current,src:IS-2062-1-2025,4,5
+grade:IS-2062-1-2025:E250,std:IS-2062-1-2025,E 250,"The common mild structural steel for beams, angles, channels and plates (yield at least 250 MPa). Qualities A, BR, B0, C.",,current,src:IS-2062-1-2025,4,5
+grade:IS-2062-1-2025:E275,std:IS-2062-1-2025,E 275,"Yield at least 275 MPa. Qualities A, BR, B0, C.",,current,src:IS-2062-1-2025,4,5
+grade:IS-2062-1-2025:E300,std:IS-2062-1-2025,E 300,"Yield at least 300 MPa. Qualities A, BR, B0, C.",,current,src:IS-2062-1-2025,4,5
+grade:IS-2062-1-2025:E350,std:IS-2062-1-2025,E 350,"High-tensile structural steel, yield at least 350 MPa; common for bridges and heavy structures. Qualities A, BR, B0, C.",,current,src:IS-2062-1-2025,4,5
+grade:IS-2062-1-2025:E410,std:IS-2062-1-2025,E 410,"Yield at least 410 MPa. Qualities A, BR, B0, C.",,current,src:IS-2062-1-2025,4,5
+grade:IS-2062-1-2025:E450,std:IS-2062-1-2025,E 450,Yield at least 450 MPa. Qualities A and BR.,,current,src:IS-2062-1-2025,4,5
+grade:IS-2062-1-2025:E500,std:IS-2062-1-2025,E 500,Yield at least 500 MPa; added in 2025. Qualities A and BR.,,current,src:IS-2062-1-2025,4,5
+grade:IS-2062-1-2025:E550,std:IS-2062-1-2025,E 550,Yield at least 550 MPa. Qualities A and BR.,,current,src:IS-2062-1-2025,4,5
+grade:IS-2062-1-2025:E600,std:IS-2062-1-2025,E 600,Yield at least 600 MPa. Qualities A and BR.,,current,src:IS-2062-1-2025,4,5
+grade:IS-2062-1-2025:E650,std:IS-2062-1-2025,E 650,"Highest grade, yield at least 650 MPa. Qualities A and BR.",,current,src:IS-2062-1-2025,4,5

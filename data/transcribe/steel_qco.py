@@ -19,7 +19,13 @@ ENGLISH_FROM = 32  # the Gazette prints Hindi first; the English order starts on
 PUBLISHED = "2024-08-30"
 
 # Standards already in the dataset: QCO entry -> record (D-42: the order follows later editions, clause 7)
-IN_DATASET = {"IS 1786: 2008": "std:IS-1786-2008"}
+NEWER = ("The order names the {old} edition; by its clause 7, revisions of the standard apply from their publication, "
+         "so this entry now refers to {new}.")
+IN_DATASET = {
+    "IS 1786: 2008": ("std:IS-1786-2008", ""),
+    "IS 2062: 2011": ("std:IS-2062-1-2025", NEWER.format(old="IS 2062:2011", new="IS 2062 (Part 1):2025")),
+    "IS 432 (Part 1): 1982": ("std:IS-432-1-2026", NEWER.format(old="IS 432 (Part 1):1982", new="IS 432 (Part 1):2026")),
+}
 
 FIXES = {  # serial -> corrections for text broken across a page
     117: {"product": "Specification for Half Round Mild Steel Wire for The Manufacture of Split Pins.",
@@ -86,12 +92,14 @@ def main():
         note = ""
         if words.startswith("6 months"):
             note = "In force 6 months after notification (about end of February 2025); exact date not printed."
+        if IN_DATASET.get(e["is_number"], ("", ""))[1]:
+            note = (note + " " if note else "") + IN_DATASET[e["is_number"]][1]
         if e["serial"] in FIXES:
             note = (note + " " if note else "") + "Text broken across a page; corrected by hand."
         items.append({
             "id": f"item:SO-3716E-2024:{e['serial']}", "regulation_id": REG, "serial": str(e["serial"]),
             "is_number": e["is_number"], "product": product.strip(" .") + ("" if excl else ""),
-            "standard_ref": IN_DATASET.get(e["is_number"], ""), "hs_codes": " ".join(e["hs"]),
+            "standard_ref": IN_DATASET.get(e["is_number"], ("", ""))[0], "hs_codes": " ".join(e["hs"]),
             "exclusions": ("Except " + excl.strip(" .")) if excl else "", "in_force_from": iso(words),
             "in_force_text": words, "source_id": SRC, "page": str(page), "review": "", "review_note": note,
         })

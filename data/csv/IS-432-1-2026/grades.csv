@@ -1,0 +1,4 @@
+id,standard_id,code,plain_description,added_by,status,source_id,page,clause
+grade:IS-432-1-2026:MS-I,std:IS-432-1-2026,Mild Steel Grade I,"Plain mild steel bar, Grade I: yield at least 250 MPa (240 MPa above 20 mm).",,current,src:IS-432-1-2026,3,4
+grade:IS-432-1-2026:MS-II,std:IS-432-1-2026,Mild Steel Grade II,"Plain mild steel bar, Grade II: yield at least 225 MPa (215 MPa above 20 mm).",,current,src:IS-432-1-2026,3,4
+grade:IS-432-1-2026:MT,std:IS-432-1-2026,Medium Tensile Steel,Plain medium tensile steel bar: yield at least 350 MPa up to 16 mm.,,current,src:IS-432-1-2026,3,4
