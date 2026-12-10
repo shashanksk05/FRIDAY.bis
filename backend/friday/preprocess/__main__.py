@@ -40,7 +40,7 @@ def main() -> int:
             if c.status in ("not_found", "nearby"):
                 print(f"{c.status:9} {c.row['id']}  ({c.detail})")
         counts = {s: sum(1 for c in checks if c.status == s) for s in ("found", "nearby", "not_found", "text")}
-        print(f"\n{len(checks)} requirement rows {counts}; {len(errors)} structural errors\nreview sheet: {sheet}")
+        print(f"\n{len(checks)} rows checked {counts}; {len(errors)} structural errors\nreview sheet: {sheet}")
         return 1 if errors else 0
 
     if args.cmd == "intake":

@@ -209,8 +209,87 @@ def verify(requirements: list[dict[str, str]], extracted: Path = EXTRACTED_DIR) 
     return checks
 
 
+def item_as_row(r: dict[str, str]) -> dict[str, str]:
+    """A QCO Schedule entry in the shape the review sheet uses; value = IS number digits, value_max = first HS code."""
+    return {
+        "id": r["id"],
+        "subject": f"Sl. {r['serial']} · {r['is_number']}",
+        "grade_id": "",
+        "group": "regulation_item",
+        "metric_label": r["product"],
+        "limit_type": "text",
+        "value": "",
+        "value_max": "",
+        "unit": "",
+        "condition": "; ".join(x for x in (r["exclusions"], r["in_force_text"]) if x),
+        "original_text": r["product"],
+        "formula": "",
+        "history": "",
+        "source_id": r["source_id"],
+        "page": r["page"],
+        "clause": f"Schedule 1, Sl. {r['serial']}",
+        "table": "",
+        "review": r.get("review", ""),
+        "review_note": r.get("review_note", ""),
+        "_numbers": " ".join([re.search(r"\d+", r["is_number"]).group(0)] + r["hs_codes"].split()[:1]),
+    }
+
+
+def provision_as_row(r: dict[str, str]) -> dict[str, str]:
+    return {
+        "id": r["id"],
+        "subject": r["topic"],
+        "grade_id": "",
+        "group": "provision",
+        "metric_label": r["plain_rule"],
+        "limit_type": "exact" if r["value"] else "text",
+        "value": r["value"],
+        "value_max": "",
+        "unit": r["unit"],
+        "condition": r["condition"],
+        "original_text": r["original_text"],
+        "formula": "",
+        "history": r["history"],
+        "source_id": r["source_id"],
+        "page": r["page"],
+        "clause": r["clause"],
+        "table": "",
+        "review": r.get("review", ""),
+        "review_note": "; ".join(
+            x
+            for x in (f"Confidence: {r['confidence']}" if r["confidence"] != "law" else "", r.get("review_note", ""))
+            if x
+        ),
+    }
+
+
+def verify_items(items: list[dict[str, str]], extracted: Path = EXTRACTED_DIR) -> list[Check]:
+    """For regulation items: the IS number and first HS code must be on the cited page (or the next one)."""
+    cache: dict[str, dict[int, str]] = {}
+    out = []
+    for r in items:
+        row = item_as_row(r)
+        pages = cache.setdefault(row["source_id"], load_pages(row["source_id"], extracted))
+        page = int(row["page"])
+        text = pages.get(page, "") + "\n" + pages.get(page + 1, "")
+        missing = [n for n in row["_numbers"].split() if n not in text]
+        out.append(
+            Check(
+                row,
+                "found" if not missing else "not_found",
+                f"{', '.join(missing)} not on page {page} or {page + 1}" if missing else "",
+            )
+        )
+    return out
+
+
 def _describe(row: dict[str, str]) -> str:
-    grade = row["grade_id"].rsplit(":", 1)[-1].replace("Fe", "Fe ") if row["grade_id"] else "All grades"
+    if row["group"] == "regulation_item":
+        cond = f" — {row['condition']}" if row["condition"] else ""
+        return f"**{row['subject']}: {row['metric_label']}**{cond}"
+    grade = (
+        row["grade_id"].rsplit(":", 1)[-1].replace("Fe", "Fe ") if row["grade_id"] else row.get("subject", "All grades")
+    )
     lt, v, vmax, unit = row["limit_type"], row["value"], row["value_max"], row["unit"]
     amount = {
         "min": f"at least {v} {unit}",
@@ -290,6 +369,8 @@ def check_folder(folder: Path, review_dir: Path = REVIEW_DIR) -> tuple[list[str]
             known.setdefault(name, set()).update(r["id"] for r in rows if r.get("id"))
     errors = validate(tables, known_sources(), known)
     checks = verify(tables.get("requirements", []))
+    checks += verify([provision_as_row(r) for r in tables.get("provisions", [])])
+    checks += verify_items(tables.get("regulation_items", []))
     spec = folder / "_check.json"
     if spec.exists():
         cmp = json.loads(spec.read_text())["compare"]

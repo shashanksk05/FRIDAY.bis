@@ -20,7 +20,6 @@ SA2 = "src:IS-1786-2008-A2"
 SA3 = "src:IS-1786-2008-A3"
 SA4 = "src:IS-1786-2008-A4"
 SPM = "src:BIS-PM-IS-1786-Rev4-2020"
-SQCO = "src:SO-3716E-2024-Steel-QCO"
 A3 = "amd:IS-1786-2008:A3"
 A4 = "amd:IS-1786-2008:A4"
 
@@ -478,33 +477,8 @@ def main():
                     "13.4 for the BIS Act 2016.", "source_id": SA4},
     ])
 
-    write("regulations", ["id", "kind", "number", "title", "issued", "in_force_from", "summary", "source_id"], [
-        {"id": "reg:SO-3716E-2024", "kind": "order", "number": "S.O. 3716(E)",
-         "title": "Steel and Steel Products (Quality Control) Order, 2024", "issued": "2024-08-29",
-         "in_force_from": "2024-08-30",
-         "summary": "Makes BIS certification (ISI mark) compulsory for 151 steel products listed in Schedule 1. "
-                    "Supersedes S.O. 574(E) of 5 Feb 2024.", "source_id": SQCO},
-        {"id": "reg:SO-574E-2024", "kind": "order", "number": "S.O. 574(E)",
-         "title": "Steel and Steel Products (Quality Control) Order, 2024 (superseded)", "issued": "2024-02-05",
-         "in_force_from": "", "summary": "Earlier steel QCO with 145 entries; superseded by S.O. 3716(E).",
-         "source_id": "src:SO-574E-2024-Steel-QCO"},
-    ])
-
-    write("regulation_items", ["id", "regulation_id", "serial", "standard_ref", "product", "hs_codes", "exclusions",
-                               "in_force_from", "source_id", "page"], [
-        {"id": "item:SO-3716E-2024:11", "regulation_id": "reg:SO-3716E-2024", "serial": "11", "standard_ref": STD,
-         "product": "High strength deformed steel bars and wires for concrete reinforcement",
-         "hs_codes": "72131090 72142090", "exclusions": "Bars and wires of sizes less than 8 mm",
-         "in_force_from": "2024-08-30", "source_id": SQCO, "page": "34"},
-    ])
-
-    write("links", ["from_id", "rel", "to_id", "valid_from", "valid_until", "source_id", "clause", "note"], [
-        {"from_id": STD, "rel": "COVERED_BY", "to_id": "item:SO-3716E-2024:11", "valid_from": "2024-08-30",
-         "valid_until": "", "source_id": SQCO, "clause": "Schedule 1, Sl. 11",
-         "note": "Not deferred by S.O. 5134(E) or S.O. 3300(E)"},
-        {"from_id": "reg:SO-574E-2024", "rel": "SUPERSEDED_BY", "to_id": "reg:SO-3716E-2024",
-         "valid_from": "2024-08-30", "valid_until": "", "source_id": SQCO, "clause": "Preamble", "note": ""},
-    ])
+    # The QCO entry for IS 1786 (S.O. 3716(E), serial 11) lives in data/csv/steel-qco; the standard -> entry link
+    # is derived from regulation_items.standard_ref (docs/08-schema.md §3b).
     print(f"wrote {OUT}")
 
 

@@ -29,6 +29,12 @@ TABLE_FIELDS = {
     "test_methods": ["id", "standard_id", "title", "plain_summary", "source_id", "page", "clause"],
     "amendments": ["id", "standard_id", "number", "issued", "summary", "source_id"],
     "links": ["from_id", "rel", "to_id", "valid_from", "valid_until", "source_id", "clause", "note"],
+    "regulations": ["id", "kind", "number", "title", "issued", "published", "in_force_from", "summary", "source_id"],
+    "regulation_items": ["id", "regulation_id", "serial", "is_number", "product", "standard_ref", "hs_codes",
+                         "exclusions", "in_force_from", "in_force_text", "source_id", "page", "review", "review_note"],
+    "provisions": ["id", "regulation_id", "topic", "plain_rule", "original_text", "value", "unit", "condition",
+                   "amended_by", "history", "clause", "source_id", "page", "confidence", "review", "review_note"],
+    "districts": ["id", "state_code", "state", "district", "regulation_id", "source_id", "page", "review_note"],
 }
 
 _pages_cache: dict[str, dict[int, str]] = {}
