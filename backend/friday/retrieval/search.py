@@ -30,14 +30,15 @@ def prop_name(model_key: str) -> str:
     return f"emb_{model_key}"
 
 
-SCORINGS = ("d11", "best", "d11_fill")
+SCORINGS = ("best", "d11", "d11_fill")
+DEFAULT_MODEL = "bge_base"  # D-70
 
 
-def group(part_hits: list[tuple[str, str, str, str, float]], scoring: str = "d11") -> list[RecordHit]:
+def group(part_hits: list[tuple[str, str, str, str, float]], scoring: str = "best") -> list[RecordHit]:
     """(part id, kind, record id, record type, cosine) -> records ranked by a record score.
 
-    d11       best + 0.3 × mean(next two)            (D-11; favours records with many parts)
-    best      best part only
+    d11       best + 0.3 × mean(next two)            (original D-11; favours records with many parts)
+    best      best part only                         (default, D-69)
     d11_fill  like d11, but a record with fewer than 3 parts counts its best part in the missing places,
               so one-part records (provisions, QCO entries) are not penalised
     """
@@ -59,7 +60,7 @@ def group(part_hits: list[tuple[str, str, str, str, float]], scoring: str = "d11
 
 
 def search(
-    session, model_key: str, query_vec: np.ndarray, top: int = 5, part_k: int = PART_K, scoring: str = "d11"
+    session, model_key: str, query_vec: np.ndarray, top: int = 5, part_k: int = PART_K, scoring: str = "best"
 ) -> list[RecordHit]:
     return group(search_parts(session, model_key, query_vec, part_k), scoring)[:top]
 

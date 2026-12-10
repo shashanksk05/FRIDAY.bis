@@ -12,7 +12,7 @@ def main() -> int:
     sub.add_parser("check", help="check that every answer key is grounded in the dataset")
     p_r = sub.add_parser("retrieval", help="score search on the golden set for each embedding model (needs Neo4j)")
     p_r.add_argument("models", nargs="*", help="model keys (default: all embedded models)")
-    p_r.add_argument("--scorings", default="d11", help="comma list of record scorings: d11,best,d11_fill")
+    p_r.add_argument("--scorings", default="best", help="comma list of record scorings: d11,best,d11_fill")
     args = parser.parse_args()
 
     if args.cmd == "retrieval":

@@ -329,6 +329,12 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-68 Tie-break — Decided: **prefer a local model unless an API model wins by more than 2 points of hit@1** ★
 - Options: ★ Prefer local within 2 points · Highest hit@1 then hit@3 · Smallest model within 2 points. Keeps search offline, free and key-less when scores are close.
 
+### D-69 Record score — Decided: **best part only** ★ (amends D-11's formula; search small parts, answer whole is unchanged)
+- With provisions and QCO entries as one-part records (D-66), "best + 0.3 × mean(next two)" let big standards outrank exact matches. Golden set draft-2, bge-base: D-11 67.9% hit@1 · best part 92.5% (MRR 93.2) · D-11 with one-part fill 90.6%. Options: ★ Best part · D-11 with fill · Keep D-11. Results: `eval/results/retrieval-2026-12-11.md`.
+
+### D-70 Embedding model — Decided: **bge-base-en-v1.5 now; finish the Gemini check after its quota resets** ★
+- Local results (hit@1 / hit@3 / MRR, best-part scoring): bge-base 92.5 / 86.8 / 93.2 · e5-small 90.6 / 84.9 / 92.5 · bge-small 77.4 / 77.4 / 82.7. gemini-embedding-001 stopped at 900 of 1,824 parts on the free tier's 1,000-per-day cap; it replaces bge-base only if it beats 94.5% hit@1 (D-68). Options: ★ Pick bge-base now, test Gemini later · Wait for Gemini · Drop Gemini. Closes the embedding half of O-8; the LLM half stays open.
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 
@@ -340,4 +346,4 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 |---|---|
 | O-2 | Exact standards per category: scope set by D-35…D-37 and `docs/06-download-list.md`; closes once the owner has downloaded them |
 | O-3 | CSV schema: shape approved (D-56…D-59, `docs/08-schema.md`); column details confirmed once IS 1786 is fully extracted |
-| O-8 | Gemini model and embedding model, after the golden-set comparison |
+| O-8 | Gemini LLM model, after the golden-set comparison (embedding chosen: D-70; Gemini embedding re-check pending) |

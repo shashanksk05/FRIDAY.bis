@@ -53,7 +53,7 @@ def query_text(q: dict) -> str:
 
 
 def run_model(
-    session, model_key: str, embedder: Embedder, questions: list[dict], scorings: tuple[str, ...] = ("d11",)
+    session, model_key: str, embedder: Embedder, questions: list[dict], scorings: tuple[str, ...] = ("best",)
 ) -> list[ModelResult]:
     """One search per question; every record-scoring formula is applied to the same part hits."""
     out = {sc: ModelResult(model_key if len(scorings) == 1 else f"{model_key}/{sc}") for sc in scorings}

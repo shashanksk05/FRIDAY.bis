@@ -11,7 +11,7 @@ def main() -> int:
     p_e.add_argument("models", nargs="+", choices=sorted(MODELS))
     p_s = sub.add_parser("search", help="show the top records (and their best parts) for a question")
     p_s.add_argument("question")
-    p_s.add_argument("--model", default="bge_small", choices=sorted(MODELS))
+    p_s.add_argument("--model", default="bge_base", choices=sorted(MODELS))
     p_s.add_argument("--top", type=int, default=5)
     args = parser.parse_args()
 
