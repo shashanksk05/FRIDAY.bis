@@ -55,6 +55,7 @@ docs/
   04-research.md              research notes with source links
   05-experiments.md           experiments and their results
   06-download-list.md         official documents to download per category (scoped)
+  07-dataset-plan.md          inventory of the upload, gaps, and the 9 dataset steps
 experiments/
   README.md                   how to rerun the experiments
   scripts/                    the exact scripts used (they target the v2 code)

@@ -25,6 +25,8 @@ neo4j_data/
 # official BIS PDFs the owner downloads: copyrighted, never in this public repo
 data/raw/*
 !data/raw/.gitkeep
+!data/raw/manifest.csv
+data/extracted/
 
 # request traces (contain user questions and raw model replies)
 traces/

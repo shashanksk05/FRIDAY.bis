@@ -225,6 +225,58 @@ Owner's instruction on guardrails: *"Analyse how sophisticated these are… just
 - Options: ★ FastAPI · Litestar · Flask.
 - Why: v2 used it, and its Pydantic models can be shared with the Gemini response schemas (D-25).
 
+## H. Dataset (session 2, after the owner's first upload)
+
+Context: `docs/07-dataset-plan.md` (inventory, gaps, step plan).
+
+### D-41 Unreadable cement PDFs — Decided: **compendium values + visual check** ★
+- Options: ★ Take values from the BIS compendium's tables and check each against the standard's page images · OCR the PDFs · Owner re-downloads.
+- Affects IS 269, IS 455, IS 16415 (no extractable text) and IS 1489 (Part 2) (partly). Cause: broken font encoding in the BIS PDFs.
+
+### D-42 Superseded steel editions — Decided: **keep both, newer is current** ★
+- Options: ★ Both, linked `SUPERSEDED_BY`, answers use the new edition and note what the QCO cites · Newest only · QCO-cited only.
+- Pairs: IS 2062:2011 → IS 2062 (Part 1):2025; IS 432 (Part 1):1982 → IS 432 (Part 1):2026.
+
+### D-43 Gold extras — Decided by Claude at the owner's request: **old-gold testing guideline only**
+- Options offered (multi-select): Old-gold testing for consumers · Centre duties to consumers · Gold deposit scheme (GMS) · Gold coin/bar marking.
+- Owner's answer: "pick one which makes the model simple but efficient". Picked the consumer testing guideline: one 3-page document, directly useful to a buyer, adds no new record types.
+- Out: AHC guidelines, AHC quality manual, refinery/mint guidelines, GMS/CPTC policies and lists, refinery list, jeweller registration steps, EOI, coin/bullion STI.
+
+### D-44 Missing PDFs — Decided: **owner adds them**
+- Owner's answer: "i will add the pdfs for the pdfs you've mentioned above". List in `docs/07-dataset-plan.md` §3.
+
+### D-45 BIS web pages — Decided: **owner prints them to PDF**
+- Options: ★ Claude fetches and saves them · Owner prints to PDF · Skip.
+- The owner chose to print them, **against the recommendation**. Keeps D-05 (owner collects every source).
+
+### D-46 Grades — Decided: **grade is its own node** ★
+- `(:Standard)-[:HAS_GRADE]->(:Grade)-[:HAS_REQUIREMENT]->(:Requirement)`. Options: ★ Node · Column on requirements.
+
+### D-47 Conditional and formula limits — Decided: **condition column + formula text** ★
+- One row per case with a `condition` field (e.g. "prestressed structures"); formulas kept as text with a plain explanation; the fact-check (D-26) skips formula rows. Options: ★ This · Plain numbers only · Free text.
+
+### D-48 Amendments — Decided: **apply them, keep history** ★
+- Rows hold the current value and `amended_by`; the old value goes in a history column; `(:Amendment)` nodes link to their standard. Options: ★ This · Separate amendment records · Current values only.
+
+### D-49 Extraction method — Decided: **Claude extracts, a script cross-checks** ★
+- Claude writes rows citing page and clause; a script checks every number against the source text and the compendium and flags mismatches. Options: ★ This · Gemini pipeline · Owner fills templates.
+
+### D-50 Review — Decided: **flagged rows + ~10% sample** ★
+- The owner reviews every flagged row and a ~10% random sample per standard in a readable review sheet. Options: ★ This · Every row · None.
+
+### D-51 Steel QCO list — Decided: **all 145 entries as a light list** ★
+- Each entry: IS number, title, HS codes, implementation date, deferral if any. Full detail only for in-scope standards. Options: ★ This · In-scope only · All in full.
+
+### D-52 Hallmarking districts — Decided: **every district as a row** ★
+- Source: S.O. 5997(E), 2 Nov 2026 (398 districts, 26 States/UTs). Options: ★ Rows · Summary · States only.
+
+### D-53 IDs and units — Decided: **readable path IDs; canonical unit + original text** ★
+- IDs like `std:IS-1786-2008`, `grade:IS-1786-2008:Fe500D`, `req:IS-1786-2008:Fe500D:elongation_min`, `amd:IS-1417-2016:A2`, `reg:SO-574E-2024`, `district:KA:Mysore`.
+- Units: one canonical unit per metric (MPa, m²/kg, min, %) plus the source wording. Options for units: ★ Canonical + original · As written · Canonical only.
+
+### D-54 Parts and test methods — Decided: **summary + each requirement + each clause; test methods as plain summary + key facts** ★
+- Parts follow the setup that scored 96%/100% (D-11). Test-method standards (IS 4031 Parts 3–6) get a plain "how it's tested" summary and key numbers as rows, linked from each limit that uses them.
+
 ---
 
 ## Still to decide (ask the owner)
@@ -232,5 +284,5 @@ Owner's instruction on guardrails: *"Analyse how sophisticated these are… just
 | ID | Question |
 |---|---|
 | O-2 | Exact standards per category: scope set by D-35…D-37 and `docs/06-download-list.md`; closes once the owner has downloaded them |
-| O-3 | CSV schema: columns, ID format, units |
+| O-3 | CSV schema: shape set by D-46…D-54; exact columns to be proposed with the first extracted standard and confirmed |
 | O-8 | Gemini model and embedding model, after the golden-set comparison |

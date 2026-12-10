@@ -1,0 +1,55 @@
+# Dataset plan: inventory, gaps and steps
+
+_Session 2, 2026-12-10. Built from the owner's first upload (49 files). Decisions: D-41…D-54 in `docs/01-decisions.md`._
+
+## 1. Inventory of the first upload
+
+Text check done with `pypdf` (pages, extractable characters, title line).
+
+| Area | Files | Text | Notes |
+|---|---|---|---|
+| Cement specs | IS 269:2015 + A1 (2023); IS 455:2015 + A1 (2018), A2 (2023); IS 1489 (Part 1):2015 + A1; IS 1489 (Part 2):2015; IS 8042:2015 + A1 (2023); IS 12330:1988; IS 16415:2015 + A1 (2023); IS 18189:2023 | **IS 269, 455, 16415: none. IS 1489-2: 7 of 13 pages.** Others fine | Broken font encoding → D-41 (compendium + visual check). Duplicate file `8042a1 (1).pdf` dropped |
+| Cement tests | IS 4031 Parts 3 (+A1, A2), 4 (+A2), 5 (+A1, A2), 6 | Fine (old scans, some OCR noise) | Part 4 Amendment 1 not in the upload |
+| Cement overview | BIS Compendium of Cement Standards (May 2025), 47 pages | Fine | Main source for D-41 |
+| Steel specs | IS 1786:2008; IS 1786 Product Manual Rev 2 (2019); IS 2062:2011; **IS 2062 (Part 1):2025**; **IS 432 (Part 1):2026** | IS 1786 is a scan with OCR noise | IS 1786 amendments 1–3 missing (the S grades come from A1). New editions → D-42 |
+| Steel law | Steel QCO S.O. 574(E), 5 Feb 2024 (145 standards); Amendment S.O. 3300(E), 20 Jun 2026 | Fine | See gap 3 |
+| Gold spec | IS 1417:2016 + A1 (2021), A2 (Jul 2025, 9K), A3 (Aug 2026) | Fine | |
+| Gold law | Fourth Amendment S.O. 5997(E), 2 Nov 2026 (district list); HUID circular (Jun 2021) | Fine | Principal order missing (gap 2) |
+| Gold, consumer | Testing of old gold at BIS centres | Fine | In scope (D-43) |
+| Gold, out of scope | AHC guidelines (Jun 2026), AHC quality manual, refinery/mint guidelines, GMS/CPTC policies and lists, refinery list, coin/bullion STI, jeweller registration steps, EOI | — | Not used (D-43). Kept in `data/raw/_out_of_scope/` for reference |
+
+## 2. Facts the upload settled
+
+- IS 1417 now has 3 amendments: A2 (July 2025) adds 9K; A3 (August 2026) changes clause 3.9.
+- IS 16415 A1 (2023) changed composite cement proportions: clinker ≥45% (or OPC ≥50%), fly ash 10–25%, slag 25–40%.
+- The IS 1786 product manual lists Fe 650 and Fe 700 grades and the bar-marking rule: brand, grade and a six-digit ID at most every 3 m.
+- Steel QCO 2024: IS 1786 is compulsory **except bars below 8 mm**; IS 2062 except bars/rods below 6 mm and sections below 50×50×6 mm.
+- Steel QCO amendment S.O. 3300(E), 20 Jun 2026: Schedule 1 serials 23 and 129 deferred 3 years; serials 51–53 deferred to 31 Mar 2027.
+- Gold Fourth Amendment: mandatory hallmarking districts list replaced; the previous amendment was S.O. 4345(E), 3 Aug 2026.
+
+## 3. Gaps (owner to add, D-44 / D-45)
+
+PDFs:
+1. **Cement (Quality Control) Order, 2003**, S.O. 191(E), 17 Feb 2003, and any amendments.
+2. **Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020**, S.O. 205(E), 15 Jan 2020 (the principal order; the Fourth Amendment only replaces its district list).
+3. **Steel QCO 2024, S.O. 3716(E), 29 Aug 2024.** The 2026 amendment says it amends this issue, not the Feb 2024 S.O. 574(E) we have. Its serial numbers (23, 129, 51–53) must be checked against the right schedule.
+4. **Steel QCO amendment S.O. 5134(E), 20 Nov 2025.**
+5. **IS 1786 Amendments 1, 2 and 3.** Also check on the portal whether a fifth revision of IS 1786 has been published.
+6. **BIS Act, 2016.**
+7. Optional: IS 4031 (Part 4) Amendment 1.
+
+Web pages to print to PDF (D-45): hallmarking FAQ, hallmarking consumer protection, enforcement activities/complaints, BIS apps (BIS Care), Scheme-I compulsory certification list.
+
+## 4. Steps
+
+Each step is checked with the owner before it starts.
+
+1. **Intake.** Copy files to `data/raw/{cement,steel,gold,law,_out_of_scope}/` with clean names (`IS-269-2015.pdf`, `IS-269-2015-A1.pdf`, `SO-574E-2024.pdf`). Write `data/raw/manifest.csv`: file, sha256, document, edition, amendment of, official URL, date checked. `data/raw` is git-ignored; the manifest is not.
+2. **Text extraction.** Per-page text into `data/extracted/` (git-ignored), with a coverage report flagging unreadable or noisy pages. D-41 fallback for IS 269/455/16415/1489-2; the same visual check for the IS 1786 scan.
+3. **Gap check.** Re-run the inventory when the gap files arrive; close gaps 1–7.
+4. **Schema (O-3).** Propose exact columns with IS 1786 as the worked example (a grade-heavy standard), then confirm. Tables, following D-06 and D-46…D-54: `standards`, `grades`, `requirements`, `test_methods`, `amendments`, `regulations`, `regulation_items` (the 145 QCO entries), `districts`, `sources`, `links`, `parts`.
+5. **Extraction (D-49).** Standard by standard: every row of the requirement tables, page and clause cited, amendments applied with history (D-48), conditions and formulas per D-47, canonical units plus source wording (D-53).
+6. **Cross-check and review (D-50).** A script checks that every number appears in the source text or the compendium; flagged rows plus a 10% sample go into a review sheet for the owner.
+7. **Parts and links (D-10, D-54).** Generated summary, one sentence per requirement, one part per clause; explicit links: grade → requirement, requirement → test method, standard → amendment, standard → QCO, old edition → new edition, district → hallmarking order.
+8. **Validate and load.** `friday.preprocess` (validation, derived links) and `friday.loader` (wipe and reload Neo4j).
+9. **Golden set (D-21).** About 50 questions, including gold and district questions.
