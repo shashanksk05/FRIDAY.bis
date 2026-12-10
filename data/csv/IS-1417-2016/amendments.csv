@@ -1,0 +1,4 @@
+id,standard_id,number,issued,summary,source_id
+amd:IS-1417-2016:A1,std:IS-1417-2016,1,2021-07,"Renames grades (24 KF, 24 KS, 22 K ...) and restores 23 K and 20 K; hallmark becomes BIS mark + grade/fineness + unique alphanumeric ID; jewellery alloys and solders must be free of cadmium, iridium, ruthenium and osmium (in abeyance until an XRF method exists); watches and pens are not artefacts.",src:IS-1417-2016-A1
+amd:IS-1417-2016:A2,std:IS-1417-2016,2,2025-07,Adds 9 K (375); 'carat' becomes 'karat'; defines gold coin and hallmark; artefacts include any article of gold; hallmarking now under the BIS Act 2016.,src:IS-1417-2016-A2
+amd:IS-1417-2016:A3,std:IS-1417-2016,3,2026-08,"Gold coins must be 24 KF (lower purity in coin shape counts as an artefact); deletes clause 6.2.1, which allowed articles under 2 g to be hallmarked.",src:IS-1417-2016-A3

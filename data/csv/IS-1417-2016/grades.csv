@@ -1,0 +1,9 @@
+id,standard_id,code,plain_description,added_by,status,source_id,page,clause
+grade:IS-1417-2016:24KF,std:IS-1417-2016,24 KF,"Fine gold, at least 99.9% pure. Only for bullion and coins, not for jewellery.",,current,src:IS-1417-2016-A2,1,4.1
+grade:IS-1417-2016:24KS,std:IS-1417-2016,24 KS,"Standard gold, at least 99.5% pure. Used for bullion, coins and some jewellery/artefacts.",,current,src:IS-1417-2016-A2,1,4.1
+grade:IS-1417-2016:23K,std:IS-1417-2016,23 K,At least 95.8% gold.,amd:IS-1417-2016:A1,current,src:IS-1417-2016-A2,1,4.1
+grade:IS-1417-2016:22K,std:IS-1417-2016,22 K,At least 91.6% gold; the most common grade for Indian jewellery.,,current,src:IS-1417-2016-A2,1,4.1
+grade:IS-1417-2016:20K,std:IS-1417-2016,20 K,At least 83.3% gold.,amd:IS-1417-2016:A1,current,src:IS-1417-2016-A2,1,4.1
+grade:IS-1417-2016:18K,std:IS-1417-2016,18 K,At least 75.0% gold; common for studded and diamond jewellery.,,current,src:IS-1417-2016-A2,1,4.1
+grade:IS-1417-2016:14K,std:IS-1417-2016,14 K,At least 58.5% gold.,,current,src:IS-1417-2016-A2,1,4.1
+grade:IS-1417-2016:9K,std:IS-1417-2016,9 K,At least 37.5% gold; added in July 2025.,amd:IS-1417-2016:A2,current,src:IS-1417-2016-A2,1,4.1
