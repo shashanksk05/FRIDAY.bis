@@ -1,0 +1,3 @@
+id,standard_id,title,plain_summary,source_id,page,clause
+tm:IS-4031-3-1988:le_chatelier,std:IS-4031-3-1988,Le-Chatelier soundness test,"Cement paste is set in a small split brass ring with two pointers, kept in water for 24 hours, then boiled for 3 hours. How far the pointers spread (in mm) shows whether the cement expands after setting, which would crack concrete.",src:IS-4031-3-1988,2,5
+tm:IS-4031-3-1988:autoclave,std:IS-4031-3-1988,Autoclave soundness test,"A 25 × 25 mm bar of cement paste is cured for 24 hours, then heated in high-pressure steam (2.1 MPa, about 216 °C) for 3 hours. Its length change (as a percentage) shows expansion from free lime and magnesia.",src:IS-4031-3-1988,3,6

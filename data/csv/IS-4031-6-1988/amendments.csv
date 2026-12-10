@@ -1,0 +1,4 @@
+id,standard_id,number,issued,summary,source_id
+amd:IS-4031-6-1988:A1,std:IS-4031-6-1988,1,1993-03,Gauging trowel per IS 10086.,src:IS-4031-6-1988
+amd:IS-4031-6-1988:A2,std:IS-4031-6-1988,2,2002-03,Moist curing 24 ± 1 hours (was 24 hours).,src:IS-4031-6-1988
+amd:IS-4031-6-1988:A3,std:IS-4031-6-1988,3,2003-02,Editorial correction in 6.1.2.,src:IS-4031-6-1988

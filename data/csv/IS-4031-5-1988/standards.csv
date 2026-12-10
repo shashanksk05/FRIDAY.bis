@@ -1,0 +1,2 @@
+id,is_number,part,year,title,plain_name,category,kind,status,summary,source_id
+std:IS-4031-5-1988,IS 4031,5,1988,Methods of physical tests for hydraulic cement: Part 5 Determination of initial and final setting times,Cement setting time test,cement,test_method,current,"How labs measure when cement paste starts to stiffen (initial set) and when it has hardened (final set), using the Vicat needle.",src:IS-4031-5-1988

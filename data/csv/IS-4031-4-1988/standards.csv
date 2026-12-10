@@ -1,0 +1,2 @@
+id,is_number,part,year,title,plain_name,category,kind,status,summary,source_id
+std:IS-4031-4-1988,IS 4031,4,1988,Methods of physical tests for hydraulic cement: Part 4 Determination of consistency of standard cement paste,Cement standard consistency test,cement,test_method,current,"How labs find the water needed for a standard cement paste (P), which the setting time, soundness and strength tests then use.",src:IS-4031-4-1988

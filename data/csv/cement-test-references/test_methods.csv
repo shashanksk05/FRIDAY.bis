@@ -1,0 +1,5 @@
+id,standard_id,title,plain_summary,source_id,page,clause
+tm:IS-4031-2:blaine,,Fineness by Blaine air permeability (IS 4031 Part 2),Air is drawn through a packed bed of cement; how easily it flows gives the specific surface (m²/kg). Finer cement reacts faster and gains strength sooner.,src:BIS-Cement-Compendium-2025,5,Introduction
+tm:IS-4032:chemical,,Chemical analysis of cement (IS 4032),"Laboratory chemical analysis of cement for oxides such as lime, silica, magnesia, sulphate, chloride and loss on ignition.",src:BIS-Cement-Compendium-2025,5,Introduction
+tm:IS-4031-8:transverse,,Transverse strength of plastic mortar (IS 4031 Part 8),Optional bending test on mortar prisms; limits are agreed between buyer and maker.,src:BIS-Cement-Compendium-2025,6,Introduction
+tm:IS-4031-10:drying_shrinkage,,Drying shrinkage (IS 4031 Part 10),"Measures how much mortar bars shrink as they dry, as a percentage of length.",src:BIS-Cement-Compendium-2025,6,Introduction

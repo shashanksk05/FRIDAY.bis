@@ -44,8 +44,14 @@ def _float(x: str) -> float | None:
         return None
 
 
-def validate(tables: dict[str, list[dict[str, str]]], sources: set[str]) -> list[str]:
-    """Return a list of problems; empty means the folder is structurally sound."""
+def validate(
+    tables: dict[str, list[dict[str, str]]], sources: set[str], known: dict[str, set[str]] | None = None
+) -> list[str]:
+    """Return a list of problems; empty means the folder is structurally sound.
+
+    `known` holds IDs from the other folders, so a row may reference e.g. a test method defined elsewhere.
+    Duplicates are only checked within this folder.
+    """
     errors: list[str] = []
     ids: dict[str, set[str]] = {}
     for name in ID_TABLES:
@@ -55,6 +61,8 @@ def validate(tables: dict[str, list[dict[str, str]]], sources: set[str]) -> list
                 errors.append(f"{name}: duplicate id {row['id']}")
             seen.add(row["id"])
         ids[name] = seen
+    for name, other in (known or {}).items():
+        ids[name] = ids.get(name, set()) | other
     all_ids = set().union(*ids.values())
 
     def ref(table: str, row: dict[str, str], col: str, target: set[str]) -> None:
@@ -114,17 +122,34 @@ def number_variants(value: str) -> list[str]:
             spaced = f"{whole[:-3]} {whole[-3:]}" + (f".{frac}" if frac else "")
             out.add(spaced)
         if "." in s:
-            out.add(s.replace(".", ","))
+            # OCR'd scans print the decimal point as a comma, a raised dot or an apostrophe ("2·5", "0'78")
+            out.update(s.replace(".", sep) for sep in (",", "·", "'"))
     if v == 0.333:
         out.add("one-third")
     return sorted(out, key=len, reverse=True)
 
 
+NUMBER_WORDS = {
+    1: "one",
+    2: "two",
+    3: "three",
+    4: "four",
+    5: "five",
+    6: "six",
+    7: "seven",
+    8: "eight",
+    9: "nine",
+    10: "ten",
+    12: "twelve",
+}
+
+
 def find_number(value: str, text: str) -> bool:
     for s in number_variants(value):
-        if re.search(rf"(?<![\d.,]){re.escape(s)}(?![\d])", text):
+        if re.search(rf"(?<!\d)(?<!\d[.,·']){re.escape(s)}(?![\d])", text):
             return True
-    return False
+    word = NUMBER_WORDS.get(abs(float(value))) if float(value).is_integer() else None
+    return bool(word and re.search(rf"\b{word}\b", text, re.IGNORECASE))
 
 
 @dataclass
@@ -132,6 +157,23 @@ class Check:
     row: dict[str, str]
     status: str  # found | nearby | not_found | text
     detail: str = ""
+    compendium: str = ""  # found | missing | "" (not compared)
+
+
+COMPARE_GROUPS = {"chemical", "physical", "composition"}
+
+
+def compare(checks: list[Check], source_id: str, page_range: list[int], extracted: Path = EXTRACTED_DIR) -> None:
+    """D-41 cross-check: does each chemical/physical/composition number also appear in a second source
+    (the BIS compendium's pages for this standard)? Fills Check.compendium in place."""
+    pages = load_pages(source_id, extracted)
+    text = "\n".join(t for n, t in pages.items() if page_range[0] <= n <= page_range[1])
+    for c in checks:
+        r = c.row
+        if r["limit_type"] == "text" or r["group"] not in COMPARE_GROUPS:
+            continue
+        values = [r["value"]] + ([r["value_max"]] if r["value_max"] else [])
+        c.compendium = "found" if all(find_number(v, text) for v in values) else "missing"
 
 
 def load_pages(source_id: str, extracted: Path = EXTRACTED_DIR) -> dict[int, str]:
@@ -182,7 +224,11 @@ def _describe(row: dict[str, str]) -> str:
 
 
 def review_sheet(name: str, checks: list[Check], errors: list[str]) -> str:
-    flagged = [c for c in checks if c.status in ("not_found", "nearby") or c.row["review"] == "flagged"]
+    flagged = [
+        c
+        for c in checks
+        if c.status in ("not_found", "nearby") or c.row["review"] == "flagged" or c.compendium == "missing"
+    ]
     flagged_ids = {c.row["id"] for c in flagged}
     rest = [c for c in checks if c.row["id"] not in flagged_ids]
     k = max(1, round(len(checks) * SAMPLE_SHARE))
@@ -201,7 +247,8 @@ def review_sheet(name: str, checks: list[Check], errors: list[str]) -> str:
             lines.append(f"  - Formula: `{r['formula']}`")
         if r["history"]:
             lines.append(f"  - Earlier value: {r['history']}")
-        why = [x for x in (c.detail, r["review_note"]) if x]
+        comp = "Number not found in the compendium's section for this standard" if c.compendium == "missing" else ""
+        why = [x for x in (c.detail, comp, r["review_note"]) if x]
         if why:
             lines.append(f"  - Note: {'. '.join(x.rstrip('.') for x in why)}.")
         lines.append(f"  - Row: `{r['id']}`")
@@ -215,6 +262,9 @@ def review_sheet(name: str, checks: list[Check], errors: list[str]) -> str:
         "",
         f"- Rows: {len(checks)} · number found on the cited page: {counts['found']} · on a neighbouring page: "
         f"{counts['nearby']} · not found: {counts['not_found']} · text rows: {counts['text']}",
+        f"- Compendium cross-check (D-41): {sum(c.compendium == 'found' for c in checks)} found, "
+        f"{sum(c.compendium == 'missing' for c in checks)} missing"
+        + ("" if any(c.compendium for c in checks) else " (not compared for this folder)"),
         f"- Structural problems: {len(errors)}",
         "",
     ]
@@ -234,8 +284,16 @@ def review_sheet(name: str, checks: list[Check], errors: list[str]) -> str:
 
 def check_folder(folder: Path, review_dir: Path = REVIEW_DIR) -> tuple[list[str], list[Check], Path]:
     tables = read_folder(folder)
-    errors = validate(tables, known_sources())
+    known: dict[str, set[str]] = {}
+    for other in sorted(p for p in folder.parent.iterdir() if p.is_dir() and p != folder):
+        for name, rows in read_folder(other).items():
+            known.setdefault(name, set()).update(r["id"] for r in rows if r.get("id"))
+    errors = validate(tables, known_sources(), known)
     checks = verify(tables.get("requirements", []))
+    spec = folder / "_check.json"
+    if spec.exists():
+        cmp = json.loads(spec.read_text())["compare"]
+        compare(checks, cmp["source"], cmp["pages"])
     review_dir.mkdir(parents=True, exist_ok=True)
     out = review_dir / f"{folder.name}.md"
     out.write_text(review_sheet(folder.name, checks, errors))

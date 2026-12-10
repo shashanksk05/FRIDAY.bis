@@ -1,0 +1,3 @@
+id,standard_id,number,issued,summary,source_id
+amd:IS-4031-5-1988:A1,std:IS-4031-5-1988,1,1993-03,Gauging trowel per IS 10086.,src:IS-4031-5-1988-A1
+amd:IS-4031-5-1988:A2,std:IS-4031-5-1988,2,2013-06,Lab humidity: not less than 65% (was 65 ± 5%).,src:IS-4031-5-1988-A2

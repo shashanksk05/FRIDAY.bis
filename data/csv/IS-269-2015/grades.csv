@@ -1,0 +1,6 @@
+id,standard_id,code,plain_description,added_by,status,source_id,page,clause
+grade:IS-269-2015:OPC33,std:IS-269-2015,OPC 33,Lowest-strength OPC: at least 33 MPa at 28 days (and at most 48).,,current,src:IS-269-2015,3,4
+grade:IS-269-2015:OPC43,std:IS-269-2015,OPC 43,General-purpose OPC: at least 43 MPa at 28 days (and at most 58).,,current,src:IS-269-2015,3,4
+grade:IS-269-2015:OPC43S,std:IS-269-2015,OPC 43S,"43-grade OPC for railway concrete sleepers, with stricter fineness, chemistry and setting.",,current,src:IS-269-2015,3,4
+grade:IS-269-2015:OPC53,std:IS-269-2015,OPC 53,High-strength OPC: at least 53 MPa at 28 days.,,current,src:IS-269-2015,3,4
+grade:IS-269-2015:OPC53S,std:IS-269-2015,OPC 53S,"53-grade OPC for railway concrete sleepers, with stricter fineness, chemistry and setting.",,current,src:IS-269-2015,3,4

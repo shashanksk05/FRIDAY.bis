@@ -41,6 +41,12 @@ def test_find_number_respects_boundaries():
     assert not find_number("0.25", "Carbon 0.255 max")
     assert not find_number("5", "15 percent")
     assert find_number("0.3", "Carbon 0.30")
+    assert find_number("2.5", "Not more than 2·5")
+    assert find_number("0.78", "with 0'78 times the water")
+    assert find_number("6", "for more than six months")
+    assert not find_number("6", "sixty")
+    assert not find_number("78", "with 0'78 times")
+    assert find_number("24", "Substitute '24 ± 1 hours'")
 
 
 def test_validate_catches_duplicates_and_dangling_refs():

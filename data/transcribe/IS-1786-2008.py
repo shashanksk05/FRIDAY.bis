@@ -169,9 +169,9 @@ def build_requirements():
                 hist = f"Before A3: {old[i]:.{dp}f} (2008, cl. 4.2)."
             review, note = "", ""
             if g == "Fe415D" and metric == "carbon":
-                review = "flagged"
+                review = "checked"
                 note = ("A3 raised this from 0.25 to 0.30 while the other D grades stay at 0.25. Matches the printed "
-                        "A3 table (checked on the page image); possible BIS misprint, owner to decide.")
+                        "A3 table (checked on the page image). Owner decided 2026-12-11: keep 0.30 as published.")
             if g == "Fe500S" and metric == "carbon":
                 review = "flagged"
                 note = ("0.32 is higher than Fe 500 / Fe 500D (0.30 / 0.25) although S grades are stricter elsewhere. "
