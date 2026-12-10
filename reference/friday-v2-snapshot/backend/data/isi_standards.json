@@ -1,0 +1,549 @@
+{
+ "domain": "isi",
+ "disclaimer": "Compiled from BIS FAQ and guidance pages on bis.gov.in (see each record's source). Fees and rules can be revised; verify on bis.gov.in.",
+ "examples": [
+  "How does a manufacturer get permission to use the ISI mark?",
+  "What is the penalty for selling a product that needs the ISI mark without it?",
+  "How long is an ISI licence valid and what are the fees?",
+  "Does the ISI mark apply to imported products?"
+ ],
+ "regulations": [
+  {
+   "id": "BIS Act, 2016",
+   "kind": "regulation",
+   "type": "Act",
+   "title": "Bureau of Indian Standards Act, 2016 (11 of 2016)",
+   "summary": "The law behind the ISI Mark: lets the Government make the Standard Mark compulsory (sections 16-17), gives BIS inspection, search and seizure powers (27-28) and sets penalties (29).",
+   "issued_by": "Parliament of India",
+   "reference": "Act No. 11 of 2016",
+   "date": "2016",
+   "effective": "-",
+   "status": "In force",
+   "facts": [
+    {
+     "label": "Section 2(40)",
+     "value": "Defines the Standard Mark: the mark specified by BIS, including the Hallmark, representing conformity to an Indian Standard"
+    },
+    {
+     "label": "Section 9(1)(d)",
+     "value": "Empowers BIS to enter and search places, premises or vehicles and inspect and seize goods, articles and documents"
+    },
+    {
+     "label": "Sections 12 and 13",
+     "value": "BIS notifies conformity assessment schemes and grants licences or certificates of conformity to use the Standard Mark"
+    },
+    {
+     "label": "Section 16",
+     "value": "The Central Government may notify goods, articles, processes, systems or services that must conform to a standard and use the Standard Mark compulsorily"
+    },
+    {
+     "label": "Section 17(1)",
+     "value": "No person shall manufacture, import, distribute, sell, hire, lease, store or exhibit for sale notified goods without a Standard Mark except under a valid licence, or apply the Mark to goods that do not conform"
+    },
+    {
+     "label": "Section 17(2) and (3)",
+     "value": "No public claim of conformity without a valid licence or certificate; no use of the Standard Mark or an imitation without a valid licence"
+    },
+    {
+     "label": "Sections 27 and 28",
+     "value": "Certification Officers may inspect operations, take samples, and search for and seize goods and documents"
+    },
+    {
+     "label": "Section 29(1)",
+     "value": "Contravening section 11 or 26(1): fine up to Rs 5 lakh"
+    },
+    {
+     "label": "Section 29(2)",
+     "value": "Contravening section 14(6), 14(8) or 15: imprisonment up to 1 year, or fine of at least Rs 1 lakh up to 5 times the value of the goods, or both"
+    },
+    {
+     "label": "Section 29(3)",
+     "value": "Contravening section 17: imprisonment up to 2 years, or fine of at least Rs 2 lakh (first contravention) and Rs 5 lakh (later ones), up to 10 times the value of the goods, or both"
+    },
+    {
+     "label": "Section 29(4)",
+     "value": "The offence under section 29(3) is cognizable"
+    },
+    {
+     "label": "Section 32(4)",
+     "value": "The court may order property involved in the contravention to be forfeited to BIS"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Compulsory certification",
+     "text": "Under section 16(1) the Central Government may notify goods, articles, processes, systems or services, or essential requirements, that must conform to a standard, and direct compulsory use of the Standard Mark under a licence or certificate of conformity. Section 17(1) then bars anyone from manufacturing, importing, distributing, selling, hiring, leasing, storing or exhibiting for sale such goods without a Standard Mark except under a valid licence, or applying the Mark to goods that do not conform to the relevant standard. Quality Control Orders, such as the steel QCO, cite sections 16, 17 and 25(3)."
+    },
+    {
+     "heading": "Penalties",
+     "text": "Section 29(3): anyone who contravenes section 17 is punishable with imprisonment up to two years, or a fine of not less than two lakh rupees for the first contravention and not less than five lakh rupees for second and later contraventions, which may extend to ten times the value of the goods produced, sold or offered for sale with the Standard Mark, or both. Where the value cannot be determined, one year's production is presumed and the previous year's annual turnover is taken as the value. Section 29(4) makes this offence cognizable. Section 29(2) covers sections 14(6), 14(8) and 15 (up to one year, fine of at least one lakh rupees up to five times the value, or both) and section 29(1) covers sections 11 and 26(1) (fine up to five lakh rupees)."
+    },
+    {
+     "heading": "Enforcement powers",
+     "text": "Section 27 lets Certification Officers inspect operations and take samples where the Standard Mark has been used. Section 28 lets them enter and search any place, premises or vehicle where they believe goods in contravention of section 11, 14(6), 14(8), 15 or 17 are hidden, and seize goods, material and documents. Under section 32(4) the court may order the property involved to be forfeited to BIS."
+    },
+    {
+     "heading": "Source note",
+     "text": "Section texts are taken from BIS's Guidelines for Enforcement Activity (2025), which reproduce these provisions of the Act."
+    }
+   ],
+   "source": {
+    "title": "BIS - Guidelines for Enforcement Activity (reproduces the BIS Act, 2016 provisions)",
+    "url": "https://www.bis.gov.in/wp-content/uploads/2025/05/Guidelines-for-Enforcement-Activity.pdf",
+    "type": "Official (BIS)"
+   },
+   "covers": [],
+   "parents": [],
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "BIS Conformity Assessment Regulations, 2018",
+   "type": "Regulations",
+   "title": "Bureau of Indian Standards (Conformity Assessment) Regulations, 2018",
+   "summary": "Rules for how BIS grants, renews, suspends and cancels licences and how the Standard Mark may be used; Scheme-I (the ISI Mark scheme) sits in these Regulations.",
+   "issued_by": "Bureau of Indian Standards",
+   "reference": "BIS (Conformity Assessment) Regulations, 2018 (amended 2020)",
+   "date": "2018",
+   "effective": "-",
+   "status": "In force",
+   "facts": [
+    {
+     "label": "Regulation 6",
+     "value": "Conditions of use of the Standard Mark"
+    },
+    {
+     "label": "Regulation 8",
+     "value": "Renewal may be deferred if application and fee are not received by the validity date or the licence is suspended"
+    },
+    {
+     "label": "Regulation 10",
+     "value": "Suspension of a licence"
+    },
+    {
+     "label": "Regulation 11",
+     "value": "Cancellation of a licence for violating its conditions"
+    },
+    {
+     "label": "Schedule I / II",
+     "value": "Scheme-I and marking fees (Annexure I of Scheme I, as amended 2020)"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Licence conditions",
+     "text": "A licence under section 13 of the BIS Act is governed by the BIS (Conformity Assessment) Regulations, 2018. Regulation 6 sets the conditions for using the Standard Mark. A licence can be suspended (Regulation 10) or cancelled (Regulation 11) for violating its conditions. Renewal may be deferred under Regulation 8 when the application and fee are not received by the validity date or the licence is suspended. Marking fees are in Annexure I of Scheme I, as amended in 2020."
+    }
+   ],
+   "parents": [
+    "BIS Act, 2016"
+   ],
+   "source": {
+    "title": "BIS - Product Certification FAQ",
+    "url": "https://www.bis.gov.in/product-certification/product-certification-faq/?lang=en",
+    "type": "Official (BIS)"
+   },
+   "kind": "regulation",
+   "covers": [],
+   "last_verified": "2026-10-12"
+  },
+  {
+   "id": "Scheme-I (ISI Mark)",
+   "type": "Scheme",
+   "title": "Scheme-I: product certification with the ISI Mark",
+   "summary": "BIS's main product certification scheme: a manufacturer gets a licence to put the Standard Mark (ISI Mark) on a product that conforms to its Indian Standard, after testing and factory assessment.",
+   "issued_by": "Bureau of Indian Standards",
+   "reference": "Scheme-I, Schedule II, BIS (Conformity Assessment) Regulations, 2018",
+   "date": "2018",
+   "effective": "-",
+   "status": "In force",
+   "facts": [
+    {
+     "label": "Nature",
+     "value": "Voluntary by default; compulsory where a QCO covers the product"
+    },
+    {
+     "label": "Licence covers",
+     "value": "One product, one Indian Standard, one factory"
+    },
+    {
+     "label": "Application",
+     "value": "Online only, through the manakonline portal"
+    },
+    {
+     "label": "Initial validity",
+     "value": "Up to 2 years; renewal possible for up to 5 years from the last validity date"
+    },
+    {
+     "label": "Application fee",
+     "value": "Rs 1,000"
+    },
+    {
+     "label": "Inspection fee",
+     "value": "Rs 7,000 per man-day, paid before the preliminary visit"
+    },
+    {
+     "label": "Annual licence fee",
+     "value": "Rs 1,000 plus the minimum marking fee for the product"
+    },
+    {
+     "label": "Test reports",
+     "value": "Generally not more than 90 days old"
+    },
+    {
+     "label": "Surveillance",
+     "value": "Surprise factory inspections and market-sample testing"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "How the scheme works",
+     "text": "Under Scheme-I a manufacturer is granted a licence to use the ISI Mark on a product. BIS first assesses the manufacturer's manufacturing and testing capability, then checks that the product conforms to the relevant Indian Standard through testing. The scheme is voluntary in nature, but the Government can make it compulsory for particular products through a Quality Control Order. One licence covers one product and one Indian Standard, and a separate application is needed for each factory."
+    },
+    {
+     "heading": "Fees, validity and renewal",
+     "text": "Application fee is Rs 1,000. Inspection fee is Rs 7,000 per man-day, paid before the preliminary visit. The annual licence fee is Rs 1,000 plus the minimum marking fee for the product. BIS certification under Scheme-I may be granted initially up to two years; renewal is possible for up to five years from the last validity date and is requested online with production details and the fee. Fees are as quoted in the BIS FAQ and may be revised."
+    },
+    {
+     "heading": "Testing options",
+     "text": "Conformity is established through third-party laboratory testing, testing at the manufacturer's premises, or both. Under option 2 only test reports from BIS, BIS-recognised or BIS-empanelled laboratories are accepted. Test reports should generally not be more than 90 days old. BIS says grant takes about one month under option 2 and about four months under option 1."
+    }
+   ],
+   "parents": [
+    "BIS Conformity Assessment Regulations, 2018",
+    "BIS Act, 2016"
+   ],
+   "source": {
+    "title": "BIS - Product Certification FAQ",
+    "url": "https://www.bis.gov.in/product-certification/product-certification-faq/?lang=en",
+    "type": "Official (BIS)"
+   },
+   "kind": "regulation",
+   "covers": [],
+   "last_verified": "2026-10-12"
+  },
+  {
+   "id": "Foreign Manufacturers Certification Scheme (FMCS)",
+   "type": "Scheme",
+   "title": "Foreign Manufacturers Certification Scheme (FMCS)",
+   "summary": "The route for overseas factories to get a BIS licence so their products can be legally imported and sold in India under a QCO.",
+   "issued_by": "Bureau of Indian Standards",
+   "reference": "FMCS",
+   "date": "-",
+   "effective": "-",
+   "status": "In force",
+   "facts": [
+    {
+     "label": "Who",
+     "value": "Foreign manufacturers of QCO-covered products"
+    },
+    {
+     "label": "Needs",
+     "value": "Licence or Certificate of Conformity from BIS"
+    },
+    {
+     "label": "Local contact",
+     "value": "Authorised Indian Representative (AIR) nominated by the manufacturer"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Importers and foreign manufacturers",
+     "text": "Domestic rules apply to imports mutatis mutandis unless a QCO exempts them. Foreign manufacturers must obtain a licence or Certificate of Conformity from BIS under the Foreign Manufacturers Certification Scheme, and nominate an Authorised Indian Representative. An importer may not import QCO-covered goods without the Standard Mark."
+    }
+   ],
+   "parents": [
+    "BIS Act, 2016"
+   ],
+   "source": {
+    "title": "BIS - Guidance Document on Quality Control Orders",
+    "url": "https://www.bis.gov.in/wp-content/uploads/2021/08/Guidance-Document-on-Quality-Control-Orders-QCOs-1.pdf",
+    "type": "Official (BIS)"
+   },
+   "kind": "regulation",
+   "covers": [],
+   "last_verified": "2026-10-12"
+  },
+  {
+   "id": "Quality Control Orders (QCOs)",
+   "type": "Concept",
+   "title": "Quality Control Orders (QCOs) - how certification becomes compulsory",
+   "summary": "A QCO is issued by the line ministry under the BIS Act; it names products and Indian Standards, sets a start date, and makes the Standard Mark compulsory.",
+   "issued_by": "Line ministries (for example the Ministry of Steel); BIS certifies and enforces",
+   "reference": "BIS Act 2016 sections 16, 17, 25(3)",
+   "date": "-",
+   "effective": "As stated in each Order",
+   "status": "Framework",
+   "facts": [
+    {
+     "label": "Issued by",
+     "value": "Line ministry after stakeholder consultation"
+    },
+    {
+     "label": "BIS role",
+     "value": "Certification authority and enforcement authority"
+    },
+    {
+     "label": "Manufacturers",
+     "value": "Product must conform to the IS and bear the Standard Mark under a licence or CoC"
+    },
+    {
+     "label": "Sellers, stockists",
+     "value": "May not sell, store or exhibit covered products without the mark"
+    },
+    {
+     "label": "Importers",
+     "value": "Same rules; foreign makers certify via FMCS"
+    },
+    {
+     "label": "Penalty",
+     "value": "Section 29(3) of the BIS Act"
+    },
+    {
+     "label": "Revised standard",
+     "value": "Licensees must changeover within BIS-notified timelines"
+    },
+    {
+     "label": "Exemptions",
+     "value": "Set out in each Order (for example export-only goods)"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "How a QCO works",
+     "text": "Certification is usually voluntary, but a Quality Control Order makes compliance compulsory for certain products on grounds such as public interest, health, safety, environment, unfair trade practices and national security. The line ministry issues the QCO under section 16 read with sections 17 and 25(3) of the BIS Act, after stakeholder consultation, and fixes the commencement date. BIS acts as certification and enforcement authority."
+    },
+    {
+     "heading": "Duties under a QCO",
+     "text": "Manufacturers must make products that conform to the Indian Standard and bear the Standard Mark under a licence or Certificate of Conformity. After the commencement date no person may manufacture, import, distribute, sell, hire, lease, store or exhibit for sale a covered product without the Standard Mark. When a standard is revised, licensees must change over to the revised version within BIS-notified timelines. Contravention is punishable under section 29(3)."
+    },
+    {
+     "heading": "Where to ask",
+     "text": "Questions on product coverage go to BIS. Questions on implementation, extensions, exemptions or stock-in-hand go to the issuing Ministry or Department. The list of products under compulsory certification is on the BIS website."
+    }
+   ],
+   "parents": [
+    "BIS Act, 2016"
+   ],
+   "covers": [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Cement Quality Control Order, 2003"
+   ],
+   "source": {
+    "title": "BIS - Guidance Document on Quality Control Orders",
+    "url": "https://www.bis.gov.in/wp-content/uploads/2021/08/Guidance-Document-on-Quality-Control-Orders-QCOs-1.pdf",
+    "type": "Official (BIS)"
+   },
+   "kind": "regulation",
+   "last_verified": "2026-10-12"
+  },
+  {
+   "id": "ISI licence application process",
+   "type": "Procedure",
+   "title": "Steps to obtain an ISI Mark licence",
+   "summary": "From checking the IS to getting the licence: online application, testing, factory inspection and grant.",
+   "facts": [
+    {
+     "label": "Step 1",
+     "value": "Find the Indian Standard for your product and check whether a QCO covers it"
+    },
+    {
+     "label": "Step 2",
+     "value": "Apply online on the BIS portal (manakonline); one application per product/IS and per factory"
+    },
+    {
+     "label": "Step 3",
+     "value": "Pay application fee (Rs 1,000) and inspection fee (Rs 7,000 per man-day)"
+    },
+    {
+     "label": "Step 4",
+     "value": "Preliminary BIS factory visit to assess manufacturing and testing capability"
+    },
+    {
+     "label": "Step 5",
+     "value": "Product testing: BIS-recognised lab report or tests at the factory"
+    },
+    {
+     "label": "Step 6",
+     "value": "Licence granted under section 13; start marking products"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Application steps",
+     "text": "Applications are accepted online only, through the manakonline portal. A separate application is needed for each product or Indian Standard and for each factory location. The applicant pays the application fee of Rs 1,000 and the inspection fee of Rs 7,000 per man-day before the preliminary visit. BIS assesses the manufacturing and testing capability of the factory, checks product conformity through testing, and then grants the licence under section 13 of the BIS Act, 2016."
+    },
+    {
+     "heading": "Timeline",
+     "text": "BIS reports that grant takes about one month under testing option 2 (accepted external lab reports) and about four months under option 1. Test reports should generally not be older than 90 days."
+    }
+   ],
+   "parents": [
+    "Scheme-I (ISI Mark)"
+   ],
+   "source": {
+    "title": "BIS - Product Certification FAQ",
+    "url": "https://www.bis.gov.in/product-certification/product-certification-faq/?lang=en",
+    "type": "Official (BIS)"
+   },
+   "kind": "regulation",
+   "covers": [],
+   "last_verified": "2026-10-12"
+  },
+  {
+   "id": "ISI Mark usage rules",
+   "type": "Procedure",
+   "title": "Rules for using the ISI Mark correctly",
+   "summary": "What the licensee must and must not do when marking products.",
+   "facts": [
+    {
+     "label": "Only under licence",
+     "value": "Mark may be used only while the licence is valid"
+    },
+    {
+     "label": "Scope",
+     "value": "One licence covers one product and one IS; no use on varieties outside the licence"
+    },
+    {
+     "label": "Marking content",
+     "value": "Licence number and IS reference with the mark on the product or label"
+    },
+    {
+     "label": "Conformity",
+     "value": "Marked goods must conform to the IS at all times"
+    },
+    {
+     "label": "Factory relocation",
+     "value": "Suspend use of the mark and notify BIS"
+    },
+    {
+     "label": "Misuse",
+     "value": "Licence can be suspended or cancelled; unmarked sale of covered goods is an offence"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Marking rules",
+     "text": "The ISI Mark may be used only under a valid licence and only on products that conform to the Indian Standard in the licence. One licence covers one product and one Indian Standard, so the mark cannot be used on varieties outside the licence. The licence number and the IS reference must appear with the mark on the marking or label. Regulation 6 of the Conformity Assessment Regulations sets the conditions of use. If a factory is relocated the licensee must suspend use of the mark and inform BIS."
+    },
+    {
+     "heading": "Misuse",
+     "text": "A licence may be suspended (Regulation 10) or cancelled (Regulation 11) for violating its conditions. Licensees must cooperate with inspections, share records, allow factory testing and deposit samples as BIS directs."
+    }
+   ],
+   "parents": [
+    "BIS Conformity Assessment Regulations, 2018"
+   ],
+   "source": {
+    "title": "BIS - Product Certification FAQ",
+    "url": "https://www.bis.gov.in/product-certification/product-certification-faq/?lang=en",
+    "type": "Official (BIS)"
+   },
+   "kind": "regulation",
+   "covers": [],
+   "last_verified": "2026-10-12"
+  },
+  {
+   "id": "Which products must carry the ISI Mark",
+   "type": "Procedure",
+   "title": "Which products must carry the ISI Mark (compulsory vs voluntary)",
+   "summary": "How to tell whether ISI certification is optional or legally required for a product.",
+   "facts": [
+    {
+     "label": "Compulsory",
+     "value": "Product is named in a QCO from the line ministry"
+    },
+    {
+     "label": "Voluntary",
+     "value": "No QCO: Scheme-I licence is optional but allowed"
+    },
+    {
+     "label": "Where to check",
+     "value": "BIS website: products under compulsory certification; ministry QCO pages"
+    },
+    {
+     "label": "Examples in this assistant",
+     "value": "Cement (16 standards) and steel products"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Compulsory or voluntary",
+     "text": "Scheme-I is voluntary in nature, but the Government can make certain products subject to compulsory compliance through QCOs. If a product is named in a QCO, it must carry the Standard Mark under a licence or Certificate of Conformity before it may be made, imported or sold. If no QCO covers it, a manufacturer may still choose to obtain the ISI Mark. Products under compulsory certification are listed on the BIS website; cement and many steel products are among them."
+    }
+   ],
+   "parents": [
+    "Quality Control Orders (QCOs)"
+   ],
+   "covers": [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Cement Quality Control Order, 2003"
+   ],
+   "source": {
+    "title": "BIS - Guidance Document on Quality Control Orders",
+    "url": "https://www.bis.gov.in/wp-content/uploads/2021/08/Guidance-Document-on-Quality-Control-Orders-QCOs-1.pdf",
+    "type": "Official (BIS)"
+   },
+   "kind": "regulation",
+   "last_verified": "2026-10-12"
+  },
+  {
+   "id": "Surveillance and enforcement",
+   "kind": "regulation",
+   "type": "Procedure",
+   "title": "How BIS enforces the ISI Mark and Quality Control Orders",
+   "summary": "BIS acts against QCO violations and misuse of the Standard Mark: complaints, investigation, search and seizure, then compounding or prosecution under the BIS Act.",
+   "facts": [
+    {
+     "label": "What BIS acts against",
+     "value": "Violations of Quality Control Orders and misuse of the Standard Mark by sellers, dealers, traders, distributors and manufacturers"
+    },
+    {
+     "label": "Where cases come from",
+     "value": "Newspapers, journals, advertisements, complaints, consumer associations and manufacturing associations"
+    },
+    {
+     "label": "Powers",
+     "value": "Inspection and sampling (section 27) and search and seizure (section 28) of the BIS Act, 2016"
+    },
+    {
+     "label": "Notice after seizure",
+     "value": "For misuse of the Mark (section 17(3)) a seller may be given a notice to show within four days why action under section 29 should not be taken"
+    },
+    {
+     "label": "Outcome",
+     "value": "Compounding of the offence or prosecution under section 29 of the BIS Act"
+    },
+    {
+     "label": "Complaints",
+     "value": "BIS Care mobile app, BIS website, or letters/email to the Complaints and Enforcement Department (complaints@bis.gov.in)"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Enforcement activity",
+     "text": "BIS conducts enforcement activities to prevent violations of Quality Control Orders (QCOs) and misuse of the Standard Mark by dishonest sellers, dealers, traders, distributors and manufacturers. Information may come from newspapers, journals, advertisements, complaints, consumer associations and manufacturing associations. After investigation, action is taken under BIS's Guidelines for Enforcement Activity. Violations of licence conditions themselves (such as not following the Scheme of Inspection and Testing) are handled through the monitoring guidelines of the relevant certification scheme."
+    },
+    {
+     "heading": "Search, seizure and action",
+     "text": "Certification Officers can inspect and take samples (section 27 of the BIS Act) and search premises or vehicles and seize goods and documents (section 28). Where goods are seized for misuse of the Standard Mark, the seller may be served a notice giving four days to show why action under section 29 should not be taken. Cases end in compounding of the offence or prosecution; penalties are set by section 29 (see BIS Act, 2016)."
+    },
+    {
+     "heading": "How to complain",
+     "text": "Complaints about spurious ISI marks or uncertified goods can be filed through the BIS Care mobile app (Google Play and iOS), the BIS website, or by letter or email to the Complaints and Enforcement Department, Manakalya, 9 Bahadur Shah Zafar Marg, New Delhi 110002 (complaints@bis.gov.in). BIS also publishes examples of genuine and spurious Standard Marks."
+    }
+   ],
+   "source": {
+    "title": "BIS - Enforcement Activities and Guidelines for Enforcement Activity",
+    "url": "https://www.bis.gov.in/enforcement-activities/?lang=en",
+    "type": "Official (BIS)"
+   },
+   "covers": [],
+   "parents": [
+    "BIS Act, 2016",
+    "BIS Conformity Assessment Regulations, 2018"
+   ],
+   "last_verified": "2026-12-06"
+  }
+ ],
+ "standards": []
+}

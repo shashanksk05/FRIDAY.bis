@@ -1,0 +1,67 @@
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    restart: unless-stopped
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-friday-demo-pass}
+    ports:
+      - "7474:7474"   # Neo4j Browser: http://localhost:7474
+      - "7687:7687"
+    volumes:
+      - neo4j_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p $${NEO4J_AUTH#neo4j/} 'RETURN 1' || exit 1"]
+      interval: 5s
+      timeout: 10s
+      retries: 20
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    environment:
+      # Defaults point at the local Neo4j container; override in .env to use AuraDB instead.
+      NEO4J_URI: ${NEO4J_URI:-bolt://neo4j:7687}
+      NEO4J_USERNAME: ${NEO4J_USERNAME:-neo4j}
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD:-friday-demo-pass}
+      NEO4J_DATABASE: ${NEO4J_DATABASE:-neo4j}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.1-flash-lite}
+      LANGSMITH_TRACING: ${LANGSMITH_TRACING:-false}
+      LANGSMITH_API_KEY: ${LANGSMITH_API_KEY:-}
+      LANGSMITH_ENDPOINT: ${LANGSMITH_ENDPOINT:-https://eu.api.smith.langchain.com}
+      LANGSMITH_PROJECT: ${LANGSMITH_PROJECT:-friday-bis}
+      UPLOADS_ENABLED: ${UPLOADS_ENABLED:-true}
+      # Optional services. Leave empty to use files / memory. With the profiles below, set in .env:
+      #   MONGODB_URI=mongodb://mongo:27017    REDIS_URL=redis://redis:6379/0
+      MONGODB_URI: ${MONGODB_URI:-}
+      MONGODB_DB: ${MONGODB_DB:-friday}
+      REDIS_URL: ${REDIS_URL:-}
+      UPLOADS_DIR: /app/state/uploads
+      HISTORY_DIR: /app/state/history
+      VECTOR_CACHE_DIR: /app/state/vectors
+    volumes:
+      - friday_state:/app/state   # uploads, chat history and the vector cache survive a rebuild
+    ports:
+      - "8000:8000"
+
+  # Optional: docker compose --profile mongo up   (uploads + chat history in MongoDB)
+  mongo:
+    image: mongo:7
+    profiles: ["mongo"]
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+
+  # Optional: docker compose --profile redis up   (answer cache + rate limits in Redis)
+  redis:
+    image: redis:7-alpine
+    profiles: ["redis"]
+    restart: unless-stopped
+
+volumes:
+  neo4j_data:
+  friday_state:
+  mongo_data:

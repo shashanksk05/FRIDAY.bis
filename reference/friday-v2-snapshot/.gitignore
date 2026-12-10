@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.cache/
+.pytest_cache/
+.streamlit/secrets.toml
+backend/uploads/
+backend/cache/
+backend/history/

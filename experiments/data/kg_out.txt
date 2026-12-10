@@ -1,0 +1,140 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   8%|▊         | 16/199 [00:00<00:01, 140.17it/s]Loading weights:  16%|█▌        | 31/199 [00:00<00:01, 106.53it/s]Loading weights:  22%|██▏       | 43/199 [00:00<00:01, 86.99it/s] Loading weights:  27%|██▋       | 53/199 [00:00<00:01, 85.94it/s]Loading weights:  32%|███▏      | 63/199 [00:00<00:01, 86.91it/s]Loading weights:  36%|███▌      | 72/199 [00:00<00:01, 76.22it/s]Loading weights:  52%|█████▏    | 103/199 [00:00<00:00, 132.82it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 204.90it/s]
+store Local (in-memory fallback) No Neo4j credentials - using in-memory fallback.
+
+====================================================================================================
+Q: What is the 28-day compressive strength of OPC 53 under IS 269?
+path: input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish | top_score: 0.874 | named: ['IS 269:2015']
+std_ids: ['IS 269:2015', 'IS 4031 (Part 6):1988', 'IS 8043:1991', 'Cement Quality Control Order, 2003'] | graph_ids: ['IS 269:2015', 'IS 4031 (Part 6):1988']
+--- answer text ---
+**In short:** Here are the closest matching parts of the BIS records for your question.
+
+**Key points**
+- IS 269:2015 › Scope and grades: IS 269:2015 specifies Ordinary Portland Cement in five grades: OPC 33, OPC 43, OPC 53, OPC 43-S and OPC 53-S. The number is the minimum 28-day compressive strength in MPa. The S grades are made for concrete railway sleepers and carry tighter fineness, soundnes [1]
+- IS 269:2015 › Compressive strength: Minimum strength of 1:3 mortar cubes (IS 4031 Part 6) at 72 +/- 1 h, 168 +/- 2 h and 672 +/- 4 h. OPC 33: 16, 22 and 33 MPa, with a 28-day maximum of 48 MPa. OPC 43: 23, 33 and 43 MPa, with a 28-day maximum of 58 MPa. OPC 43-S: 23, 37.5 and 43 MPa. OPC 53: 27, [2]
+- IS 4031 (Part 6):1988 › Certification and licence: Part 6 Determination of Compressive Strength of Hydraulic Cement (Other than Masonry Cement): IS 4031 (Part 6):1988 is certified under Not ap
+--- sources ---
+ [1] IS 269:2015 | Scope and grades | score=1.373 | 'Cement | IS 269:2015 > Scope and grades | Ordinary Portland Cement - Specification (sixth revision): IS 269:20'
+ [2] IS 269:2015 | Compressive strength | score=1.354 | 'Cement | IS 269:2015 > Compressive strength | Ordinary Portland Cement - Specification (sixth revision): Minim'
+ [3] IS 4031 (Part 6):1988 | Certification and licence | score=1.265 | 'Cement | IS 4031 (Part 6):1988 > Certification and licence | Methods of Physical Tests for Hydraulic Cement: P'
+ [4] IS 8043:1991 | Requirements | score=1.168 | 'Cement | IS 8043:1991 > Requirements | Specification for Hydrophobic Portland Cement: Made from 33 grade OPC c'
+ [5] IS 269:2015 | Physical requirements | score=1.000 | 'Cement | IS 269:2015 > Physical requirements | Ordinary Portland Cement - Specification (sixth revision): Fine'
+ [6] Cement Quality Control Order, 2003 | Overview | score=1.000 | 'Cement | Cement Quality Control Order, 2003 > Overview | Cement (Quality Control) Order, 2003: Cement (Quality'
+ [7] Cement Quality Control Order, 2003 | Key facts | score=1.000 | 'Cement | Cement Quality Control Order, 2003 > Key facts | Cement (Quality Control) Order, 2003: Reference: S.O'
+--- graph ---
+ IS 269:2015 kind=standard hl=True badge=mandatory prods=['Ordinary Portland Cement (OPC)'] items=53 [qco:1, scheme:1, law:1, physical:8, strength:17, chemical:11, tests:7, refs:7]
+ IS 4031 (Part 6):1988 kind=standard hl=True badge=method prods=['Test method - compressive strength of mortar cubes'] items=3 [refs:3]
+ links: [{"a": "IS 269:2015", "b": "IS 4031 (Part 6):1988", "tests": [], "refs": ["IS 650:1991"]}]
+--- charts ---
+ strength ages [3, 7, 28] ['IS 269 - 33 Grade', 'IS 269 - 43 Grade', 'IS 269 - 43-S', 'IS 269 - 53 Grade', 'IS 269 - 53-S']
+  compare Compressive strength - 28 day maximum (MPa,max): [('IS 269 - 33 Grade', 48), ('IS 269 - 43 Grade', 58)]
+  compare Compressive strength @ 28 days (MPa,min): [('IS 269 - 33 Grade', 33), ('IS 269 - 43 Grade', 43), ('IS 269 - 43-S', 43), ('IS 269 - 53 Grade', 53), ('IS 269 - 53-S', 53)]
+  compare Fineness (Blaine) (m2/kg,min): [('IS 269', 225), ('IS 269 - 43-S and 53-S', 370)]
+  compare Setting time - initial (min,min): [('IS 269', 30), ('IS 269 - 43-S and 53-S', 120)]
+  compare Soundness (Le Chatelier) (mm,max): [('IS 269', 10), ('IS 269 - 43-S and 53-S', 5)]
+  compare Insoluble residue (%,max): [('IS 269 - 33, 43 and 53', 5.0), ('IS 269 - 43-S and 53-S', 2.0)]
+  compare Loss on ignition (%,max): [('IS 269 - 33 and 43', 5.0), ('IS 269 - 43-S, 53 and 53-S', 4.0)]
+  compare Magnesia (MgO) (%,max): [('IS 269 - 33, 43 and 53', 6.0), ('IS 269 - 43-S and 53-S', 5.0)]
+
+====================================================================================================
+Q: Compare Fe 500 and Fe 500D
+path: input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish | top_score: 0.86 | named: []
+std_ids: ['IS 1786:2008', 'Steel and Steel Products (Quality Control) Order, 2024'] | graph_ids: ['IS 1786:2008']
+--- answer text ---
+**In short:** Here are the closest matching parts of the BIS records for your question.
+
+**Key points**
+- IS 1786:2008 › Bend and rebend tests: Mandrel diameters as multiples of bar size d - Fe 415: bend 3d (up to 20 mm) / 4d (over 20 mm), rebend 5d (up to 10 mm) / 7d (over 10 mm); Fe 415D: bend 2d (up to 20 mm) / 3d (over 20 mm), rebend 4d (up to 10 mm) / 6d (over 10 mm); Fe 415S: bend 2d (up to 20 m [1]
+- IS 1786:2008 › Chemical composition: Maximum percent (ladle): carbon 0.30 for Fe 415, 500, 550 and 600 and 0.25 for D and S grades. Sulphur and phosphorus each 0.060 (Fe 415), 0.055 (Fe 500), 0.055/0.050 (Fe 550), 0.045 (Fe 415D/415S) and 0.040 (Fe 500D, 500S, 550D, 600); S+P 0.110, 0.105, 0.100, [2]
+- IS 1786:2008 › Mechanical properties: Minimum yield, tensile strength, TS/YS ratio and elongation (gauge 5.65 root A): Fe 415 - 415, 485, 1.10, 14.5 percent. Fe 415D - 415, 500, 1.12, 1
+--- sources ---
+ [1] IS 1786:2008 | Bend and rebend tests | score=1.049 | 'Steel | IS 1786:2008 > Bend and rebend tests | High Strength Deformed Steel Bars and Wires for Concrete Reinfo'
+ [2] IS 1786:2008 | Chemical composition | score=1.037 | 'Steel | IS 1786:2008 > Chemical composition | High Strength Deformed Steel Bars and Wires for Concrete Reinfor'
+ [3] IS 1786:2008 | Mechanical properties | score=1.034 | 'Steel | IS 1786:2008 > Mechanical properties | High Strength Deformed Steel Bars and Wires for Concrete Reinfo'
+ [4] IS 1786:2008 | Scope and grades | score=1.006 | 'Steel | IS 1786:2008 > Scope and grades | High Strength Deformed Steel Bars and Wires for Concrete Reinforceme'
+ [5] Steel and Steel Products (Quality Control) Order, 2024 | Overview | score=1.000 | 'Steel | Steel and Steel Products (Quality Control) Order, 2024 > Overview | Steel and Steel Products (Quality '
+ [6] Steel and Steel Products (Quality Control) Order, 2024 | Key facts | score=1.000 | 'Steel | Steel and Steel Products (Quality Control) Order, 2024 > Key facts | Steel and Steel Products (Quality'
+--- graph ---
+ IS 1786:2008 kind=standard hl=True badge=mandatory prods=['TMT / high strength deformed reinforcement bars'] items=94 [qco:3, scheme:1, law:1, mechanical:41, chemical:39, tests:4, refs:5]
+ links: []
+--- charts ---
+  compare Elongation (%,min): [('IS 1786 - Fe 415', 14.5), ('IS 1786 - Fe 415D', 18.0), ('IS 1786 - Fe 415S', 20.0), ('IS 1786 - Fe 500', 12.0), ('IS 1786 - Fe 500D', 16.0), ('IS 1786 - Fe 500S', 18.0), ('IS 1786 - Fe 550', 10.0), ('IS 1786 - Fe 550D', 14.5), ('IS 1786 - Fe 600', 10.0)]
+  compare TS/YS ratio (,min): [('IS 1786 - Fe 415', 1.1), ('IS 1786 - Fe 415D', 1.12), ('IS 1786 - Fe 415S', 1.25), ('IS 1786 - Fe 500', 1.08), ('IS 1786 - Fe 500D', 1.1), ('IS 1786 - Fe 500S', 1.25), ('IS 1786 - Fe 550', 1.06), ('IS 1786 - Fe 550D', 1.08), ('IS 1786 - Fe 600', 1.06)]
+  compare Tensile strength (MPa,min): [('IS 1786 - Fe 415', 485), ('IS 1786 - Fe 415D', 500), ('IS 1786 - Fe 500', 545), ('IS 1786 - Fe 500D', 565), ('IS 1786 - Fe 550', 585), ('IS 1786 - Fe 550D', 600), ('IS 1786 - Fe 600', 660)]
+  compare Total elongation at max force (%,min): [('IS 1786 - Fe 415D', 5), ('IS 1786 - Fe 415S', 10), ('IS 1786 - Fe 500D', 5), ('IS 1786 - Fe 500S', 8), ('IS 1786 - Fe 550D', 5)]
+  compare Yield stress (MPa,min): [('IS 1786 - Fe 415', 415), ('IS 1786 - Fe 415D', 415), ('IS 1786 - Fe 415S', 415), ('IS 1786 - Fe 500', 500), ('IS 1786 - Fe 500D', 500), ('IS 1786 - Fe 500S', 500), ('IS 1786 - Fe 550', 550), ('IS 1786 - Fe 550D', 550), ('IS 1786 - Fe 600', 600)]
+  compare Yield stress - maximum (MPa,max): [('IS 1786 - Fe 415S', 540), ('IS 1786 - Fe 500S', 625)]
+  compare Carbon (%,max): [('IS 1786 - Fe 415', 0.3), ('IS 1786 - Fe 415D', 0.25), ('IS 1786 - Fe 415S', 0.25), ('IS 1786 - Fe 500', 0.3), ('IS 1786 - Fe 500D', 0.25), ('IS 1786 - Fe 500S', 0.25), ('IS 1786 - Fe 550', 0.3), ('IS 1786 - Fe 550D', 0.25), ('IS 1786 - Fe 600', 0.3)]
+  compare Phosphorus (%,max): [('IS 1786 - Fe 415', 0.06), ('IS 1786 - Fe 415D', 0.045), ('IS 1786 - Fe 415S', 0.045), ('IS 1786 - Fe 500', 0.055), ('IS 1786 - Fe 500D', 0.04), ('IS 1786 - Fe 500S', 0.04), ('IS 1786 - Fe 550', 0.05), ('IS 1786 - Fe 550D', 0.04), ('IS 1786 - Fe 600', 0.04)]
+
+====================================================================================================
+Q: Is ISI mark mandatory for OPC cement?
+path: input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish | top_score: 0.886 | named: []
+std_ids: ["Buying cement legally - buyer's checklist", 'Cement Quality Control Order, 2003', 'IS 16993:2018'] | graph_ids: ["Buying cement legally - buyer's checklist", 'Cement Quality Control Order, 2003', 'IS 16993:2018']
+--- answer text ---
+**In short:** Here are the closest matching parts of the BIS records for your question.
+
+**Key points**
+- Buying cement legally - buyer's checklist › Checklist for buyers: Check that the bag carries the ISI Mark, a BIS licence number and the IS number of the cement type you ordered, for example IS 269 for OPC or IS 1489 (Part 1) for PPC. Licence details can be checked with BIS, for example through the BIS Care app or bis.gov.in. [1]
+- Cement Quality Control Order, 2003 › Key facts: Reference: S.O. No. 191(E), dated 17 Feb 2003 (as listed by BIS); Scheme: Scheme-I (ISI Mark) of the BIS Conformity Assessment Regulations, 2018; Covers: 16 cement standards: IS 269 (OPC), IS 1489 Parts 1 and 2 (PPC), IS 455 (PSC), IS 3466 (masonry), IS 6452 ( [2]
+- IS 16993:2018 › Marking and legal sale: ISI marking rules for IS 16993:2018: ISI Mark with the BIS licence number (CM/L-...) and this IS number on
+--- sources ---
+ [1] Buying cement legally - buyer's checklist | Checklist for buyers | score=1.133 | "Cement | Buying cement legally - buyer's checklist > Checklist for buyers | How a buyer can check that cement "
+ [2] Cement Quality Control Order, 2003 | Key facts | score=1.131 | 'Cement | Cement Quality Control Order, 2003 > Key facts | Cement (Quality Control) Order, 2003: Reference: S.O'
+ [3] IS 16993:2018 | Marking and legal sale | score=0.963 | 'Cement | IS 16993:2018 > Marking and legal sale | Microfine Ordinary Portland Cement - Specification: ISI mark'
+ [4] Cement Quality Control Order, 2003 | What it means | score=0.953 | 'Cement | Cement Quality Control Order, 2003 > What it means | Cement (Quality Control) Order, 2003: Cement und'
+--- graph ---
+ Buying cement legally - buyer's checklist kind=regulation hl=True badge=None prods=['Procedure'] items=9 [issued:1, facts:5, covers:3]
+ Cement Quality Control Order, 2003 kind=regulation hl=True badge=None prods=['QCO'] items=17 [facts:5, covers:12]
+ IS 16993:2018 kind=standard hl=False badge=mandatory prods=['Microfine Ordinary Portland Cement'] items=21 [qco:1, scheme:1, law:1, physical:6, strength:3, chemical:6, tests:2, refs:1]
+ links: [{"a": "Buying cement legally - buyer's checklist", "b": "IS 16993:2018", "tests": [], "refs": ["Cement Quality Control Order, 2003"]}]
+--- charts ---
+ strength ages [3, 7, 28] ['IS 16993 - Microfine']
+
+====================================================================================================
+Q: What is the penalty for selling without ISI mark?
+path: input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish | top_score: 0.869 | named: []
+std_ids: ['Cement Quality Control Order, 2003', 'BIS Act, 2016', 'Surveillance and enforcement', 'IS 269:2015'] | graph_ids: ['Cement Quality Control Order, 2003', 'BIS Act, 2016', 'Surveillance and enforcement']
+--- answer text ---
+**In short:** Here are the closest matching parts of the BIS records for your question.
+
+**Key points**
+- Cement Quality Control Order, 2003 › What it means: Cement under these standards must carry the Standard Mark (ISI Mark) under a BIS Scheme-I licence. Under the BIS Act, 2016, no person may manufacture, import, distribute, sell, store or exhibit for sale goods covered by such an order without the Standard Mark  [1]
+- BIS Act, 2016 › Penalties: Section 29(3): anyone who contravenes section 17 is punishable with imprisonment up to two years, or a fine of not less than two lakh rupees for the first contravention and not less than five lakh rupees for second and later contraventions, which may extend to [2]
+- Surveillance and enforcement › Search, seizure and action: Certification Officers can inspect and take samples (section 27 of the BIS Act) and search premises or vehicles and seize 
+--- sources ---
+ [1] Cement Quality Control Order, 2003 | What it means | score=1.669 | 'Cement | Cement Quality Control Order, 2003 > What it means | Cement (Quality Control) Order, 2003: Cement und'
+ [2] BIS Act, 2016 | Penalties | score=1.553 | 'ISI Mark | BIS Act, 2016 > Penalties | Bureau of Indian Standards Act, 2016 (11 of 2016): Section 29(3): anyon'
+ [3] Surveillance and enforcement | Search, seizure and action | score=1.552 | 'ISI Mark | Surveillance and enforcement > Search, seizure and action | How BIS enforces the ISI Mark and Quali'
+ [4] IS 269:2015 | Marking and legal sale | score=1.161 | 'Cement | IS 269:2015 > Marking and legal sale | Ordinary Portland Cement - Specification (sixth revision): ISI'
+--- graph ---
+ Cement Quality Control Order, 2003 kind=regulation hl=True badge=None prods=['QCO'] items=17 [facts:5, covers:12]
+ BIS Act, 2016 kind=regulation hl=True badge=None prods=['Act'] items=12 [facts:12]
+ Surveillance and enforcement kind=regulation hl=False badge=None prods=['Procedure'] items=8 [issued:2, facts:6]
+ links: []
+--- charts ---
+
+====================================================================================================
+Q: IS 4031 setting time test
+path: input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish | top_score: 0.882 | named: ['IS 4031 (Part 5):1988', 'IS 4031 (Part 14):1989']
+std_ids: ['IS 4031 (Part 5):1988', 'IS 4031 (Part 14):1989'] | graph_ids: ['IS 4031 (Part 5):1988', 'IS 4031 (Part 14):1989']
+--- answer text ---
+**In short:** Here are the closest matching parts of the BIS records for your question.
+
+**Key points**
+- IS 4031 (Part 5):1988 › Regulatory status: Part 5 Determination of Initial and Final Setting Times: IS 4031 (Part 5):1988 (Methods of Physical Tests for Hydraulic Cement: Part 5 Determination of Initial and Final Setting Times) - product: Test method - setting time (Vicat). Standard status: Current (me [1]
+- IS 4031 (Part 5):1988 › Marking and legal sale: Part 5 Determination of Initial and Final Setting Times: ISI marking rules for IS 4031 (Part 5):1988: Not applicable Who may sell or purchase: Not applicable [2]
+- IS 4031 (Part 5):1988 › Certification and licence: Part 5 Determination of Initial and Final Setting Times: IS 4031 (Part 5):1988 is certified under Not applicable - test method / apparatus standard (no product certification). Governing order (QCO): Not applicable - refer
+--- sources ---
+ [1] IS 4031 (Part 5):1988 | Regulatory status | score=1.678 | 'Cement | IS 4031 (Part 5):1988 > Regulatory status | Methods of Physical Tests for Hydraulic Cement: Part 5 De'
+ [2] IS 4031 (Part 5):1988 | Marking and legal sale | score=1.671 | 'Cement | IS 4031 (Part 5):1988 > Marking and legal sale | Methods of Physical Tests for Hydraulic Cement: Part'
+ [3] IS 4031 (Part 5):1988 | Certification and licence | score=1.663 | 'Cement | IS 4031 (Part 5):1988 > Certification and licence | Methods of Physical Tests for Hydraulic Cement: P'
+ [4] IS 4031 (Part 14):1989 | Regulatory status | score=1.079 | 'Cement | IS 4031 (Part 14):1989 > Regulatory status | Methods of Physical Tests for Hydraulic Cement: Part 14 '
+ [5] IS 4031 (Part 5):1988 | Procedure | score=1.000 | 'Cement | IS 4031 (Part 5):1988 > Procedure | Methods of Physical Tests for Hydraulic Cement: Part 5 Determinat'
+ [6] IS 4031 (Part 5):1988 | Conditions | score=1.000 | 'Cement | IS 4031 (Part 5):1988 > Conditions | Methods of Physical Tests for Hydraulic Cement: Part 5 Determina'
+ [7] IS 4031 (Part 14):1989 | Procedure | score=1.000 | 'Cement | IS 4031 (Part 14):1989 > Procedure | Methods of Physical Tests for Hydraulic Cement: Part 14 Determin'
+ [8] IS 4031 (Part 14):1989 | Certification and licence | score=1.000 | 'Cement | IS 4031 (Part 14):1989 > Certification and licence | Methods of Physical Tests for Hydraulic Cement: '
+--- graph ---
+ IS 4031 (Part 5):1988 kind=standard hl=True badge=method prods=['Test method - setting time (Vicat)'] items=2 [refs:2]
+ IS 4031 (Part 14):1989 kind=standard hl=True badge=method prods=['Test method - false set'] items=1 [refs:1]
+ links: [{"a": "IS 4031 (Part 5):1988", "b": "IS 4031 (Part 14):1989", "tests": [], "refs": ["IS 5513:1996"]}]
+--- charts ---

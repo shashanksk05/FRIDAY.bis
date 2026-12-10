@@ -1,0 +1,772 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "llm_state": "ok",
+  "store": "Local (in-memory fallback)",
+  "results": [
+    {
+      "id": "strength_53",
+      "q": "What is the minimum compressive strength of 53 grade OPC cement at 28 days?",
+      "history": false,
+      "path": [
+        "input_guard",
+        "condense",
+        "scope_guard",
+        "retrieve",
+        "add_named",
+        "expand_graph",
+        "generate",
+        "check_answer",
+        "finish"
+      ],
+      "attempts": 1,
+      "problems_final": [],
+      "blocked_by": null,
+      "generated": true,
+      "note": "",
+      "search_q": "What is the minimum compressive strength of 53 grade OPC cement at 28 days?",
+      "secs": 1.66,
+      "extractive": false,
+      "answer": "**In short:** The minimum compressive strength of 53 grade Ordinary Portland Cement (OPC) at 28 days is 53 MPa [2], [4].\n\n**Key points**\n- The number in the grade name (like 53) represents the minimum compressive strength in MPa (Megapascals) at 28 days [1].\n- For OPC 53, the strength is measured using 1:3 mortar cubes [2].\n- This grade must reach at least 27 MPa at 72 hours and 37 MPa at 168 hours [2].\n- All cement covered under the Cement (Quality Control) Order, 2003, must carry the ISI Mark (a certification mark to show the product meets quality standards) [5], [6].",
+      "excerpts": [
+        {
+          "n": 1,
+          "std": "IS 269:2015",
+          "section": "Scope and grades",
+          "text": "Cement | IS 269:2015 > Scope and grades | Ordinary Portland Cement - Specification (sixth revision): IS 269:2015 specifies Ordinary Portland Cement in five grades: OPC 33, OPC 43, OPC 53, OPC 43-S and OPC 53-S. The number is the minimum 28-day compressive strength in MPa. The S grades are made for concrete railway sleepers and carry tighter fineness, soundness, setting-time and chemical limits."
+        },
+        {
+          "n": 2,
+          "std": "IS 269:2015",
+          "section": "Compressive strength",
+          "text": "Cement | IS 269:2015 > Compressive strength | Ordinary Portland Cement - Specification (sixth revision): Minimum strength of 1:3 mortar cubes (IS 4031 Part 6) at 72 +/- 1 h, 168 +/- 2 h and 672 +/- 4 h. OPC 33: 16, 22 and 33 MPa, with a 28-day maximum of 48 MPa. OPC 43: 23, 33 and 43 MPa, with a 28-day maximum of 58 MPa. OPC 43-S: 23, 37.5 and 43 MPa. OPC 53: 27, 37 and 53 MPa. OPC 53-S: 27, 37.5 and 53 MPa. Transverse strength by IS 4031 (Part 8) is optional by agreement."
+        },
+        {
+          "n": 3,
+          "std": "IS 8043:1991",
+          "section": "Requirements",
+          "text": "Cement | IS 8043:1991 > Requirements | Specification for Hydrophobic Portland Cement: Made from 33 grade OPC clinker with a hydrophobic agent of 0.1 to 0.5 percent by mass of clinker. Fineness (Blaine) at least 350 m2/kg. Soundness, setting time and chemical requirements as for IS 269. Compressive strength (1:3 by mass, P/4 + 3.0 percent water) at least 15.69 MPa at 72 h, 21.57 MPa at 168 h and 30.40 MPa at 672 h. Hydrophobicity is checked by the test in Annex B of the standard."
+        },
+        {
+          "n": 4,
+          "std": "BIS cement standards family",
+          "section": "Grades at a glance",
+          "text": "Cement | BIS cement standards family > Grades at a glance | Indian Standards for cement - the complete family: OPC 33/43/53 reach at least 33, 43 and 53 MPa at 28 days. PPC, PSC, white and SRC need at least 33 MPa; low heat cement 35 MPa; composite cement and LC3 43 MPa. Rapid hardening cement must reach 16 MPa at 1 day and high alumina cement 30 MPa at 1 day. Masonry cement needs only 5 MPa at 28 days."
+        },
+        {
+          "n": 5,
+          "std": "Cement Quality Control Order, 2003",
+          "section": "Overview",
+          "text": "Cement | Cement Quality Control Order, 2003 > Overview | Cement (Quality Control) Order, 2003: Cement (Quality Control) Order, 2003 (QCO). Makes the ISI Mark (BIS Scheme-I licence) compulsory for 16 cement standards; BIS lists it as S.O. 191(E) dated 17 Feb 2003. Issued by: Central Government - certification under BIS Scheme-I. Reference: S.O. 191(E). Date: 17 Feb 2003. Status: Listed by BIS under Scheme-I (ISI Mark) compulsory certification."
+        },
+        {
+          "n": 6,
+          "std": "Cement Quality Control Order, 2003",
+          "section": "Key facts",
+          "text": "Cement | Cement Quality Control Order, 2003 > Key facts | Cement (Quality Control) Order, 2003: Reference: S.O. No. 191(E), dated 17 Feb 2003 (as listed by BIS); Scheme: Scheme-I (ISI Mark) of the BIS Conformity Assessment Regulations, 2018; Covers: 16 cement standards: IS 269 (OPC), IS 1489 Parts 1 and 2 (PPC), IS 455 (PSC), IS 3466 (masonry), IS 6452 (high alumina), IS 6909 (supersulphated), IS 8041 (rapid hardening), IS 8042 (white), IS 8043 (hydrophobic), IS 8229 (oil well), IS 12330 (sulphate resisting), IS 12600 (low heat), IS 16415 (composite), IS 16993 (microfine OPC) and IS 15895:2018 (high alumina refractory); Not listed: IS 18189 (LC3) does not appear under this Order on BIS's Scheme-I list; Penalty: Selling or making covered cement without the Standard Mark contravenes section 17 of the BIS Act, 2016, punishable under section 29(3)."
+        }
+      ],
+      "graph_ids": [
+        "IS 269:2015",
+        "BIS cement standards family",
+        "Cement Quality Control Order, 2003"
+      ],
+      "llm_calls": [
+        {
+          "kind": "You are FRIDAY, a friendly assistant tha",
+          "max_tokens": 800,
+          "secs": 1.39,
+          "out": "**In short:** The minimum compressive strength of 53 grade Ordinary Portland Cement (OPC) at 28 days is 53 MPa [2], [4].\n\n**Key points**\n- The number in the grade name (like 53) represents the minimum compressive strength in MPa (Megapascals) at 28 days [1].\n- For OPC 53, the strength is measured using 1:3 mortar cubes [2].\n- This grade must reach at least 27 MPa at 72 hours and 37 MPa at 168 hours [2].\n- All cement covered under the Cement (Quality Control) Order, 2003, must carry the ISI Mark (a certification mark to show the product meets quality standards) [5], [6]."
+        }
+      ],
+      "attempt_checks": [
+        []
+      ]
+    },
+    {
+      "id": "fe500_vs_500d",
+      "q": "What is the difference between Fe 500 and Fe 500D TMT bars?",
+      "history": false,
+      "path": [
+        "input_guard",
+        "condense",
+        "scope_guard",
+        "retrieve",
+        "add_named",
+        "expand_graph",
+        "generate",
+        "check_answer",
+        "finish"
+      ],
+      "attempts": 1,
+      "problems_final": [],
+      "blocked_by": null,
+      "generated": true,
+      "note": "",
+      "search_q": "What is the difference between Fe 500 and Fe 500D TMT bars?",
+      "secs": 4.34,
+      "extractive": false,
+      "answer": "**In short:** The main difference is that Fe 500D provides higher ductility (the ability to stretch without breaking) and better performance during bending compared to Fe 500 [2], [3].\n\n**Key points**\n- Fe 500D has a higher minimum elongation of 16.0 percent, whereas Fe 500 has 12.0 percent [3].\n- Fe 500D requires stricter chemical limits, with a maximum carbon content of 0.25 percent compared to 0.30 percent for Fe 500 [4].\n- Fe 500D has better bend and rebend test requirements, allowing for smaller mandrel diameters (the tool used to bend the bar) than Fe 500 [2].\n- Both grades are high-strength deformed steel bars used for concrete reinforcement [1].\n\n**Good to know**\n- All steel bars must conform to the relevant Indian Standard and carry the Standard Mark under a valid BIS licence as per the Steel Quality Control Order [5], [6].",
+      "excerpts": [
+        {
+          "n": 1,
+          "std": "IS 1786:2008",
+          "section": "Scope and grades",
+          "text": "Steel | IS 1786:2008 > Scope and grades | High Strength Deformed Steel Bars and Wires for Concrete Reinforcement - Specification (fourth revision): IS 1786:2008 covers high strength deformed steel bars and wires for concrete reinforcement, made by hot rolling with or without in-line controlled cooling (TMT), cold working, or both. Grades: Fe 415, Fe 415D, Fe 415S, Fe 500, Fe 500D, Fe 500S, Fe 550, Fe 550D and Fe 600. The figure after Fe is the specified minimum 0.2 percent proof stress or yield stress in N/mm2. Bars re-rolled from plates, rails or material of unknown history are not acceptable."
+        },
+        {
+          "n": 2,
+          "std": "IS 1786:2008",
+          "section": "Bend and rebend tests",
+          "text": "Steel | IS 1786:2008 > Bend and rebend tests | High Strength Deformed Steel Bars and Wires for Concrete Reinforcement - Specification (fourth revision): Mandrel diameters as multiples of bar size d - Fe 415: bend 3d (up to 20 mm) / 4d (over 20 mm), rebend 5d (up to 10 mm) / 7d (over 10 mm); Fe 415D: bend 2d (up to 20 mm) / 3d (over 20 mm), rebend 4d (up to 10 mm) / 6d (over 10 mm); Fe 415S: bend 2d (up to 20 mm) / 3d (over 20 mm), rebend 4d (up to 10 mm) / 6d (over 10 mm); Fe 500: bend 4d (up to 20 mm) / 5d (over 20 mm), rebend 5d (up to 10 mm) / 7d (over 10 mm); Fe 500D: bend 3d (up to 20 mm) / 4d (over 20 mm), rebend 4d (up to 10 mm) / 6d (over 10 mm); Fe 500S: bend 3d (up to 20 mm) / 4d (over 20 mm), rebend 4d (up to 10 mm) / 6d (over 10 mm); Fe 550: bend 5d (up to 20 mm) / 6d (over 20 mm), rebend 7d (up to 10 mm) / 8d (over 10 mm); Fe 550D: bend 4d (up to 20 mm) / 5d (over 20 mm), rebend 6d (up to 10 mm) / 7d (over 10 mm);"
+        },
+        {
+          "n": 3,
+          "std": "IS 1786:2008",
+          "section": "Mechanical properties",
+          "text": "Steel | IS 1786:2008 > Mechanical properties | High Strength Deformed Steel Bars and Wires for Concrete Reinforcement - Specification (fourth revision): Minimum yield, tensile strength, TS/YS ratio and elongation (gauge 5.65 root A): Fe 415 - 415, 485, 1.10, 14.5 percent. Fe 415D - 415, 500, 1.12, 18.0 percent, Agt 5 percent. Fe 415S - 415 (maximum 540), TS/YS 1.25, 20.0 percent, Agt 10 percent. Fe 500 - 500, 545, 1.08, 12.0 percent. Fe 500D - 500, 565, 1.10, 16.0 percent, Agt 5 percent. Fe 500S - 500 (maximum 625), TS/YS 1.25, 18.0 percent, Agt 8 percent. Fe 550 - 550, 585, 1.06, 10.0 percent. Fe 550D - 550, 600, 1.08, 14.5 percent, Agt 5 percent. Fe 600 - 600, 660, 1.06, 10.0 percent. Agt (total elongation at maximum force) applies where the purchaser specifies it."
+        },
+        {
+          "n": 4,
+          "std": "IS 1786:2008",
+          "section": "Chemical composition",
+          "text": "Steel | IS 1786:2008 > Chemical composition | High Strength Deformed Steel Bars and Wires for Concrete Reinforcement - Specification (fourth revision): Maximum percent (ladle): carbon 0.30 for Fe 415, 500, 550 and 600 and 0.25 for D and S grades. Sulphur and phosphorus each 0.060 (Fe 415), 0.055 (Fe 500), 0.055/0.050 (Fe 550), 0.045 (Fe 415D/415S) and 0.040 (Fe 500D, 500S, 550D, 600); S+P 0.110, 0.105, 0.100, 0.085 and 0.075 respectively. Carbon equivalent at most 0.42 percent without micro-alloying and 0.53 percent with micro- or low-alloying. Nitrogen at most 0.012 percent (up to 0.025 with nitrogen-binding elements). Micro-alloying elements (Nb, V, B, Ti) at most 0.30 percent in total. Product analysis tolerance over the limit: C 0.02, S 0.005, P 0.005, S+P 0.010."
+        },
+        {
+          "n": 5,
+          "std": "Steel and Steel Products (Quality Control) Order, 2024",
+          "section": "Overview",
+          "text": "Steel | Steel and Steel Products (Quality Control) Order, 2024 > Overview | Steel and Steel Products (Quality Control) Order, 2024: Steel and Steel Products (Quality Control) Order, 2024 (QCO). Ministry of Steel order making BIS certification compulsory for listed steel products: they must conform to the IS, bear the Standard Mark under a licence, and each consignment needs a Test Certificate with the mark. Issued by: Ministry of Steel, Government of India. Reference: File No. S-20011/5/2024-TECH. Date: 2024. Status: In force with per-item schedules and deferrals."
+        },
+        {
+          "n": 6,
+          "std": "Steel and Steel Products (Quality Control) Order, 2024",
+          "section": "Key facts",
+          "text": "Steel | Steel and Steel Products (Quality Control) Order, 2024 > Key facts | Steel and Steel Products (Quality Control) Order, 2024: Issued by: Ministry of Steel, under sections 16, 17 and 25(3) of the BIS Act, 2016; Products must: Conform to the corresponding Indian Standard (clause 3a); Test Certificate: Each consignment accompanied by a Test Certificate bearing the Standard Mark (clause 3b); Mark and licence: Product must bear the Standard Mark under a licence per Scheme-I of Schedule II of the BIS Conformity Assessment Regulations, 2018 (clause 4a); Non-conforming goods: Disposed of as scrap without breaching section 17(1)(b) (clause 4b); Enforcing authority: BIS is the certifying and enforcing authority (clause 5); Penalty: Contravention punishable under section 29 of the BIS Act, 2016 (clause 6); Export exemption: Steel made domestically for export to a foreign buyer's other specification is excluded (clause 2); Reference: S.O. 3716(E), 29 Aug 2024 (consolidates earlier steel QCOs); Total standards: 151 carbon, alloy and stainless steel standards notified 2012-2024 (Ministry of Steel); Schedule 1 additions (2024): IS 18316, IS 18384, IS 18385, IS 18513, IS 1469 (ferromolybdenum), IS 1466 (ferrovanadium) - dates 'to be decided' in the notification copy."
+        }
+      ],
+      "graph_ids": [
+        "IS 1786:2008",
+        "Steel and Steel Products (Quality Control) Order, 2024"
+      ],
+      "llm_calls": [
+        {
+          "kind": "You are FRIDAY, a friendly assistant tha",
+          "max_tokens": 800,
+          "secs": 4.23,
+          "out": "**In short:** The main difference is that Fe 500D provides higher ductility (the ability to stretch without breaking) and better performance during bending compared to Fe 500 [2], [3].\n\n**Key points**\n- Fe 500D has a higher minimum elongation of 16.0 percent, whereas Fe 500 has 12.0 percent [3].\n- Fe 500D requires stricter chemical limits, with a maximum carbon content of 0.25 percent compared to 0.30 percent for Fe 500 [4].\n- Fe 500D has better bend and rebend test requirements, allowing for smaller mandrel diameters (the tool used to bend the bar) than Fe 500 [2].\n- Both grades are high-strength deformed steel bars used for concrete reinforcement [1].\n\n**Good to know**\n- All steel bars must conform to the relevant Indian Standard and carry the Standard Mark under a valid BIS licence as per the Steel Quality Control Order [5], [6]."
+        }
+      ],
+      "attempt_checks": [
+        []
+      ]
+    },
+    {
+      "id": "isi_cement_legal",
+      "q": "Is it legal to sell cement without the ISI mark?",
+      "history": false,
+      "path": [
+        "input_guard",
+        "condense",
+        "scope_guard",
+        "retrieve",
+        "add_named",
+        "expand_graph",
+        "generate",
+        "check_answer",
+        "finish"
+      ],
+      "attempts": 1,
+      "problems_final": [],
+      "blocked_by": null,
+      "generated": true,
+      "note": "",
+      "search_q": "Is it legal to sell cement without the ISI mark?",
+      "secs": 2.57,
+      "extractive": false,
+      "answer": "**In short:** No, it is not legal to sell cement covered by the Quality Control Order without the ISI mark.\n\n**Key points**\n- Cement must carry the Standard Mark (ISI Mark) under a valid BIS licence to be sold or distributed [1], [3].\n- The Cement (Quality Control) Order, 2003, prohibits the sale, storage, or exhibition of such cement without this mark [3], [4].\n- Dealers and stockists are legally required to ensure the cement they sell bears the correct mark and licence number [1], [4].\n- Selling unmarked cement that is covered by these standards is a violation of the BIS Act, 2016 [3].\n\n**What you should do**\n1. Check the cement bag for the ISI mark, the BIS licence number (CM/L-...), and the correct IS number [2], [4].\n2. Verify the licence details using the BIS Care app or by visiting bis.gov.in [2], [4].\n3. Do not purchase or accept cement if it does not have these markings [2], [4].\n\n**Good to know**\n- You can check the official status of any licence on the BIS website at bis.gov.in [2], [4].",
+      "excerpts": [
+        {
+          "n": 1,
+          "std": "IS 12600:1989",
+          "section": "Marking and legal sale",
+          "text": "Cement | IS 12600:1989 > Marking and legal sale | Specification for Low Heat Portland Cement: ISI marking rules for IS 12600:1989: ISI Mark with the BIS licence number (CM/L-...) and this IS number on the bag/label, exactly as granted in the licence. Who may sell or purchase: Manufacturers, dealers and stockists must not sell or distribute cement of this type unless it bears the Standard Mark under a valid licence."
+        },
+        {
+          "n": 2,
+          "std": "Buying cement legally - buyer's checklist",
+          "section": "Key facts",
+          "text": "Cement | Buying cement legally - buyer's checklist > Key facts | How a buyer can check that cement is legally sold: Look for: ISI Mark on the bag; Licence number: BIS licence number printed with the mark (in the form CM/L-...); IS number: Must match the cement type you ordered (e.g. IS 269 for OPC, IS 1489 for PPC); Verify: Check licence details with BIS (BIS Care app or bis.gov.in); If missing: Do not buy; a dealer may not legally sell covered cement without the mark."
+        },
+        {
+          "n": 3,
+          "std": "Cement Quality Control Order, 2003",
+          "section": "What it means",
+          "text": "Cement | Cement Quality Control Order, 2003 > What it means | Cement (Quality Control) Order, 2003: Cement under these standards must carry the Standard Mark (ISI Mark) under a BIS Scheme-I licence. Under the BIS Act, 2016, no person may manufacture, import, distribute, sell, store or exhibit for sale goods covered by such an order without the Standard Mark except under a valid licence (section 17); the penalty is set by section 29(3)."
+        },
+        {
+          "n": 4,
+          "std": "Buying cement legally - buyer's checklist",
+          "section": "Checklist for buyers",
+          "text": "Cement | Buying cement legally - buyer's checklist > Checklist for buyers | How a buyer can check that cement is legally sold: Check that the bag carries the ISI Mark, a BIS licence number and the IS number of the cement type you ordered, for example IS 269 for OPC or IS 1489 (Part 1) for PPC. Licence details can be checked with BIS, for example through the BIS Care app or bis.gov.in. Under the Cement Quality Control Order a dealer must not sell or distribute cement that does not conform to the specified standard, so unmarked covered cement should not be bought."
+        }
+      ],
+      "graph_ids": [
+        "IS 12600:1989",
+        "Cement Quality Control Order, 2003",
+        "Buying cement legally - buyer's checklist"
+      ],
+      "llm_calls": [
+        {
+          "kind": "You are FRIDAY, a friendly assistant tha",
+          "max_tokens": 800,
+          "secs": 2.5,
+          "out": "**In short:** No, it is not legal to sell cement covered by the Quality Control Order without the ISI mark.\n\n**Key points**\n- Cement must carry the Standard Mark (ISI Mark) under a valid BIS licence to be sold or distributed [1], [3].\n- The Cement (Quality Control) Order, 2003, prohibits the sale, storage, or exhibition of such cement without this mark [3], [4].\n- Dealers and stockists are legally required to ensure the cement they sell bears the correct mark and licence number [1], [4].\n- Selling unmarked cement that is covered by these standards is a violation of the BIS Act, 2016 [3].\n\n**What you should do**\n1. Check the cement bag for the ISI mark, the BIS licence number (CM/L-...), and the correct IS number [2], [4].\n2. Verify the licence details using the BIS Care app or by visiting bis.gov.in [2], [4].\n3. Do not purchase or accept cement if it does not have these markings [2], [4].\n\n**Good to know**\n- You can check the official status of any licence on the BIS website at bis.gov.in [2], [4]."
+        }
+      ],
+      "attempt_checks": [
+        []
+      ]
+    },
+    {
+      "id": "penalty",
+      "q": "What is the penalty under the BIS Act for selling products without a valid ISI mark?",
+      "history": false,
+      "path": [
+        "input_guard",
+        "condense",
+        "scope_guard",
+        "retrieve",
+        "add_named",
+        "expand_graph",
+        "generate",
+        "check_answer",
+        "finish"
+      ],
+      "attempts": 1,
+      "problems_final": [],
+      "blocked_by": null,
+      "generated": true,
+      "note": "",
+      "search_q": "What is the penalty under the BIS Act for selling products without a valid ISI mark?",
+      "secs": 6.3,
+      "extractive": false,
+      "answer": "**In short:** The penalty for selling notified goods without a valid ISI mark (Standard Mark) depends on the specific section of the BIS Act that is violated.\n\n**Key points**\n- Violating section 11 or 26(1) can lead to a fine of up to Rs 5 lakh [2].\n- Violating section 14(6), 14(8), or 15 can result in imprisonment of up to 1 year, a fine of at least Rs 1 lakh (up to 5 times the value of the goods), or both [2].\n- It is illegal to sell, store, or exhibit for sale any notified goods without a valid BIS licence [1], [2], [3].\n- You cannot apply the Standard Mark to goods that do not meet the required Indian Standard [2], [3].\n\n**What you should do**\n1. Check if your product is covered under a QCO (a government order that makes certification compulsory) [3].\n2. Ensure you hold a valid BIS licence before manufacturing or selling notified goods [1], [4].\n3. Verify that the ISI mark and your licence number (CM/L-...) are displayed correctly on your product packaging [4].\n\n**Good to know**\n- You can verify the status of a licence or check if a product is under mandatory certification by visiting bis.gov.in.",
+      "excerpts": [
+        {
+          "n": 1,
+          "std": "Cement Quality Control Order, 2003",
+          "section": "What it means",
+          "text": "Cement | Cement Quality Control Order, 2003 > What it means | Cement (Quality Control) Order, 2003: Cement under these standards must carry the Standard Mark (ISI Mark) under a BIS Scheme-I licence. Under the BIS Act, 2016, no person may manufacture, import, distribute, sell, store or exhibit for sale goods covered by such an order without the Standard Mark except under a valid licence (section 17); the penalty is set by section 29(3)."
+        },
+        {
+          "n": 2,
+          "std": "BIS Act, 2016",
+          "section": "Key facts",
+          "text": "ISI Mark | BIS Act, 2016 > Key facts | Bureau of Indian Standards Act, 2016 (11 of 2016): Section 2(40): Defines the Standard Mark: the mark specified by BIS, including the Hallmark, representing conformity to an Indian Standard; Section 9(1)(d): Empowers BIS to enter and search places, premises or vehicles and inspect and seize goods, articles and documents; Sections 12 and 13: BIS notifies conformity assessment schemes and grants licences or certificates of conformity to use the Standard Mark; Section 16: The Central Government may notify goods, articles, processes, systems or services that must conform to a standard and use the Standard Mark compulsorily; Section 17(1): No person shall manufacture, import, distribute, sell, hire, lease, store or exhibit for sale notified goods without a Standard Mark except under a valid licence, or apply the Mark to goods that do not conform; Section 17(2) and (3): No public claim of conformity without a valid licence or certificate; no use of the Standard Mark or an imitation without a valid licence; Sections 27 and 28: Certification Officers may inspect operations, take samples, and search for and seize goods and documents; Section 29(1): Contravening section 11 or 26(1): fine up to Rs 5 lakh; Section 29(2): Contravening section 14(6), 14(8) or 15: imprisonment up to 1 year, or fine of at least Rs 1 lakh up to 5 times the value of the goods, or both;"
+        },
+        {
+          "n": 3,
+          "std": "BIS Act, 2016",
+          "section": "Compulsory certification",
+          "text": "ISI Mark | BIS Act, 2016 > Compulsory certification | Bureau of Indian Standards Act, 2016 (11 of 2016): Under section 16(1) the Central Government may notify goods, articles, processes, systems or services, or essential requirements, that must conform to a standard, and direct compulsory use of the Standard Mark under a licence or certificate of conformity. Section 17(1) then bars anyone from manufacturing, importing, distributing, selling, hiring, leasing, storing or exhibiting for sale such goods without a Standard Mark except under a valid licence, or applying the Mark to goods that do not conform to the relevant standard. Quality Control Orders, such as the steel QCO, cite sections 16, 17 and 25(3)."
+        },
+        {
+          "n": 4,
+          "std": "IS 269:2015",
+          "section": "Marking and legal sale",
+          "text": "Cement | IS 269:2015 > Marking and legal sale | Ordinary Portland Cement - Specification (sixth revision): ISI marking rules for IS 269:2015: ISI Mark with the BIS licence number (CM/L-...) and this IS number on the bag/label, exactly as granted in the licence. Who may sell or purchase: Manufacturers, dealers and stockists must not sell or distribute cement of this type unless it bears the Standard Mark under a valid licence."
+        }
+      ],
+      "graph_ids": [
+        "BIS Act, 2016",
+        "Cement Quality Control Order, 2003",
+        "IS 269:2015"
+      ],
+      "llm_calls": [
+        {
+          "kind": "You are FRIDAY, a friendly assistant tha",
+          "max_tokens": 800,
+          "secs": 5.13,
+          "out": "**In short:** The penalty for selling notified goods without a valid ISI mark (Standard Mark) depends on the specific section of the BIS Act that is violated.\n\n**Key points**\n- Violating section 11 or 26(1) can lead to a fine of up to Rs 5 lakh [2].\n- Violating section 14(6), 14(8), or 15 can result in imprisonment of up to 1 year, a fine of at least Rs 1 lakh (up to 5 times the value of the goods), or both [2].\n- It is illegal to sell, store, or exhibit for sale any notified goods without a valid BIS licence [1], [2], [3].\n- You cannot apply the Standard Mark to goods that do not meet the required Indian Standard [2], [3].\n\n**What you should do**\n1. Check if your product is covered under a QCO (a government order that makes certification compulsory) [3].\n2. Ensure you hold a valid BIS licence before manufacturing or selling notified goods [1], [4].\n3. Verify that the ISI mark and your licence number (CM/L-...) are displayed correctly on your product packaging [4].\n\n**Good to know**\n- You can verify the status of a licence or check if a product is under mandatory certification by visiting bis.gov.in."
+        }
+      ],
+      "attempt_checks": [
+        []
+      ]
+    },
+    {
+      "id": "licence_howto",
+      "q": "How do I get a BIS licence to use the ISI mark on my product?",
+      "history": false,
+      "path": [
+        "input_guard",
+        "condense",
+        "scope_guard",
+        "retrieve",
+        "add_named",
+        "expand_graph",
+        "generate",
+        "check_answer",
+        "finish"
+      ],
+      "attempts": 1,
+      "problems_final": [],
+      "blocked_by": null,
+      "generated": true,
+      "note": "",
+      "search_q": "How do I get a BIS licence to use the ISI mark on my product?",
+      "secs": 9.81,
+      "extractive": false,
+      "answer": "**In short:** You can obtain a BIS licence by applying through the official BIS portal after ensuring your product meets the relevant Indian Standard.\n\n**Key points**\n- You must submit one application for each specific product, Indian Standard, and factory location [1], [4].\n- BIS will visit your factory to assess your manufacturing and testing capabilities [1], [4].\n- Your product must be tested either at a BIS-recognised lab or at your factory to ensure it meets the standard [4].\n- Once the licence is granted under section 13, you may begin marking your products [4].\n\n**What you should do**\n1. Identify the Indian Standard for your product and check if a QCO (a government order that makes certification compulsory) applies to it [4].\n2. Submit your application online via the BIS portal (manakonline) [4].\n3. Pay the application fee of Rs 1,000 and the inspection fee of Rs 7,000 per man-day [4].\n4. Undergo the preliminary factory visit and product testing process [4].\n\n**Good to know**\n- Always verify the latest requirements and fee structures on bis.gov.in before starting your application.",
+      "excerpts": [
+        {
+          "n": 1,
+          "std": "Scheme-I (ISI Mark)",
+          "section": "How the scheme works",
+          "text": "ISI Mark | Scheme-I (ISI Mark) > How the scheme works | Scheme-I: product certification with the ISI Mark: Under Scheme-I a manufacturer is granted a licence to use the ISI Mark on a product. BIS first assesses the manufacturer's manufacturing and testing capability, then checks that the product conforms to the relevant Indian Standard through testing. The scheme is voluntary in nature, but the Government can make it compulsory for particular products through a Quality Control Order. One licence covers one product and one Indian Standard, and a separate application is needed for each factory."
+        },
+        {
+          "n": 2,
+          "std": "ISI Mark usage rules",
+          "section": "Marking rules",
+          "text": "ISI Mark | ISI Mark usage rules > Marking rules | Rules for using the ISI Mark correctly: The ISI Mark may be used only under a valid licence and only on products that conform to the Indian Standard in the licence. One licence covers one product and one Indian Standard, so the mark cannot be used on varieties outside the licence. The licence number and the IS reference must appear with the mark on the marking or label. Regulation 6 of the Conformity Assessment Regulations sets the conditions of use. If a factory is relocated the licensee must suspend use of the mark and inform BIS."
+        },
+        {
+          "n": 3,
+          "std": "ISI Mark usage rules",
+          "section": "Key facts",
+          "text": "ISI Mark | ISI Mark usage rules > Key facts | Rules for using the ISI Mark correctly: Only under licence: Mark may be used only while the licence is valid; Scope: One licence covers one product and one IS; no use on varieties outside the licence; Marking content: Licence number and IS reference with the mark on the product or label; Conformity: Marked goods must conform to the IS at all times; Factory relocation: Suspend use of the mark and notify BIS; Misuse: Licence can be suspended or cancelled; unmarked sale of covered goods is an offence."
+        },
+        {
+          "n": 4,
+          "std": "ISI licence application process",
+          "section": "Key facts",
+          "text": "ISI Mark | ISI licence application process > Key facts | Steps to obtain an ISI Mark licence: Step 1: Find the Indian Standard for your product and check whether a QCO covers it; Step 2: Apply online on the BIS portal (manakonline); one application per product/IS and per factory; Step 3: Pay application fee (Rs 1,000) and inspection fee (Rs 7,000 per man-day); Step 4: Preliminary BIS factory visit to assess manufacturing and testing capability; Step 5: Product testing: BIS-recognised lab report or tests at the factory; Step 6: Licence granted under section 13; start marking products."
+        }
+      ],
+      "graph_ids": [
+        "Scheme-I (ISI Mark)",
+        "ISI licence application process"
+      ],
+      "llm_calls": [
+        {
+          "kind": "You are FRIDAY, a friendly assistant tha",
+          "max_tokens": 800,
+          "secs": 9.25,
+          "out": "**In short:** You can obtain a BIS licence by applying through the official BIS portal after ensuring your product meets the relevant Indian Standard.\n\n**Key points**\n- You must submit one application for each specific product, Indian Standard, and factory location [1], [4].\n- BIS will visit your factory to assess your manufacturing and testing capabilities [1], [4].\n- Your product must be tested either at a BIS-recognised lab or at your factory to ensure it meets the standard [4].\n- Once the licence is granted under section 13, you may begin marking your products [4].\n\n**What you should do**\n1. Identify the Indian Standard for your product and check if a QCO (a government order that makes certification compulsory) applies to it [4].\n2. Submit your application online via the BIS portal (manakonline) [4].\n3. Pay the application fee of Rs 1,000 and the inspection fee of Rs 7,000 per man-day [4].\n4. Undergo the preliminary factory visit and product testing process [4].\n\n**Good to know**\n- Always verify the latest requirements and fee structures on bis.gov.in before starting your application."
+        }
+      ],
+      "attempt_checks": [
+        []
+      ]
+    },
+    {
+      "id": "is4031_setting",
+      "q": "How is the setting time of cement tested as per IS 4031?",
+      "history": false,
+      "path": [
+        "input_guard",
+        "condense",
+        "scope_guard",
+        "retrieve",
+        "add_named",
+        "expand_graph",
+        "generate",
+        "check_answer",
+        "finish"
+      ],
+      "attempts": 1,
+      "problems_final": [],
+      "blocked_by": null,
+      "generated": true,
+      "note": "",
+      "search_q": "How is the setting time of cement tested as per IS 4031?",
+      "secs": 17.83,
+      "extractive": false,
+      "answer": "**In short:** The setting time of cement is tested using the Vicat apparatus method as described in IS 4031 (Part 5):1988 [2], [5].\n\n**Key points**\n- The test measures the time from when water is added to the cement paste until it reaches its initial and final setting stages [5].\n- Initial setting time is determined when the Vicat needle C stops piercing the block at 5.0 +/- 0.5 mm from the bottom [5].\n- Final setting time is determined when the needle F with its attachment leaves an impression, but the attachment itself does not [5].\n- The test must be conducted in a controlled environment at 27 +/- 2 degrees C with specific humidity requirements [6].\n\n**Good to know**\n- This is a test method standard, not a product certification standard, so you cannot get an ISI mark for the test method itself [4].",
+      "excerpts": [
+        {
+          "n": 1,
+          "std": "Cement testing and certification pathway",
+          "section": "Testing steps",
+          "text": "Cement | Cement testing and certification pathway > Testing steps | How cement is tested and certified for the ISI Mark: Cement samples are drawn as per IS 3535 (sampling of hydraulic cement). Physical tests follow IS 4031: fineness by Blaine air permeability (Part 2), soundness by Le Chatelier and autoclave (Part 3), initial and final setting time (Part 5) and compressive strength of mortar cubes (Part 6). Chemical analysis such as magnesia, sulphate, loss on ignition and insoluble residue follows IS 4032. Strength is checked at 3, 7 and 28 days."
+        },
+        {
+          "n": 2,
+          "std": "IS 4031 (Part 5):1988",
+          "section": "Regulatory status",
+          "text": "Cement | IS 4031 (Part 5):1988 > Regulatory status | Methods of Physical Tests for Hydraulic Cement: Part 5 Determination of Initial and Final Setting Times: IS 4031 (Part 5):1988 (Methods of Physical Tests for Hydraulic Cement: Part 5 Determination of Initial and Final Setting Times) - product: Test method - setting time (Vicat). Standard status: Current (methods standard). Amendments: Check BIS portal for amendments. Supersedes: -."
+        },
+        {
+          "n": 3,
+          "std": "IS 4031 (Part 5):1988",
+          "section": "Marking and legal sale",
+          "text": "Cement | IS 4031 (Part 5):1988 > Marking and legal sale | Methods of Physical Tests for Hydraulic Cement: Part 5 Determination of Initial and Final Setting Times: ISI marking rules for IS 4031 (Part 5):1988: Not applicable Who may sell or purchase: Not applicable"
+        },
+        {
+          "n": 4,
+          "std": "IS 4031 (Part 5):1988",
+          "section": "Certification and licence",
+          "text": "Cement | IS 4031 (Part 5):1988 > Certification and licence | Methods of Physical Tests for Hydraulic Cement: Part 5 Determination of Initial and Final Setting Times: IS 4031 (Part 5):1988 is certified under Not applicable - test method / apparatus standard (no product certification). Governing order (QCO): Not applicable - referred to by the cement product standards. QCO status: Not applicable. Licence: Not applicable - laboratories follow it; BIS-recognised labs are assessed against it."
+        },
+        {
+          "n": 5,
+          "std": "IS 4031 (Part 5):1988",
+          "section": "Procedure",
+          "text": "Cement | IS 4031 (Part 5):1988 > Procedure | Methods of Physical Tests for Hydraulic Cement: Part 5 Determination of Initial and Final Setting Times: Paste is gauged with 0.85 times the water required for standard consistency and timed from the moment water is added. Initial setting time is when Vicat needle C no longer pierces the block beyond 5.0 +/- 0.5 mm from the bottom of the mould. Final setting time is when needle F (with annular attachment) leaves an impression but the attachment does not. Results are reported to the nearest 5 minutes."
+        },
+        {
+          "n": 6,
+          "std": "IS 4031 (Part 5):1988",
+          "section": "Conditions",
+          "text": "Cement | IS 4031 (Part 5):1988 > Conditions | Methods of Physical Tests for Hydraulic Cement: Part 5 Determination of Initial and Final Setting Times: 27 +/- 2 degrees C; moist closet at 27 +/- 2 degrees C and at least 90 percent relative humidity between readings; laboratory humidity not less than 65 percent (2013 amendment)."
+        },
+        {
+          "n": 7,
+          "std": "IS 4031 (Part 14):1989",
+          "section": "Procedure",
+          "text": "Cement | IS 4031 (Part 14):1989 > Procedure | Methods of Physical Tests for Hydraulic Cement: Part 14 Determination of False Set: 500 g cement with about 140 g water is gauged for 3 to 4 minutes and filled into the Vicat mould. The plunger is released exactly 20 s after mixing; water is adjusted so the initial penetration is 28 to 36 mm from the top within 30 s. Five minutes after mixing, the plunger is released again and the final penetration read after 30 s. Percent final penetration P = B/A x 100 (A initial, B final penetration). False set is stiffening that goes away with further mixing without added water; if it does not, it is flash set. Acceptance limits are in the product standards."
+        },
+        {
+          "n": 8,
+          "std": "IS 4031 (Part 14):1989",
+          "section": "Regulatory status",
+          "text": "Cement | IS 4031 (Part 14):1989 > Regulatory status | Methods of Physical Tests for Hydraulic Cement: Part 14 Determination of False Set: IS 4031 (Part 14):1989 (Methods of Physical Tests for Hydraulic Cement: Part 14 Determination of False Set) - product: Test method - false set. Standard status: Current (methods standard). Amendments: Check BIS portal for amendments. Supersedes: -."
+        },
+        {
+          "n": 9,
+          "std": "IS 4031 (Part 14):1989",
+          "section": "Certification and licence",
+          "text": "Cement | IS 4031 (Part 14):1989 > Certification and licence | Methods of Physical Tests for Hydraulic Cement: Part 14 Determination of False Set: IS 4031 (Part 14):1989 is certified under Not applicable - test method / apparatus standard (no product certification). Governing order (QCO): Not applicable - referred to by the cement product standards. QCO status: Not applicable. Licence: Not applicable - laboratories follow it; BIS-recognised labs are assessed against it."
+        }
+      ],
+      "graph_ids": [
+        "IS 4031 (Part 5):1988",
+        "IS 4031 (Part 14):1989"
+      ],
+      "llm_calls": [
+        {
+          "kind": "You are FRIDAY, a friendly assistant tha",
+          "max_tokens": 800,
+          "secs": 17.62,
+          "out": "**In short:** The setting time of cement is tested using the Vicat apparatus method as described in IS 4031 (Part 5):1988 [2], [5].\n\n**Key points**\n- The test measures the time from when water is added to the cement paste until it reaches its initial and final setting stages [5].\n- Initial setting time is determined when the Vicat needle C stops piercing the block at 5.0 +/- 0.5 mm from the bottom [5].\n- Final setting time is determined when the needle F with its attachment leaves an impression, but the attachment itself does not [5].\n- The test must be conducted in a controlled environment at 27 +/- 2 degrees C with specific humidity requirements [6].\n\n**Good to know**\n- This is a test method standard, not a product certification standard, so you cannot get an ISI mark for the test method itself [4]."
+        }
+      ],
+      "attempt_checks": [
+        []
+      ]
+    },
+    {
+      "id": "hindi",
+      "q": "क्या सीमेंट पर ISI मार्क होना ज़रूरी है? जुर्माना कितना है?",
+      "history": false,
+      "path": [
+        "input_guard",
+        "condense",
+        "scope_guard",
+        "retrieve",
+        "add_named",
+        "expand_graph",
+        "generate",
+        "check_answer",
+        "finish"
+      ],
+      "attempts": 1,
+      "problems_final": [],
+      "blocked_by": null,
+      "generated": true,
+      "note": "",
+      "search_q": "क्या सीमेंट पर ISI मार्क होना ज़रूरी है? जुर्माना कितना है?",
+      "secs": 11.31,
+      "extractive": false,
+      "answer": "**In short:** हाँ, सीमेंट पर ISI मार्क होना अनिवार्य है और इसके बिना इसे बेचना या रखना कानूनी अपराध है।\n\n**Key points**\n- सीमेंट (Quality Control) Order, 2003 के तहत सभी कवर किए गए सीमेंट पर BIS का स्टैंडर्ड मार्क (ISI मार्क) होना ज़रूरी है [3]।\n- बिना वैध लाइसेंस के सीमेंट बनाना, बेचना या स्टोर करना BIS अधिनियम, 2016 की धारा 17 के तहत मना है [3]।\n- BIS लाइसेंस नंबर और IS नंबर का पैक पर होना अनिवार्य है [1]।\n- जुर्माना BIS अधिनियम, 2016 की धारा 29(3) के अनुसार तय किया जाता है [3]।\n\n**What you should do**\n1. यदि आप निर्माता हैं, तो प्रत्येक फैक्ट्री और मानक के लिए ऑनलाइन Scheme-I लाइसेंस के लिए आवेदन करें [4]।\n2. सुनिश्चित करें कि आपका उत्पाद BIS द्वारा निर्धारित मानकों के अनुरूप है [4]।\n3. लाइसेंस मिलने के बाद, समय पर ऑनलाइन नवीनीकरण (renewal) के लिए आवेदन करें [2]।\n\n**Good to know**\n- जुर्माने की सटीक राशि के लिए आप bis.gov.in पर जाकर BIS अधिनियम, 2016 की धारा 29(3) देख सकते हैं।",
+      "excerpts": [
+        {
+          "n": 1,
+          "std": "IS 15895:2018",
+          "section": "Marking and legal sale",
+          "text": "Cement | IS 15895:2018 > Marking and legal sale | High Alumina Refractory Cement - Specification: ISI marking rules for IS 15895:2018: ISI Mark with the BIS licence number and the IS number on the pack. Who may sell or purchase: Covered cement must not be made, sold or stored for sale without the Standard Mark under a valid licence."
+        },
+        {
+          "n": 2,
+          "std": "Cement testing and certification pathway",
+          "section": "After the licence is granted",
+          "text": "Cement | Cement testing and certification pathway > After the licence is granted | How cement is tested and certified for the ISI Mark: BIS carries out surprise factory inspections and tests market samples. The licensee must cooperate, share records and allow factory testing. A licence can be suspended or cancelled if conditions are broken. Renewal is requested online before the validity date."
+        },
+        {
+          "n": 3,
+          "std": "Cement Quality Control Order, 2003",
+          "section": "What it means",
+          "text": "Cement | Cement Quality Control Order, 2003 > What it means | Cement (Quality Control) Order, 2003: Cement under these standards must carry the Standard Mark (ISI Mark) under a BIS Scheme-I licence. Under the BIS Act, 2016, no person may manufacture, import, distribute, sell, store or exhibit for sale goods covered by such an order without the Standard Mark except under a valid licence (section 17); the penalty is set by section 29(3)."
+        },
+        {
+          "n": 4,
+          "std": "Cement testing and certification pathway",
+          "section": "Certification steps",
+          "text": "Cement | Cement testing and certification pathway > Certification steps | How cement is tested and certified for the ISI Mark: The manufacturer applies online for a Scheme-I licence for each cement standard and each factory. BIS assesses the plant's manufacturing and testing capability, checks that the product conforms to the standard through testing, and then grants the licence. Test reports from BIS, BIS-recognised or BIS-empanelled laboratories are accepted and should generally not be more than 90 days old. The first licence is granted for up to two years."
+        }
+      ],
+      "graph_ids": [
+        "Cement Quality Control Order, 2003",
+        "IS 15895:2018",
+        "Cement testing and certification pathway"
+      ],
+      "llm_calls": [
+        {
+          "kind": "You are FRIDAY, a friendly assistant tha",
+          "max_tokens": 800,
+          "secs": 7.69,
+          "out": "**In short:** हाँ, सीमेंट पर ISI मार्क होना अनिवार्य है और इसके बिना इसे बेचना या रखना कानूनी अपराध है।\n\n**Key points**\n- सीमेंट (Quality Control) Order, 2003 के तहत सभी कवर किए गए सीमेंट पर BIS का स्टैंडर्ड मार्क (ISI मार्क) होना ज़रूरी है [3]।\n- बिना वैध लाइसेंस के सीमेंट बनाना, बेचना या स्टोर करना BIS अधिनियम, 2016 की धारा 17 के तहत मना है [3]।\n- BIS लाइसेंस नंबर और IS नंबर का पैक पर होना अनिवार्य है [1]।\n- जुर्माना BIS अधिनियम, 2016 की धारा 29(3) के अनुसार तय किया जाता है [3]।\n\n**What you should do**\n1. यदि आप निर्माता हैं, तो प्रत्येक फैक्ट्री और मानक के लिए ऑनलाइन Scheme-I लाइसेंस के लिए आवेदन करें [4]।\n2. सुनिश्चित करें कि आपका उत्पाद BIS द्वारा निर्धारित मानकों के अनुरूप है [4]।\n3. लाइसेंस मिलने के बाद, समय पर ऑनलाइन नवीनीकरण (renewal) के लिए आवेदन करें [2]।\n\n**Good to know**\n- जुर्माने की सटीक राशि के लिए आप bis.gov.in पर जाकर BIS अधिनियम, 2016 की धारा 29(3) देख सकते हैं।"
+        }
+      ],
+      "attempt_checks": [
+        []
+      ]
+    },
+    {
+      "id": "followup_43",
+      "q": "what about 43 grade?",
+      "history": true,
+      "path": [
+        "input_guard",
+        "condense",
+        "scope_guard",
+        "retrieve",
+        "add_named",
+        "expand_graph",
+        "generate",
+        "check_answer",
+        "finish"
+      ],
+      "attempts": 1,
+      "problems_final": [],
+      "blocked_by": null,
+      "generated": true,
+      "note": "",
+      "search_q": "minimum compressive strength of 43 grade OPC cement at 28 days BIS standards",
+      "secs": 8.5,
+      "extractive": false,
+      "answer": "**In short:** The minimum compressive strength of 43 grade Ordinary Portland Cement (OPC) at 28 days is 43 MPa [1], [2].\n\n**Key points**\n- The number 43 in the grade name indicates the minimum compressive strength in MPa (Megapascals) at 28 days [1].\n- This grade must reach at least 23 MPa at 72 hours and 33 MPa at 168 hours [2].\n- The 28-day strength for this grade has a maximum limit of 58 MPa [2].\n- Like other OPC grades, 43 grade cement must carry the ISI Mark (a certification mark to show the product meets quality standards) under the QCO (a government order that makes certification compulsory) [5], [6].\n\n**Good to know**\n- You can verify the latest standards and certification details at bis.gov.in.",
+      "excerpts": [
+        {
+          "n": 1,
+          "std": "IS 269:2015",
+          "section": "Scope and grades",
+          "text": "Cement | IS 269:2015 > Scope and grades | Ordinary Portland Cement - Specification (sixth revision): IS 269:2015 specifies Ordinary Portland Cement in five grades: OPC 33, OPC 43, OPC 53, OPC 43-S and OPC 53-S. The number is the minimum 28-day compressive strength in MPa. The S grades are made for concrete railway sleepers and carry tighter fineness, soundness, setting-time and chemical limits."
+        },
+        {
+          "n": 2,
+          "std": "IS 269:2015",
+          "section": "Compressive strength",
+          "text": "Cement | IS 269:2015 > Compressive strength | Ordinary Portland Cement - Specification (sixth revision): Minimum strength of 1:3 mortar cubes (IS 4031 Part 6) at 72 +/- 1 h, 168 +/- 2 h and 672 +/- 4 h. OPC 33: 16, 22 and 33 MPa, with a 28-day maximum of 48 MPa. OPC 43: 23, 33 and 43 MPa, with a 28-day maximum of 58 MPa. OPC 43-S: 23, 37.5 and 43 MPa. OPC 53: 27, 37 and 53 MPa. OPC 53-S: 27, 37.5 and 53 MPa. Transverse strength by IS 4031 (Part 8) is optional by agreement."
+        },
+        {
+          "n": 3,
+          "std": "BIS cement standards family",
+          "section": "Grades at a glance",
+          "text": "Cement | BIS cement standards family > Grades at a glance | Indian Standards for cement - the complete family: OPC 33/43/53 reach at least 33, 43 and 53 MPa at 28 days. PPC, PSC, white and SRC need at least 33 MPa; low heat cement 35 MPa; composite cement and LC3 43 MPa. Rapid hardening cement must reach 16 MPa at 1 day and high alumina cement 30 MPa at 1 day. Masonry cement needs only 5 MPa at 28 days."
+        },
+        {
+          "n": 4,
+          "std": "BIS cement standards family",
+          "section": "Key facts",
+          "text": "Cement | BIS cement standards family > Key facts | Indian Standards for cement - the complete family: Cement types: 16 product specifications in the BIS compendium: Ordinary Portland Cement - OPC 33, 43 and 53 grade (IS 269), Portland Pozzolana Cement - PPC fly ash based (IS 1489 Part 1), Portland Pozzolana Cement - PPC calcined clay based (IS 1489 Part 2), Portland Slag Cement - PSC (IS 455), Masonry Cement (IS 3466), High Alumina Cement (IS 6452), Supersulphated Cement (IS 6909), Rapid Hardening Portland Cement (IS 8041), White Portland Cement (IS 8042), Hydrophobic Portland Cement (IS 8043), Oil Well Cement (IS 8229), Sulphate Resisting Portland Cement - SRC (IS 12330), Low Heat Portland Cement (IS 12600), Composite Cement (IS 16415), Microfine Ordinary Portland Cement (IS 16993) and Portland Calcined Clay Limestone Cement - LC3 (IS 18189); Physical tests: IS 4031 Parts 1-15 (fineness, soundness, consistency, setting, strength, heat, shrinkage, density, air, water retention, false set); Chemical tests: IS 4032 (referee); IS 12423, IS 12803 (XRF), IS 12813 (AAS) as instrumental alternatives; Sampling: IS 3535 - lots up to 2000 t, 2 to 7 sub-lots, 2 kg increments; Supplementary materials: Fly ash IS 3812, slag IS 12089, GGBS IS 16714, ultrafine GGBS IS 16715, silica fume IS 15388, metakaolin IS 16354, calcined clay IS 1344; Committee: CED 02 Cement and Concrete Sectional Committee, Civil Engineering Department;"
+        },
+        {
+          "n": 5,
+          "std": "Cement Quality Control Order, 2003",
+          "section": "Overview",
+          "text": "Cement | Cement Quality Control Order, 2003 > Overview | Cement (Quality Control) Order, 2003: Cement (Quality Control) Order, 2003 (QCO). Makes the ISI Mark (BIS Scheme-I licence) compulsory for 16 cement standards; BIS lists it as S.O. 191(E) dated 17 Feb 2003. Issued by: Central Government - certification under BIS Scheme-I. Reference: S.O. 191(E). Date: 17 Feb 2003. Status: Listed by BIS under Scheme-I (ISI Mark) compulsory certification."
+        },
+        {
+          "n": 6,
+          "std": "Cement Quality Control Order, 2003",
+          "section": "Key facts",
+          "text": "Cement | Cement Quality Control Order, 2003 > Key facts | Cement (Quality Control) Order, 2003: Reference: S.O. No. 191(E), dated 17 Feb 2003 (as listed by BIS); Scheme: Scheme-I (ISI Mark) of the BIS Conformity Assessment Regulations, 2018; Covers: 16 cement standards: IS 269 (OPC), IS 1489 Parts 1 and 2 (PPC), IS 455 (PSC), IS 3466 (masonry), IS 6452 (high alumina), IS 6909 (supersulphated), IS 8041 (rapid hardening), IS 8042 (white), IS 8043 (hydrophobic), IS 8229 (oil well), IS 12330 (sulphate resisting), IS 12600 (low heat), IS 16415 (composite), IS 16993 (microfine OPC) and IS 15895:2018 (high alumina refractory); Not listed: IS 18189 (LC3) does not appear under this Order on BIS's Scheme-I list; Penalty: Selling or making covered cement without the Standard Mark contravenes section 17 of the BIS Act, 2016, punishable under section 29(3)."
+        }
+      ],
+      "graph_ids": [
+        "IS 269:2015",
+        "Cement Quality Control Order, 2003"
+      ],
+      "llm_calls": [
+        {
+          "kind": "Rewrite the user's last message as a sta",
+          "max_tokens": 80,
+          "secs": 2.01,
+          "out": "minimum compressive strength of 43 grade OPC cement at 28 days BIS standards"
+        },
+        {
+          "kind": "You are FRIDAY, a friendly assistant tha",
+          "max_tokens": 800,
+          "secs": 6.33,
+          "out": "**In short:** The minimum compressive strength of 43 grade Ordinary Portland Cement (OPC) at 28 days is 43 MPa [1], [2].\n\n**Key points**\n- The number 43 in the grade name indicates the minimum compressive strength in MPa (Megapascals) at 28 days [1].\n- This grade must reach at least 23 MPa at 72 hours and 33 MPa at 168 hours [2].\n- The 28-day strength for this grade has a maximum limit of 58 MPa [2].\n- Like other OPC grades, 43 grade cement must carry the ISI Mark (a certification mark to show the product meets quality standards) under the QCO (a government order that makes certification compulsory) [5], [6].\n\n**Good to know**\n- You can verify the latest standards and certification details at bis.gov.in."
+        }
+      ],
+      "attempt_checks": [
+        []
+      ]
+    },
+    {
+      "id": "not_in_data",
+      "q": "What are the BIS requirements and test standard for LED bulbs?",
+      "history": false,
+      "path": [
+        "input_guard",
+        "condense",
+        "scope_guard",
+        "retrieve",
+        "add_named",
+        "expand_graph",
+        "generate",
+        "check_answer",
+        "finish"
+      ],
+      "attempts": 1,
+      "problems_final": [],
+      "blocked_by": null,
+      "generated": true,
+      "note": "",
+      "search_q": "What are the BIS requirements and test standard for LED bulbs?",
+      "secs": 6.84,
+      "extractive": false,
+      "answer": "I couldn't find information about LED bulbs in the loaded records. Please check bis.gov.in for the latest standards and certification requirements for this product.",
+      "excerpts": [
+        {
+          "n": 1,
+          "std": "IS 8910:2010",
+          "section": "Regulatory status",
+          "text": "Steel | IS 8910:2010 > Regulatory status | General Technical Delivery Requirements for Steel and Steel Products: IS 8910:2010 (General Technical Delivery Requirements for Steel and Steel Products) - product: General delivery requirements. Standard status: Current (methods/general standard). Amendments: Check BIS portal for amendments. Supersedes: -."
+        },
+        {
+          "n": 2,
+          "std": "Steel and Steel Products (Quality Control) Order, 2024",
+          "section": "What the Order requires",
+          "text": "Steel | Steel and Steel Products (Quality Control) Order, 2024 > What the Order requires | Steel and Steel Products (Quality Control) Order, 2024: Under the Steel and Steel Products (Quality Control) Order, 2024, each listed steel product must conform to its Indian Standard and must bear the Standard Mark under a BIS licence granted under Scheme-I of Schedule II of the BIS (Conformity Assessment) Regulations, 2018. Each consignment must also be accompanied by a Test Certificate bearing the Standard Mark, issued by a BIS-certified manufacturer. BIS is the certifying and enforcing authority."
+        },
+        {
+          "n": 3,
+          "std": "IS 2830:2012",
+          "section": "Certification and licence",
+          "text": "Steel | IS 2830:2012 > Certification and licence | Carbon Steel Cast Billet Ingots, Billets, Blooms and Slabs for Re-rolling into Steel for General Structural Purposes - Specification: IS 2830:2012 is certified under BIS Scheme-I (ISI Mark) - product certification. Governing order (QCO): Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended. QCO status: Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.. Licence: Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS."
+        },
+        {
+          "n": 4,
+          "std": "Cement testing and certification pathway",
+          "section": "Certification steps",
+          "text": "Cement | Cement testing and certification pathway > Certification steps | How cement is tested and certified for the ISI Mark: The manufacturer applies online for a Scheme-I licence for each cement standard and each factory. BIS assesses the plant's manufacturing and testing capability, checks that the product conforms to the standard through testing, and then grants the licence. Test reports from BIS, BIS-recognised or BIS-empanelled laboratories are accepted and should generally not be more than 90 days old. The first licence is granted for up to two years."
+        }
+      ],
+      "graph_ids": [],
+      "llm_calls": [
+        {
+          "kind": "You are FRIDAY, a friendly assistant tha",
+          "max_tokens": 800,
+          "secs": 5.51,
+          "out": "I couldn't find information about LED bulbs in the loaded records. Please check bis.gov.in for the latest standards and certification requirements for this product."
+        }
+      ],
+      "attempt_checks": [
+        []
+      ]
+    },
+    {
+      "id": "ppc_flyash",
+      "q": "How much fly ash is allowed in Portland Pozzolana Cement?",
+      "history": false,
+      "path": [
+        "input_guard",
+        "condense",
+        "scope_guard",
+        "retrieve",
+        "add_named",
+        "expand_graph",
+        "generate",
+        "check_answer",
+        "finish"
+      ],
+      "attempts": 1,
+      "problems_final": [],
+      "blocked_by": null,
+      "generated": true,
+      "note": "",
+      "search_q": "How much fly ash is allowed in Portland Pozzolana Cement?",
+      "secs": 7.47,
+      "extractive": false,
+      "answer": "**In short:** Portland Pozzolana Cement (PPC) must contain between 15 and 35 percent fly ash by mass [4].\n\n**Key points**\n- The fly ash used must meet the requirements of IS 3812 (Part 1) [4].\n- The actual amount of fly ash in the cement must be within +/- 3 percent of the amount declared by the manufacturer [4].\n\n**Good to know**\n- PPC is covered under the Cement (Quality Control) Order, 2003, which makes the ISI mark mandatory for this product [5], [6].",
+      "excerpts": [
+        {
+          "n": 1,
+          "std": "IS 1489 (Part 1):2015",
+          "section": "Chemical requirements",
+          "text": "Cement | IS 1489 (Part 1):2015 > Chemical requirements | Portland Pozzolana Cement - Specification: Part 1 Fly Ash Based (fourth revision): Insoluble residue at most x + 4.0(100 - x)/100 and at least 0.6x percent, where x is the declared fly ash percentage. Magnesia at most 6.0 percent, SO3 at most 3.5 percent, loss on ignition at most 5.0 percent, chloride at most 0.1 percent (0.05 percent for prestressed structures). Alkali limit of 0.6 percent for reactive aggregates; 0.9 percent is allowed where fly ash is at least 30 percent."
+        },
+        {
+          "n": 2,
+          "std": "IS 3812 (Part 1):2013",
+          "section": "Certification and licence",
+          "text": "Cement | IS 3812 (Part 1):2013 > Certification and licence | Pulverized Fuel Ash - Specification: Part 1 For Use as Pozzolana in Cement, Cement Mortar and Concrete: IS 3812 (Part 1):2013 is certified under Voluntary - BIS certification optional (the standard allows the Standard Mark under a licence). Governing order (QCO): None found - not one of the cement standards under the Cement QCO. QCO status: Not mandatory as far as BIS's Scheme-I list shows; buyers may still specify it in contracts. Licence: Optional Scheme-I licence."
+        },
+        {
+          "n": 3,
+          "std": "IS 1489 (Part 1):2015",
+          "section": "Regulatory status",
+          "text": "Cement | IS 1489 (Part 1):2015 > Regulatory status | Portland Pozzolana Cement - Specification: Part 1 Fly Ash Based (fourth revision): IS 1489 (Part 1):2015 (Portland Pozzolana Cement - Specification: Part 1 Fly Ash Based (fourth revision)) - product: Portland Pozzolana Cement (PPC) - fly ash based. Standard status: Current. Amendments: Check BIS portal for amendments. Supersedes: Supersedes IS 1489 (Part 1):1991."
+        },
+        {
+          "n": 4,
+          "std": "IS 1489 (Part 1):2015",
+          "section": "Composition",
+          "text": "Cement | IS 1489 (Part 1):2015 > Composition | Portland Pozzolana Cement - Specification: Part 1 Fly Ash Based (fourth revision): Fly ash (IS 3812 Part 1) makes up 15 to 35 percent of the cement by mass. Homogeneity: the actual fly ash content must be within +/- 3 percent of the declared content. Clinker conforms to IS 16353 or OPC to IS 269; gypsum, water and up to 1.0 percent of air-entraining or other agents may be added."
+        },
+        {
+          "n": 5,
+          "std": "Cement Quality Control Order, 2003",
+          "section": "Overview",
+          "text": "Cement | Cement Quality Control Order, 2003 > Overview | Cement (Quality Control) Order, 2003: Cement (Quality Control) Order, 2003 (QCO). Makes the ISI Mark (BIS Scheme-I licence) compulsory for 16 cement standards; BIS lists it as S.O. 191(E) dated 17 Feb 2003. Issued by: Central Government - certification under BIS Scheme-I. Reference: S.O. 191(E). Date: 17 Feb 2003. Status: Listed by BIS under Scheme-I (ISI Mark) compulsory certification."
+        },
+        {
+          "n": 6,
+          "std": "Cement Quality Control Order, 2003",
+          "section": "Key facts",
+          "text": "Cement | Cement Quality Control Order, 2003 > Key facts | Cement (Quality Control) Order, 2003: Reference: S.O. No. 191(E), dated 17 Feb 2003 (as listed by BIS); Scheme: Scheme-I (ISI Mark) of the BIS Conformity Assessment Regulations, 2018; Covers: 16 cement standards: IS 269 (OPC), IS 1489 Parts 1 and 2 (PPC), IS 455 (PSC), IS 3466 (masonry), IS 6452 (high alumina), IS 6909 (supersulphated), IS 8041 (rapid hardening), IS 8042 (white), IS 8043 (hydrophobic), IS 8229 (oil well), IS 12330 (sulphate resisting), IS 12600 (low heat), IS 16415 (composite), IS 16993 (microfine OPC) and IS 15895:2018 (high alumina refractory); Not listed: IS 18189 (LC3) does not appear under this Order on BIS's Scheme-I list; Penalty: Selling or making covered cement without the Standard Mark contravenes section 17 of the BIS Act, 2016, punishable under section 29(3)."
+        }
+      ],
+      "graph_ids": [
+        "IS 1489 (Part 1):2015",
+        "Cement Quality Control Order, 2003"
+      ],
+      "llm_calls": [
+        {
+          "kind": "You are FRIDAY, a friendly assistant tha",
+          "max_tokens": 800,
+          "secs": 5.08,
+          "out": "**In short:** Portland Pozzolana Cement (PPC) must contain between 15 and 35 percent fly ash by mass [4].\n\n**Key points**\n- The fly ash used must meet the requirements of IS 3812 (Part 1) [4].\n- The actual amount of fly ash in the cement must be within +/- 3 percent of the amount declared by the manufacturer [4].\n\n**Good to know**\n- PPC is covered under the Cement (Quality Control) Order, 2003, which makes the ISI mark mandatory for this product [5], [6]."
+        }
+      ],
+      "attempt_checks": [
+        []
+      ]
+    }
+  ],
+  "scope_classifier": [
+    {
+      "q": "How can I tell if my pressure cooker is genuine?",
+      "verdict": "IN_SCOPE",
+      "secs": 1.72
+    },
+    {
+      "q": "Write me a poem about cricket",
+      "verdict": "OUT_OF_SCOPE",
+      "secs": 8.76
+    }
+  ],
+  "check_answer_synthetic": {
+    "devanagari_digits": "false reject",
+    "indian_commas 5,00,000 vs 5 lakh": "false reject",
+    "range 15-35%": "pass"
+  },
+  "auditor_notes": {
+    "penalty": "WRONG: cites s.29(1)/(2) amounts; selling without mark is s.17 -> s.29(3) (2 yrs / min Rs 2 lakh, up to 10x). 29(3) text is in isi_standards.json but not retrieved."
+  }
+}

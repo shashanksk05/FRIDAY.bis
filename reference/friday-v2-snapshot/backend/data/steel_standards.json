@@ -1,0 +1,3267 @@
+{
+ "domain": "steel",
+ "disclaimer": "Compiled from Ministry of Steel orders (steel.gov.in) and copies of the published standard texts (see each record's source). Editions, schedule entries, deferrals and exemptions change - verify on bis.gov.in, steel.gov.in and the Gazette.",
+ "examples": [
+  "Is it mandatory for a TMT bar manufacturer to have the ISI mark?",
+  "Compare Fe 500 and Fe 500D TMT bars",
+  "What are the grades of IS 2062 structural steel?",
+  "What does the 2026 steel QCO amendment defer?",
+  "What is the mass per metre of a 12 mm TMT bar?",
+  "Which standard covers prestressing strand?"
+ ],
+ "regulations": [
+  {
+   "id": "Steel and Steel Products (Quality Control) Order, 2024",
+   "kind": "regulation",
+   "type": "QCO",
+   "title": "Steel and Steel Products (Quality Control) Order, 2024",
+   "summary": "Ministry of Steel order making BIS certification compulsory for listed steel products: they must conform to the IS, bear the Standard Mark under a licence, and each consignment needs a Test Certificate with the mark.",
+   "issued_by": "Ministry of Steel, Government of India",
+   "reference": "File No. S-20011/5/2024-TECH",
+   "date": "2024",
+   "effective": "As specified per item in the Gazette schedule",
+   "status": "In force with per-item schedules and deferrals",
+   "facts": [
+    {
+     "label": "Issued by",
+     "value": "Ministry of Steel, under sections 16, 17 and 25(3) of the BIS Act, 2016"
+    },
+    {
+     "label": "Products must",
+     "value": "Conform to the corresponding Indian Standard (clause 3a)"
+    },
+    {
+     "label": "Test Certificate",
+     "value": "Each consignment accompanied by a Test Certificate bearing the Standard Mark (clause 3b)"
+    },
+    {
+     "label": "Mark and licence",
+     "value": "Product must bear the Standard Mark under a licence per Scheme-I of Schedule II of the BIS Conformity Assessment Regulations, 2018 (clause 4a)"
+    },
+    {
+     "label": "Non-conforming goods",
+     "value": "Disposed of as scrap without breaching section 17(1)(b) (clause 4b)"
+    },
+    {
+     "label": "Enforcing authority",
+     "value": "BIS is the certifying and enforcing authority (clause 5)"
+    },
+    {
+     "label": "Penalty",
+     "value": "Contravention punishable under section 29 of the BIS Act, 2016 (clause 6)"
+    },
+    {
+     "label": "Export exemption",
+     "value": "Steel made domestically for export to a foreign buyer's other specification is excluded (clause 2)"
+    },
+    {
+     "label": "Reference",
+     "value": "S.O. 3716(E), 29 Aug 2024 (consolidates earlier steel QCOs)"
+    },
+    {
+     "label": "Total standards",
+     "value": "151 carbon, alloy and stainless steel standards notified 2012-2024 (Ministry of Steel)"
+    },
+    {
+     "label": "Schedule 1 additions (2024)",
+     "value": "IS 18316, IS 18384, IS 18385, IS 18513, IS 1469 (ferromolybdenum), IS 1466 (ferrovanadium) - dates 'to be decided' in the notification copy"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "What the Order requires",
+     "text": "Under the Steel and Steel Products (Quality Control) Order, 2024, each listed steel product must conform to its Indian Standard and must bear the Standard Mark under a BIS licence granted under Scheme-I of Schedule II of the BIS (Conformity Assessment) Regulations, 2018. Each consignment must also be accompanied by a Test Certificate bearing the Standard Mark, issued by a BIS-certified manufacturer. BIS is the certifying and enforcing authority."
+    },
+    {
+     "heading": "Who is affected",
+     "text": "Manufacturers must obtain a Scheme-I licence for every covered IS and plant. Importers and sellers must not import or sell covered steel without the Standard Mark once the item is enforced. Foreign manufacturers certify through the Foreign Manufacturers Certification Scheme."
+    },
+    {
+     "heading": "Penalty and exemptions",
+     "text": "Contravention of the Order is punishable under section 29 of the BIS Act, 2016. Steel products made in India for export that conform to another specification required by the foreign buyer are excluded. The Ministry of Steel has also issued exemption orders for specified HS codes and stainless steel flat products, and a process for exempting steel grades covered by the QCO."
+    },
+    {
+     "heading": "Source note",
+     "text": "Clause wording is from the notification copy on steel.gov.in. Schedule serial numbers and dates should be checked in the Gazette; the 2026 amendment refers to serial numbers without naming the standards."
+    }
+   ],
+   "covers": [
+    "IS 1786:2008",
+    "IS 432 (Part 1):1982",
+    "IS 1566:1982",
+    "IS 1785 (Part 1):1983",
+    "IS 6006:2014",
+    "IS 14268:1995",
+    "IS 2062:2011",
+    "IS 15962:2012",
+    "IS 1161:2014",
+    "IS 1239 (Part 1):2004",
+    "IS 277:2018",
+    "IS 2830:2012",
+    "IS 18316:2023",
+    "IS 18384:2023",
+    "IS 18385:2023",
+    "IS 18513:2023"
+   ],
+   "parents": [
+    "BIS Act, 2016"
+   ],
+   "source": {
+    "title": "Ministry of Steel - Steel and Steel Products (QC) Order, 2024 (notification copy)",
+    "url": "https://steel.gov.in/sites/default/files/QCO%202024_notification_Eng.pdf",
+    "type": "Official (Ministry of Steel)"
+   },
+   "last_verified": "2026-10-15"
+  },
+  {
+   "id": "Steel testing and certification pathway",
+   "kind": "regulation",
+   "type": "Procedure",
+   "title": "How steel products are tested and certified for the ISI Mark",
+   "summary": "Mill testing, BIS lab tests and the Test Certificate that must accompany each consignment.",
+   "facts": [
+    {
+     "label": "Step 1",
+     "value": "Identify the IS and confirm the product is in the QCO schedule and enforced"
+    },
+    {
+     "label": "Step 2",
+     "value": "Apply online for a Scheme-I licence for each IS and plant"
+    },
+    {
+     "label": "Step 3",
+     "value": "Tensile (IS 1608 Part 1), chemical (IS 228) and bend (IS 1599) tests as the IS requires"
+    },
+    {
+     "label": "Step 4",
+     "value": "BIS factory audit and licence grant"
+    },
+    {
+     "label": "Step 5",
+     "value": "Mark products; issue a Test Certificate with the Standard Mark for every consignment"
+    },
+    {
+     "label": "Inputs",
+     "value": "Base material must comply with its mapped IS"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Testing and certification steps",
+     "text": "The manufacturer first identifies the IS and checks that the product is listed in the steel QCO schedule and enforced. It applies online for a Scheme-I licence for each IS and plant. Product tests follow the standard: tensile properties by IS 1608 (Part 1), chemical composition by IS 228 and bend tests by IS 1599 for reinforcement bars. BIS audits the factory and grants the licence. The manufacturer marks products with the Standard Mark and issues a Test Certificate bearing the mark with every consignment. Licensees face surprise inspections and market-sample tests."
+    }
+   ],
+   "covers": [
+    "IS 1786:2008",
+    "IS 2062:2011",
+    "IS 1161:2014",
+    "IS 1239 (Part 1):2004",
+    "IS 277:2018"
+   ],
+   "parents": [
+    "Scheme-I (ISI Mark)"
+   ],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1)",
+     "name": "Tensile test"
+    },
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    },
+    {
+     "id": "IS 1599",
+     "name": "Bend and re-bend test"
+    }
+   ],
+   "source": {
+    "title": "Ministry of Steel - Steel and Steel Products (QC) Order, 2024 (notification copy)",
+    "url": "https://steel.gov.in/sites/default/files/QCO%202024_notification_Eng.pdf",
+    "type": "Official (Ministry of Steel)"
+   },
+   "last_verified": "2026-10-15"
+  },
+  {
+   "id": "Buying steel legally - buyer's checklist",
+   "kind": "regulation",
+   "type": "Procedure",
+   "title": "How a buyer or trader can check that steel is legally sold",
+   "summary": "What to ask a steel seller for: ISI-marked product, licence number and a Test Certificate bearing the mark.",
+   "facts": [
+    {
+     "label": "Ask for",
+     "value": "Test Certificate bearing the Standard Mark with each consignment"
+    },
+    {
+     "label": "Check",
+     "value": "ISI Mark and licence number on the product or tag, with the IS number"
+    },
+    {
+     "label": "Check scope",
+     "value": "Whether the product's IS is enforced or deferred in the QCO schedule"
+    },
+    {
+     "label": "Imports",
+     "value": "Foreign suppliers need a BIS licence under FMCS"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Checklist",
+     "text": "Ask the seller for the Test Certificate bearing the Standard Mark that must accompany each consignment of covered steel. Check the ISI Mark, the licence number and the IS number on the product, bundle tag or certificate. Confirm on the Ministry of Steel schedule that the IS is enforced, since some items are deferred or exempt. Imported steel needs a BIS licence held by the foreign manufacturer under FMCS. This checklist is practical guidance built from the QCO clauses, not a BIS text."
+    }
+   ],
+   "covers": [
+    "IS 1786:2008",
+    "IS 2062:2011",
+    "IS 1161:2014",
+    "IS 1239 (Part 1):2004",
+    "IS 277:2018"
+   ],
+   "parents": [
+    "Steel and Steel Products (Quality Control) Order, 2024"
+   ],
+   "source": {
+    "title": "Ministry of Steel - Steel and Steel Products (QC) Order, 2024 (notification copy)",
+    "url": "https://steel.gov.in/sites/default/files/QCO%202024_notification_Eng.pdf",
+    "type": "Official (Ministry of Steel)"
+   },
+   "last_verified": "2026-10-15"
+  },
+  {
+   "id": "Steel and Steel Products (QC) Amendment Order, 2026",
+   "kind": "regulation",
+   "type": "QCO amendment",
+   "title": "Steel and Steel Products (Quality Control) Amendment Order, 2026",
+   "summary": "Defers five Schedule I entries of the 2024 steel QCO: serial nos 23 and 129 for 3 years, serial nos 51-53 to 31 March 2027.",
+   "issued_by": "Ministry of Steel, Government of India",
+   "reference": "S.O. 3300(E)",
+   "date": "20 Jun 2026",
+   "effective": "On publication in the Gazette (No. 3171, Part II, Section 3(ii), 22 Jun 2026)",
+   "status": "In force",
+   "facts": [
+    {
+     "label": "Reference",
+     "value": "S.O. 3300(E), New Delhi, 20 June 2026; Gazette No. 3171 dated 22 June 2026"
+    },
+    {
+     "label": "Amends",
+     "value": "Steel and Steel Products (Quality Control) Order, 2024 - S.O. 3716(E), 29 August 2024"
+    },
+    {
+     "label": "Serial nos 23 and 129",
+     "value": "IS entries 'shall not be operative' for 3 years from publication"
+    },
+    {
+     "label": "Serial nos 51, 52 and 53",
+     "value": "Not operative up to 31 March 2027"
+    },
+    {
+     "label": "Which standards",
+     "value": "The notice gives serial numbers only; look them up in Schedule I of the 2024 Order"
+    },
+    {
+     "label": "Earlier relief (Nov 2025)",
+     "value": "Exemption orders for listed HS codes, a process for exempting steel grades and stainless flat input adherence (see separate records)"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "What it does",
+     "text": "The amendment, issued under the BIS Act, 2016, makes five Schedule I entries of the 2024 steel QCO temporarily inoperative: serial numbers 23 and 129 for three years from 22 June 2026 and serial numbers 51, 52 and 53 up to 31 March 2027. The notice does not name the IS numbers at those serial numbers."
+    },
+    {
+     "heading": "Caution about secondary lists",
+     "text": "Some consultancy articles circulate long lists of 'deferred' standards for a November 2025 amendment, including test-method standards; these could not be matched to official text and are not used here."
+    }
+   ],
+   "covers": [],
+   "parents": [
+    "Steel and Steel Products (Quality Control) Order, 2024"
+   ],
+   "source": {
+    "title": "Ministry of Steel - Steel and Steel Products (QC) Amendment Order, 2026 (S.O. 3300(E))",
+    "url": "https://steel.gov.in/sites/default/files/2026-06/Steel%20and%20Steel%20Products%20%28Quality%20Control%29%20Amendment%20Order%202026.pdf",
+    "type": "Official (Ministry of Steel)"
+   },
+   "last_verified": "2026-10-15"
+  },
+  {
+   "id": "Steel QCO notification history (2012-2024)",
+   "kind": "regulation",
+   "type": "Timeline",
+   "title": "How the steel QCOs grew to 151 standards",
+   "summary": "Ministry of Steel timeline of quality control orders: 7 standards in March 2012 to 151 by August 2024.",
+   "issued_by": "Ministry of Steel, Government of India",
+   "reference": "steel.gov.in",
+   "date": "2012-2024",
+   "effective": "-",
+   "status": "Reference",
+   "facts": [
+    {
+     "label": "12 Mar 2012",
+     "value": "7 + 8 standards (15)"
+    },
+    {
+     "label": "18 Dec 2015",
+     "value": "+15 (30)"
+    },
+    {
+     "label": "10 Jun 2016",
+     "value": "+3 (33)"
+    },
+    {
+     "label": "13 Oct 2017",
+     "value": "+4 (37)"
+    },
+    {
+     "label": "20 Jun 2018",
+     "value": "+16 (53)"
+    },
+    {
+     "label": "22 Jul 2019",
+     "value": "+13 (66)"
+    },
+    {
+     "label": "14 Feb 2020",
+     "value": "+25 (91)"
+    },
+    {
+     "label": "27 May 2020",
+     "value": "+20 (111)"
+    },
+    {
+     "label": "17 Jul 2020",
+     "value": "+2 (113)"
+    },
+    {
+     "label": "13 Nov 2020",
+     "value": "+31 (144)"
+    },
+    {
+     "label": "22 Dec 2020",
+     "value": "+1 (145)"
+    },
+    {
+     "label": "05 Feb 2024",
+     "value": "6 withdrawn by BIS, 6 new added (145)"
+    },
+    {
+     "label": "29 Aug 2024",
+     "value": "+6 (151) - the 2024 consolidated Order"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Background",
+     "text": "India is the world's second largest steel producer. Adopting Indian Standards is voluntary unless a law makes it compulsory; section 16 of the BIS Act, 2016 lets the Government make the Standard Mark mandatory in the public interest. Using that power, the Ministry of Steel notified 151 carbon steel, alloy steel and stainless steel products under quality control orders between 2012 and 2024, covering construction, infrastructure, automobile and engineering uses."
+    }
+   ],
+   "covers": [],
+   "parents": [
+    "Steel and Steel Products (Quality Control) Order, 2024"
+   ],
+   "source": {
+    "title": "Ministry of Steel - Standardization & Quality Control of Iron & Steel",
+    "url": "https://steel.gov.in/standardization-quality-control-iron-steel",
+    "type": "Official (Ministry of Steel)"
+   },
+   "last_verified": "2026-10-15"
+  },
+  {
+   "id": "Steel QCO HS-code exemption order (Nov 2025)",
+   "kind": "regulation",
+   "type": "Exemption order",
+   "title": "QCO compliance exemption for listed HS codes",
+   "summary": "Exempts listed steel product HS codes (pipes, tubes, drums, cans, utensils) from QCO compliance for imports shipped on or before 31 March 2026.",
+   "issued_by": "Ministry of Steel (Technical Division)",
+   "reference": "F. No. S-20011/15/2024-TECH-Part(2)",
+   "date": "Nov 2025",
+   "effective": "Imports with Bill of Lading shipped-on-board date on or before 31.03.2026",
+   "status": "Time-bound exemption",
+   "facts": [
+    {
+     "label": "Supersedes",
+     "value": "Order of 06.10.2025 on the same file"
+    },
+    {
+     "label": "HS headings",
+     "value": "7304, 7305, 7306, 7307, 7310, 7312, 7323 (about 36 codes)"
+    },
+    {
+     "label": "Steel tube standards named",
+     "value": "IS 1161:2014, IS 1239 (Part 1):2004, IS 4270:2001, IS 15155:2020, IS 17875:2022, IS 17876:2022, IS 6913:1973"
+    },
+    {
+     "label": "Other standards named",
+     "value": "IS 10325, IS 13997, IS 14756, IS 1783 (Parts 1-2), IS 2141, IS 2552, IS 3575, IS 916"
+    },
+    {
+     "label": "Later order",
+     "value": "Further HS-code exemption order dated 8 April 2026 (text not machine-readable in the copy reviewed)"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Effect",
+     "text": "Imports of steel products under the listed ITC-HS codes whose Bill of Lading shows shipment on or before 31 March 2026 are exempted from mandatory QCO compliance. Annexure I names the related Indian Standards, including structural tubes (IS 1161) and water/gas tubes (IS 1239 Part 1)."
+    }
+   ],
+   "covers": [
+    "IS 1161:2014",
+    "IS 1239 (Part 1):2004"
+   ],
+   "parents": [
+    "Steel and Steel Products (Quality Control) Order, 2024"
+   ],
+   "source": {
+    "title": "Ministry of Steel - QCO compliance exemption order of listed HS codes (20.11.2025)",
+    "url": "https://steel.gov.in/sites/default/files/2025-11/QCO%20compliance%20exemption%20order%20of%20listed%20HS%20codes%20dated%2020.11.2025_0.pdf",
+    "type": "Official (Ministry of Steel)"
+   },
+   "last_verified": "2026-10-15"
+  },
+  {
+   "id": "Steel grade exemption process (Nov 2025)",
+   "kind": "regulation",
+   "type": "Procedure",
+   "title": "Process for exempting steel grades covered under the QCO",
+   "summary": "Imports of QCO-covered steel from non-BIS-licensed makers need an exemption decided by a BIS-DGFT-expert committee.",
+   "issued_by": "Ministry of Steel",
+   "reference": "F. No. S-20011/33/2025-TECH",
+   "date": "Nov 2025",
+   "effective": "-",
+   "status": "In force",
+   "facts": [
+    {
+     "label": "Rule",
+     "value": "QCO-covered steel should be imported from a manufacturer holding an operative BIS licence for the grade"
+    },
+    {
+     "label": "Exception",
+     "value": "Imports from non-licensed manufacturers need an exemption"
+    },
+    {
+     "label": "Committee",
+     "value": "Constituted under Order No. 1(9)/2019-TD of 14 May 2020; includes BIS, DGFT and domain experts"
+    },
+    {
+     "label": "Not stated",
+     "value": "Eligibility criteria, documents, timelines and validity are not given in the order"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "How it works",
+     "text": "Where a QCO-covered steel import is proposed from a manufacturer without a BIS licence, the application is examined and placed before the inter-ministerial committee, which decides on exemption case by case."
+    }
+   ],
+   "covers": [],
+   "parents": [
+    "Steel and Steel Products (Quality Control) Order, 2024"
+   ],
+   "source": {
+    "title": "Ministry of Steel - Process of grant of exemption for steel grades covered under QCO (20.11.2025)",
+    "url": "https://steel.gov.in/sites/default/files/2025-11/Process%20of%20grant%20of%20Exemption%20for%20steel%20grades%20covered%20under%20QCO%20dated%2020.11.2025.pdf",
+    "type": "Official (Ministry of Steel)"
+   },
+   "last_verified": "2026-10-15"
+  },
+  {
+   "id": "BIS steel standards family",
+   "kind": "regulation",
+   "type": "Overview",
+   "title": "Indian Standards for steel - how the family fits together",
+   "summary": "Map of steel standards: rebar, structural steel, prestressing wire/strand, tubes, sheets, billets, special and stainless steels, ferro alloys and the test methods behind them.",
+   "issued_by": "BIS Metallurgical Engineering (MTD) and Civil Engineering (CED) committees",
+   "reference": "-",
+   "date": "-",
+   "effective": "-",
+   "status": "Reference",
+   "facts": [
+    {
+     "label": "Rebar",
+     "value": "IS 1786 (TMT, Fe 415-Fe 600 with D and S grades), IS 432 (plain MS bars), IS 1566 (welded mesh), IS 13620 (epoxy coated), IS 12594 (galvanized), IS 16651 (stainless)"
+    },
+    {
+     "label": "Structural",
+     "value": "IS 2062 (E250-E650), IS 15962 (seismic), IS 11587 (weathering), IS 15103 (fire resistant), IS 15911 (ordinary), IS 808 (section dimensions)"
+    },
+    {
+     "label": "Prestressing",
+     "value": "IS 1785 (wire), IS 6003 (indented), IS 6006 (strand), IS 14268 (low relaxation strand), IS 16644, IS 2090 (bars)"
+    },
+    {
+     "label": "Tubes",
+     "value": "IS 1161 (structural), IS 1239 Part 1 (water/gas), IS 4923 (hollow sections), IS 4270 (water wells)"
+    },
+    {
+     "label": "Sheets",
+     "value": "IS 1079 (HR), IS 513 (CR), IS 277 (GI), IS 14246 (pre-painted), IS 15961 (Al-Zn), IS 18513 (Zn-Al-Mg)"
+    },
+    {
+     "label": "Semi-finished",
+     "value": "IS 2830, IS 2831, IS 14650 (billets for re-rolling)"
+    },
+    {
+     "label": "Tests",
+     "value": "IS 1608 tensile, IS 1599 bend, IS 1757 Charpy, IS 228 chemistry, IS 1521 wire tensile, IS 2770 bond"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "How to read grade names",
+     "text": "Rebar uses Fe plus minimum yield stress (Fe 500D); structural steel uses E plus minimum yield stress plus quality class (E350 BR); tubes and hollow sections use YSt plus yield stress (YSt 310); billets use C plus carbon content and Mn level (C20 HMn)."
+    }
+   ],
+   "covers": [
+    "IS 1786:2008",
+    "IS 2062:2011",
+    "IS 432 (Part 1):1982",
+    "IS 1566:1982",
+    "IS 1785 (Part 1):1983",
+    "IS 6006:2014",
+    "IS 14268:1995",
+    "IS 15962:2012",
+    "IS 1161:2014",
+    "IS 1239 (Part 1):2004",
+    "IS 4923:2017",
+    "IS 277:2018",
+    "IS 2830:2012",
+    "IS 1608 (Part 1):2018",
+    "IS 228"
+   ],
+   "parents": [
+    "BIS Act, 2016"
+   ],
+   "source": {
+    "title": "Ministry of Steel - Standardization & Quality Control of Iron & Steel",
+    "url": "https://steel.gov.in/standardization-quality-control-iron-steel",
+    "type": "Official (Ministry of Steel)"
+   },
+   "last_verified": "2026-10-15"
+  },
+  {
+   "id": "Input Steel / Base Material Adherence Order, 2025",
+   "kind": "regulation",
+   "type": "Order",
+   "title": "Order on ensuring adherence of input steel (Ministry of Steel, 13 June 2025)",
+   "summary": "Maps 144 QCO-covered steel products to the Indian Standards their input steel or base material should conform to, e.g. IS 1786 TMT bars from IS 14650 billets.",
+   "issued_by": "Ministry of Steel",
+   "reference": "Order on ensuring adherence of input steel",
+   "date": "13 Jun 2025",
+   "effective": "See the order",
+   "status": "Published by the Ministry of Steel; later exemption orders apply",
+   "facts": [
+    {
+     "label": "What it does",
+     "value": "For each product standard under the steel QCO (column A) it lists the Indian Standards for input steel or base material (column B)"
+    },
+    {
+     "label": "Size",
+     "value": "144 product entries"
+    },
+    {
+     "label": "IS 1786 (TMT bars)",
+     "value": "Input: IS 14650:2023 billets, ingots, blooms and slabs"
+    },
+    {
+     "label": "IS 277 (galvanized sheet)",
+     "value": "Input: IS 513 (Part 1 or 2):2016, IS 1079:2017, IS 2062:2011 or IS 5986:2017"
+    },
+    {
+     "label": "Prestressing wire and strand",
+     "value": "IS 1785, IS 6003, IS 6006 and IS 14268: input IS 7904:2018 high carbon wire rods"
+    },
+    {
+     "label": "Later relief",
+     "value": "Ministry of Steel orders: clarificatory exemption (11 Jul 2025), 202 BIS licences exempted in the SIMS portal (8 Aug 2025), input adherence exemptions for stainless steel flat products (7 Oct 2025, 20 Nov 2025, 31 Mar 2026)"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Input steel mapping",
+     "text": "The Ministry of Steel's Order on ensuring adherence of input steel (13 June 2025) contains a table of 144 entries. Column A lists a final product standard under the Steel and Steel Products (Quality Control) Order; column B lists the Indian Standards that the input steel or base material for that product should conform to. Examples: IS 1786:2008 high strength deformed bars (except sizes below 8 mm) and IS 3502 chequered plates from IS 14650:2023 cast billets, ingots, blooms and slabs; IS 1785 Parts 1 and 2, IS 6003, IS 6006 and IS 14268 prestressing wire and strand from IS 7904:2018 high carbon wire rods; IS 277:2018 galvanized sheet from IS 513 (Part 1 or Part 2):2016, IS 1079:2017, IS 2062:2011 or IS 5986:2017; IS 13620 epoxy coated bars from IS 1786:2008 bars."
+    },
+    {
+     "heading": "Later orders",
+     "text": "The Ministry of Steel later issued a clarificatory exemption order (11 July 2025), an order listing 202 BIS licences exempted in the SIMS portal (8 August 2025) and input adherence exemption orders for stainless steel flat products (7 October 2025, 20 November 2025 and 31 March 2026). Check steel.gov.in for the current position."
+    },
+    {
+     "heading": "Source note",
+     "text": "The first page of the order is a scanned image; its operative text and effective date were not extracted here. Read the PDF on steel.gov.in for the exact wording."
+    }
+   ],
+   "source": {
+    "title": "Ministry of Steel - Order on ensuring adherence of input steel (13 Jun 2025)",
+    "url": "https://steel.gov.in/sites/default/files/2025-06/Order%20on%20ensuring%20adherence%20of%20input%20steel.pdf",
+    "type": "Official (Ministry of Steel)"
+   },
+   "covers": [
+    "IS 1786:2008",
+    "IS 432 (Part 1):1982",
+    "IS 1566:1982",
+    "IS 1785 (Part 1):1983",
+    "IS 6006:2014",
+    "IS 14268:1995",
+    "IS 2062:2011",
+    "IS 15962:2012",
+    "IS 277:2018",
+    "IS 18316:2023",
+    "IS 18384:2023",
+    "IS 18385:2023",
+    "IS 18513:2023"
+   ],
+   "parents": [
+    "Steel and Steel Products (Quality Control) Order, 2024"
+   ],
+   "last_verified": "2026-12-06"
+  }
+ ],
+ "standards": [
+  {
+   "id": "IS 1786:2008",
+   "number": "1786",
+   "year": 2008,
+   "title": "High Strength Deformed Steel Bars and Wires for Concrete Reinforcement - Specification (fourth revision)",
+   "product": "TMT / high strength deformed reinforcement bars",
+   "products": [
+    "TMT / high strength deformed reinforcement bars"
+   ],
+   "kind": "standard",
+   "summary": "Deformed (TMT) rebar in grades Fe 415 to Fe 600 with D (ductile) and S (seismic/special) variants; the number is the minimum 0.2% proof or yield stress in N/mm2.",
+   "compliance": {
+    "status": "Current (fourth revision, with Amendment 1 of 2012; later amendments reported)",
+    "amendments": "Amendment 1 (Nov 2012) added S grades and revised tables",
+    "supersedes": "Supersedes IS 1786:1985",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates. Input billets must conform to IS 14650:2023 under the input adherence order (exceptions under 8 mm).",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 1786:2008",
+    "source_url": "https://law.resource.org/pub/in/bis/S03/is.1786.2008.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "Steel and Steel Products (QC) Amendment Order, 2026",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Scope and grades",
+     "text": "IS 1786:2008 covers high strength deformed steel bars and wires for concrete reinforcement, made by hot rolling with or without in-line controlled cooling (TMT), cold working, or both. Grades: Fe 415, Fe 415D, Fe 415S, Fe 500, Fe 500D, Fe 500S, Fe 550, Fe 550D and Fe 600. The figure after Fe is the specified minimum 0.2 percent proof stress or yield stress in N/mm2. Bars re-rolled from plates, rails or material of unknown history are not acceptable."
+    },
+    {
+     "heading": "Mechanical properties",
+     "text": "Minimum yield, tensile strength, TS/YS ratio and elongation (gauge 5.65 root A): Fe 415 - 415, 485, 1.10, 14.5 percent. Fe 415D - 415, 500, 1.12, 18.0 percent, Agt 5 percent. Fe 415S - 415 (maximum 540), TS/YS 1.25, 20.0 percent, Agt 10 percent. Fe 500 - 500, 545, 1.08, 12.0 percent. Fe 500D - 500, 565, 1.10, 16.0 percent, Agt 5 percent. Fe 500S - 500 (maximum 625), TS/YS 1.25, 18.0 percent, Agt 8 percent. Fe 550 - 550, 585, 1.06, 10.0 percent. Fe 550D - 550, 600, 1.08, 14.5 percent, Agt 5 percent. Fe 600 - 600, 660, 1.06, 10.0 percent. Agt (total elongation at maximum force) applies where the purchaser specifies it."
+    },
+    {
+     "heading": "Chemical composition",
+     "text": "Maximum percent (ladle): carbon 0.30 for Fe 415, 500, 550 and 600 and 0.25 for D and S grades. Sulphur and phosphorus each 0.060 (Fe 415), 0.055 (Fe 500), 0.055/0.050 (Fe 550), 0.045 (Fe 415D/415S) and 0.040 (Fe 500D, 500S, 550D, 600); S+P 0.110, 0.105, 0.100, 0.085 and 0.075 respectively. Carbon equivalent at most 0.42 percent without micro-alloying and 0.53 percent with micro- or low-alloying. Nitrogen at most 0.012 percent (up to 0.025 with nitrogen-binding elements). Micro-alloying elements (Nb, V, B, Ti) at most 0.30 percent in total. Product analysis tolerance over the limit: C 0.02, S 0.005, P 0.005, S+P 0.010."
+    },
+    {
+     "heading": "Sizes and mass per metre",
+     "text": "Nominal sizes (mm) and mass (kg/m): 4 - 0.099; 5 - 0.154; 6 - 0.222; 8 - 0.395; 10 - 0.617; 12 - 0.888; 16 - 1.58; 20 - 2.47; 25 - 3.85; 28 - 4.83; 32 - 6.31; 36 - 7.99; 40 - 9.86; 45 - 12.49; 50 - 15.42. Mass tolerance per batch: +/- 7 percent up to 10 mm, +/- 5 percent over 10 to 16 mm and +/- 3 percent over 16 mm (individual samples -8, -6 and -4 percent). Length tolerance for cut lengths +75/-25 mm."
+    },
+    {
+     "heading": "Ribs and bond",
+     "text": "Mean projected rib area per unit length must be at least 0.12 root d (d below 10 mm), 0.15 root d (10 to 16 mm) and 0.17 root d (above 16 mm), with transverse ribs giving at least one third. New rib patterns are approved by a pull-out test (IS 2770 Part 1): bond strength must exceed a plain bar's by 40 percent at 0.025 mm slip and 80 percent at 0.25 mm slip."
+    },
+    {
+     "heading": "Bend and rebend tests",
+     "text": "Mandrel diameters as multiples of bar size d - Fe 415: bend 3d (up to 20 mm) / 4d (over 20 mm), rebend 5d (up to 10 mm) / 7d (over 10 mm); Fe 415D: bend 2d (up to 20 mm) / 3d (over 20 mm), rebend 4d (up to 10 mm) / 6d (over 10 mm); Fe 415S: bend 2d (up to 20 mm) / 3d (over 20 mm), rebend 4d (up to 10 mm) / 6d (over 10 mm); Fe 500: bend 4d (up to 20 mm) / 5d (over 20 mm), rebend 5d (up to 10 mm) / 7d (over 10 mm); Fe 500D: bend 3d (up to 20 mm) / 4d (over 20 mm), rebend 4d (up to 10 mm) / 6d (over 10 mm); Fe 500S: bend 3d (up to 20 mm) / 4d (over 20 mm), rebend 4d (up to 10 mm) / 6d (over 10 mm); Fe 550: bend 5d (up to 20 mm) / 6d (over 20 mm), rebend 7d (up to 10 mm) / 8d (over 10 mm); Fe 550D: bend 4d (up to 20 mm) / 5d (over 20 mm), rebend 6d (up to 10 mm) / 7d (over 10 mm); Fe 600: bend 5d (up to 20 mm) / 6d (over 20 mm), rebend 7d (up to 10 mm) / 8d (over 10 mm). No rupture or visible cracks are allowed on the bent portion."
+    },
+    {
+     "heading": "Sampling, retest and marking",
+     "text": "Two tensile specimens per cast/heat under 100 tonnes and three for 100 tonnes or more. A failed tensile, bend or rebend test allows two further samples; both must pass. Bars carry rolled-in marks of the manufacturer, and each bundle a tag with cast number, grade and size. Under the steel QCO the bundle must carry the Standard Mark and each consignment a Test Certificate bearing it."
+    },
+    {
+     "heading": "Choosing a grade",
+     "text": "D grades have higher elongation and TS/YS ratio and lower C, S and P than the plain grade of the same strength, which is why Fe 500D is normally specified for ductile detailing in seismic zones (IS 13920). S grades go further, with a TS/YS ratio of 1.25 and a cap on maximum yield."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 415,
+     "grade": "Fe 415",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 485,
+     "grade": "Fe 415",
+     "category": "mechanical"
+    },
+    {
+     "metric": "TS/YS ratio",
+     "unit": "",
+     "kind": "min",
+     "value": 1.1,
+     "grade": "Fe 415",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 14.5,
+     "grade": "Fe 415",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.3,
+     "grade": "Fe 415",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.06,
+     "grade": "Fe 415",
+     "category": "chemical"
+    },
+    {
+     "metric": "Phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.06,
+     "grade": "Fe 415",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur + phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.11,
+     "grade": "Fe 415",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 415,
+     "grade": "Fe 415D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 500,
+     "grade": "Fe 415D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "TS/YS ratio",
+     "unit": "",
+     "kind": "min",
+     "value": 1.12,
+     "grade": "Fe 415D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 18.0,
+     "grade": "Fe 415D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Total elongation at max force",
+     "unit": "%",
+     "kind": "min",
+     "value": 5,
+     "grade": "Fe 415D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.25,
+     "grade": "Fe 415D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.045,
+     "grade": "Fe 415D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.045,
+     "grade": "Fe 415D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur + phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.085,
+     "grade": "Fe 415D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 415,
+     "grade": "Fe 415S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "TS/YS ratio",
+     "unit": "",
+     "kind": "min",
+     "value": 1.25,
+     "grade": "Fe 415S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 20.0,
+     "grade": "Fe 415S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Total elongation at max force",
+     "unit": "%",
+     "kind": "min",
+     "value": 10,
+     "grade": "Fe 415S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.25,
+     "grade": "Fe 415S",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.045,
+     "grade": "Fe 415S",
+     "category": "chemical"
+    },
+    {
+     "metric": "Phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.045,
+     "grade": "Fe 415S",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur + phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.085,
+     "grade": "Fe 415S",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 500,
+     "grade": "Fe 500",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 545,
+     "grade": "Fe 500",
+     "category": "mechanical"
+    },
+    {
+     "metric": "TS/YS ratio",
+     "unit": "",
+     "kind": "min",
+     "value": 1.08,
+     "grade": "Fe 500",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 12.0,
+     "grade": "Fe 500",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.3,
+     "grade": "Fe 500",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.055,
+     "grade": "Fe 500",
+     "category": "chemical"
+    },
+    {
+     "metric": "Phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.055,
+     "grade": "Fe 500",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur + phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.105,
+     "grade": "Fe 500",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 500,
+     "grade": "Fe 500D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 565,
+     "grade": "Fe 500D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "TS/YS ratio",
+     "unit": "",
+     "kind": "min",
+     "value": 1.1,
+     "grade": "Fe 500D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 16.0,
+     "grade": "Fe 500D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Total elongation at max force",
+     "unit": "%",
+     "kind": "min",
+     "value": 5,
+     "grade": "Fe 500D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.25,
+     "grade": "Fe 500D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.04,
+     "grade": "Fe 500D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.04,
+     "grade": "Fe 500D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur + phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.075,
+     "grade": "Fe 500D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 500,
+     "grade": "Fe 500S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "TS/YS ratio",
+     "unit": "",
+     "kind": "min",
+     "value": 1.25,
+     "grade": "Fe 500S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 18.0,
+     "grade": "Fe 500S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Total elongation at max force",
+     "unit": "%",
+     "kind": "min",
+     "value": 8,
+     "grade": "Fe 500S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.25,
+     "grade": "Fe 500S",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.04,
+     "grade": "Fe 500S",
+     "category": "chemical"
+    },
+    {
+     "metric": "Phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.04,
+     "grade": "Fe 500S",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur + phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.075,
+     "grade": "Fe 500S",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 550,
+     "grade": "Fe 550",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 585,
+     "grade": "Fe 550",
+     "category": "mechanical"
+    },
+    {
+     "metric": "TS/YS ratio",
+     "unit": "",
+     "kind": "min",
+     "value": 1.06,
+     "grade": "Fe 550",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 10.0,
+     "grade": "Fe 550",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.3,
+     "grade": "Fe 550",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.055,
+     "grade": "Fe 550",
+     "category": "chemical"
+    },
+    {
+     "metric": "Phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.05,
+     "grade": "Fe 550",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur + phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.1,
+     "grade": "Fe 550",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 550,
+     "grade": "Fe 550D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 600,
+     "grade": "Fe 550D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "TS/YS ratio",
+     "unit": "",
+     "kind": "min",
+     "value": 1.08,
+     "grade": "Fe 550D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 14.5,
+     "grade": "Fe 550D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Total elongation at max force",
+     "unit": "%",
+     "kind": "min",
+     "value": 5,
+     "grade": "Fe 550D",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.25,
+     "grade": "Fe 550D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.04,
+     "grade": "Fe 550D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.04,
+     "grade": "Fe 550D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur + phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.075,
+     "grade": "Fe 550D",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 600,
+     "grade": "Fe 600",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 660,
+     "grade": "Fe 600",
+     "category": "mechanical"
+    },
+    {
+     "metric": "TS/YS ratio",
+     "unit": "",
+     "kind": "min",
+     "value": 1.06,
+     "grade": "Fe 600",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 10.0,
+     "grade": "Fe 600",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.3,
+     "grade": "Fe 600",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.04,
+     "grade": "Fe 600",
+     "category": "chemical"
+    },
+    {
+     "metric": "Phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.04,
+     "grade": "Fe 600",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur + phosphorus",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.075,
+     "grade": "Fe 600",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress - maximum",
+     "unit": "MPa",
+     "kind": "max",
+     "value": 540,
+     "grade": "Fe 415S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Yield stress - maximum",
+     "unit": "MPa",
+     "kind": "max",
+     "value": 625,
+     "grade": "Fe 500S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon equivalent (no micro-alloy)",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.42,
+     "category": "chemical"
+    },
+    {
+     "metric": "Carbon equivalent (micro/low-alloy)",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.53,
+     "category": "chemical"
+    },
+    {
+     "metric": "Nitrogen",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.012,
+     "category": "chemical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    },
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    },
+    {
+     "id": "IS 1599",
+     "name": "Bend test"
+    },
+    {
+     "id": "IS 2770 (Part 1)",
+     "name": "Pull-out bond test"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 14650:2023",
+     "title": "Carbon Steel Cast Billet Ingots, Billets, Blooms and Slabs for Re-rolling Purposes - Specification"
+    },
+    {
+     "id": "IS 13920",
+     "title": "Ductile design and detailing of RC structures for seismic forces"
+    },
+    {
+     "id": "IS 1387:1993",
+     "title": "General Requirements for the Supply of Metallurgical Materials"
+    },
+    {
+     "id": "IS 432 (Part 1):1982",
+     "title": "Specification for Mild Steel and Medium Tensile Steel Bars and Hard-Drawn Steel Wire for Concrete Reinforcement: Part 1 Mild Steel and Medium Tensile Steel Bars (third revision)"
+    },
+    {
+     "id": "IS 16651:2017",
+     "title": "High strength deformed stainless steel bars and wires for concrete reinforcement"
+    }
+   ]
+  },
+  {
+   "id": "IS 432 (Part 1):1982",
+   "number": "432",
+   "year": 1982,
+   "title": "Specification for Mild Steel and Medium Tensile Steel Bars and Hard-Drawn Steel Wire for Concrete Reinforcement: Part 1 Mild Steel and Medium Tensile Steel Bars (third revision)",
+   "product": "Plain mild steel and medium tensile reinforcement bars",
+   "products": [
+    "Plain mild steel and medium tensile reinforcement bars"
+   ],
+   "kind": "standard",
+   "summary": "Plain round/square bars: MS Grade I (250 MPa yield), Grade II (225 MPa) and medium tensile (350 MPa).",
+   "compliance": {
+    "status": "Current (reaffirmed; Amendment 1 of 2004 allows ISO 6892/ISO 10065 methods)",
+    "amendments": "Amendment 1 (Dec 2004)",
+    "supersedes": "-",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 432 (Part 1):1982",
+    "source_url": "https://law.resource.org/pub/in/bis/S03/is.432.1.1982.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Grades and properties",
+     "text": "Three types. Mild steel Grade I (steel Fe 410-S of IS 226): tensile strength at least 410 N/mm2, yield 250 N/mm2 up to 20 mm and 240 N/mm2 over 20 to 50 mm, elongation 23 percent. Mild steel Grade II (Fe 410-O of IS 1977): tensile 370, yield 225 (up to 20 mm) and 215 (over 20 mm), elongation 23 and 25 percent. Medium tensile (Fe 540 W-HT of IS 961): tensile 540 (510 over 32 mm), yield 350 up to 16 mm, 340 over 16 to 32 mm and 330 over 32 to 50 mm, elongation 20 percent."
+    },
+    {
+     "heading": "Sizes and identification",
+     "text": "Nominal sizes 5, 6, 8, 10, 12, 16, 20, 22, 25, 28, 32, 36, 40, 45 and 50 mm. Medium tensile bars must be marked to distinguish them from mild steel; Grade I and II bundles carry identification tags. Tensile tests by IS 1608 and bend tests by IS 1599."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 250,
+     "grade": "MS Grade I",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 410,
+     "grade": "MS Grade I",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 23,
+     "grade": "MS Grade I",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 225,
+     "grade": "MS Grade II",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 370,
+     "grade": "MS Grade II",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 350,
+     "grade": "Medium tensile",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 540,
+     "grade": "Medium tensile",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 20,
+     "grade": "Medium tensile",
+     "category": "mechanical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    },
+    {
+     "id": "IS 1599",
+     "name": "Bend test"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 1786:2008",
+     "title": "High Strength Deformed Steel Bars and Wires for Concrete Reinforcement - Specification (fourth revision)"
+    }
+   ]
+  },
+  {
+   "id": "IS 1566:1982",
+   "number": "1566",
+   "year": 1982,
+   "title": "Specification for Hard-Drawn Steel Wire Fabric for Concrete Reinforcement (second revision)",
+   "product": "Welded wire mesh (fabric) for reinforcement",
+   "products": [
+    "Welded wire mesh (fabric) for reinforcement"
+   ],
+   "kind": "standard",
+   "summary": "Electrically welded square or oblong mesh of hard-drawn wire (IS 432 Part 2), e.g. 50 mm mesh of 3.0 mm wire.",
+   "compliance": {
+    "status": "Current (with Amendments 1-4)",
+    "amendments": "Amendment 4 (Apr 2007) added 25, 40 and 75 mm square meshes",
+    "supersedes": "-",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 1566:1982",
+    "source_url": "https://law.resource.org/pub/in/bis/S03/is.1566.1982.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Requirements",
+     "text": "Fabric is oblong or square mesh of hard-drawn steel wire to IS 432 (Part 2), electrically welded at intersections. Square mesh pitches 25, 40, 50, 75, 100, 150 and 200 mm; oblong meshes from 75 x 250 mm to 150 x 300 mm; wire about 2.5 to 10 mm. Nominal mass assumes 0.785 kg per cm2 of section per metre, with +/- 6 percent tolerance. Welded joints must, if asked, withstand a shear load of at least one quarter of the proof load of the smaller wire. Broken welds may not exceed 4 percent of all joints. One tensile and one reverse-bend test per 6000 m2."
+    }
+   ],
+   "params": [],
+   "tests": [
+    {
+     "id": "IS 1521",
+     "name": "Tensile testing of steel wire"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 432 (Part 2):1982",
+     "title": "Hard-drawn steel wire for concrete reinforcement"
+    }
+   ]
+  },
+  {
+   "id": "IS 1785 (Part 1):1983",
+   "number": "1785",
+   "year": 1983,
+   "title": "Specification for Plain Hard-Drawn Steel Wire for Prestressed Concrete: Part 1 Cold Drawn Stress-Relieved Wire (second revision)",
+   "product": "Prestressing wire (stress-relieved)",
+   "products": [
+    "Prestressing wire (stress-relieved)"
+   ],
+   "kind": "standard",
+   "summary": "Plain cold-drawn stress-relieved wire 2.5-8 mm with tensile strength 1375-2010 N/mm2 and relaxation at most 5 percent at 1000 h.",
+   "compliance": {
+    "status": "Current (with Amendments 1-4)",
+    "amendments": "Amendments 2-4 add mass table and modulus",
+    "supersedes": "-",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 1785 (Part 1):1983",
+    "source_url": "https://law.resource.org/pub/in/bis/S03/is.1785.1.1983.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Requirements",
+     "text": "Sizes 2.50, 3.00, 4.00, 5.00, 7.00 and 8.00 mm with minimum tensile strength 2010, 1865, 1715, 1570, 1470 and 1375 N/mm2 respectively (higher values 1715, 1570 and 1470 recommended for 5, 7 and 8 mm). 0.2 percent proof stress at least 85 percent of minimum tensile strength. Relaxation at most 5 percent of initial stress at 1000 h (or 3.5 percent at 100 h) from an initial stress of 70 percent of tensile strength at 20 +/- 2 degrees C. Three reverse 90 degree bends without fracture. Nominal mass 38.5, 55.5, 98.9, 154, 302 and 395 g/m. Modulus 205 +/- 10 kN/mm2. Sulphur and phosphorus limited in the ladle analysis. Coils about 1.5 m (up to 5 mm) or 2 m diameter, free of joints and welds."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 1570,
+     "grade": "5 mm",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 1470,
+     "grade": "7 mm",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Relaxation at 1000 h",
+     "unit": "%",
+     "kind": "max",
+     "value": 5,
+     "category": "mechanical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1521",
+     "name": "Tensile testing of steel wire"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "IS 6006:2014",
+   "number": "6006",
+   "year": 2014,
+   "title": "Uncoated Stress Relieved Strand for Prestressed Concrete - Specification",
+   "product": "Prestressing strand (2-, 3- and 7-ply)",
+   "products": [
+    "Prestressing strand (2-, 3- and 7-ply)"
+   ],
+   "kind": "standard",
+   "summary": "Stress-relieved strand from 2-ply 2 mm to 15.2 mm 7-ply; 12.7 mm 7-ply Class 1 breaks at 160.1 kN minimum.",
+   "compliance": {
+    "status": "Current edition 2014 (details below from the 1983 edition and its amendments)",
+    "amendments": "Check BIS portal",
+    "supersedes": "Supersedes IS 6006:1983",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 6006:1983",
+    "source_url": "https://law.resource.org/pub/in/bis/S03/is.6006.1983.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Constructions and loads",
+     "text": "2-ply 2 mm and 3 mm, 3-ply 3 mm, and 7-ply 6.3, 7.9, 9.5, 11.1, 12.7 and 15.2 mm. Minimum breaking load (Class 1 7-ply): 9.5 mm 89.0 kN, 11.1 mm 120.1 kN, 12.7 mm 160.1 kN, 15.2 mm 240.2 kN, with 0.2 percent proof load about 85 percent of breaking load. Class 2 (higher strength) 7-ply: 102.3, 137.9, 183.7 and 260.7 kN. Nominal area of 12.7 mm Class 1 strand 92.9 mm2 (0.730 kg/m) and of 15.2 mm 138.7 mm2 (1.094 kg/m)."
+    },
+    {
+     "heading": "Other requirements",
+     "text": "Elongation at least 3.5 percent (gauge at least 600 mm for 7-ply). Modulus 195 +/- 10 kN/mm2. Relaxation from 70 percent of tensile strength (100 h alternative at most 3.5 percent). Coils wound to at least 600 mm core diameter; labels show size, coil number and class. Values here are from the 1983 text - check the 2014 edition."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Breaking load",
+     "unit": "kN",
+     "kind": "min",
+     "value": 160.1,
+     "grade": "12.7 mm Class 1",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Breaking load",
+     "unit": "kN",
+     "kind": "min",
+     "value": 240.2,
+     "grade": "15.2 mm Class 1",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 3.5,
+     "category": "mechanical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1521",
+     "name": "Tensile testing of steel wire"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 14268:1995",
+     "title": "Uncoated Stress Relieved Low Relaxation Seven-Ply Strand for Prestressed Concrete - Specification"
+    }
+   ]
+  },
+  {
+   "id": "IS 14268:1995",
+   "number": "14268",
+   "year": 1995,
+   "title": "Uncoated Stress Relieved Low Relaxation Seven-Ply Strand for Prestressed Concrete - Specification",
+   "product": "Low-relaxation 7-ply prestressing strand",
+   "products": [
+    "Low-relaxation 7-ply prestressing strand"
+   ],
+   "kind": "standard",
+   "summary": "Low-relaxation strand 9.5-15.2 mm: relaxation at most 2.5 percent at 1000 h from 70 percent load; 0.2% proof = 90% of breaking load.",
+   "compliance": {
+    "status": "Current (Amendment 1, June 1997)",
+    "amendments": "Amendment 1 (1997)",
+    "supersedes": "-",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 14268:1995",
+    "source_url": "https://law.resource.org/pub/in/bis/S03/is.14268.1995.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Requirements",
+     "text": "Classes I and II in 9.5, 11.1, 12.7 and 15.2 mm. Breaking strength Class I 89.0, 120.1, 160.1 and 240.2 kN; Class II 102.3, 137.9, 183.7 and 260.7 kN. 0.2 percent proof load at least 90 percent of breaking strength. Total elongation under load at least 3.5 percent on 600 mm. Relaxation from 70 percent of breaking strength at most 1.8 percent at 100 h and 2.5 percent at 1000 h, at 20 +/- 2 degrees C. Diameter tolerance Class I +/- 0.40 mm, Class II +0.66/-0.15 mm. Sulphur and phosphorus each at most 0.050 percent. Modulus taken as 195 kN/mm2. One sample per 5 coils."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Breaking load",
+     "unit": "kN",
+     "kind": "min",
+     "value": 160.1,
+     "grade": "12.7 mm Class I",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Breaking load",
+     "unit": "kN",
+     "kind": "min",
+     "value": 183.7,
+     "grade": "12.7 mm Class II",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Relaxation at 1000 h",
+     "unit": "%",
+     "kind": "max",
+     "value": 2.5,
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 3.5,
+     "category": "mechanical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1521",
+     "name": "Tensile testing of steel wire"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 6006:2014",
+     "title": "Uncoated Stress Relieved Strand for Prestressed Concrete - Specification"
+    }
+   ]
+  },
+  {
+   "id": "IS 2062:2011",
+   "number": "2062",
+   "year": 2011,
+   "title": "Hot Rolled Medium and High Tensile Structural Steel - Specification (seventh revision)",
+   "product": "Structural steel plates, sections, flats and bars",
+   "products": [
+    "Structural steel plates, sections, flats and bars"
+   ],
+   "kind": "standard",
+   "summary": "Structural steel in grades E250 to E650 (E = minimum yield stress in MPa) with quality classes A, BR, BO and C for impact toughness.",
+   "compliance": {
+    "status": "Current (seventh revision; Amendment 1 of Nov 2012)",
+    "amendments": "Amendment 1 (Nov 2012)",
+    "supersedes": "Supersedes IS 2062:2006",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 2062:2011",
+    "source_url": "https://law.resource.org/pub/in/bis/S10/is.2062.2011.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "Steel and Steel Products (QC) Amendment Order, 2026",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Grades and quality classes",
+     "text": "Grades E250, E275, E300, E350, E410, E450, E550, E600 and E650; the number is the minimum yield stress in MPa for thickness under 20 mm. Quality classes: A (no impact test), BR (Charpy at room temperature), BO (at 0 degrees C) and C (at -20 degrees C). E250 to E410 come in classes A, BR, BO and C, and E450 to E650 in A and BR. Old names: Fe 410 became E250, Fe 490 became E350 and Fe 540 became E410. Copper-bearing steel (0.20-0.35 percent Cu) gets a Cu suffix, for example E250 Cu."
+    },
+    {
+     "heading": "Mechanical properties",
+     "text": "Minimum tensile strength / yield stress (under 20, 20-40, over 40 mm) / elongation: E250 410 / 250, 240, 230 / 23 percent; E275 430 / 275, 265, 255 / 22 percent; E300 440 / 300, 290, 280 / 22 percent; E350 490 / 350, 330, 320 / 22 percent; E410 540 / 410, 390, 380 / 20 percent; E450 570 / 450, 430, 420 / 20 percent; E550 650 / 550, 530, 520 / 12 percent; E600 730 / 600, 580, 570 / 12 percent; E650 780 / 650, 630, 620 / 12 percent. Elongation on 5.65 root So. Bend test around 2t (E250/E275 3t over 25 mm) rising to 2.5t (E450), 3t (E550), 3.5t (E600) and 4t (E650); bend tests are not required for E300-E650 over 25 mm. Charpy impact: E250 A: no impact; BR 27 J at room temp; BO 27 J at 0 C; C 27 J at -20 C; E275 same classes and 27 J; E300 27 J (BR/BO/C); E350 27 J (BR/BO/C); E410 25 J (BR/BO/C); E450 BR 20 J; E550 BR 15 J; E600 BR 15 J; E650 BR 15 J. Average of three specimens must meet the value, none below 70 percent."
+    },
+    {
+     "heading": "Chemical composition",
+     "text": "Ladle analysis maximum: E250 A - C 0.23, Mn 1.50, S 0.045, P 0.045, Si 0.40, CE 0.42; E250 BR/BO - C 0.22, CE 0.41; E250 C - C 0.20, S and P 0.040, CE 0.39 (killed). E275 A/BR-BO/C - C 0.23/0.22/0.20, CE 0.43/0.42/0.41. E300 - C 0.20, Si 0.45, CE 0.44. E350 - C 0.20, Mn 1.55, CE 0.47 (0.45 for class C). E410 - C 0.20, Mn 1.60, CE 0.50. E450 - C 0.22, Mn 1.65, CE 0.52. E550 - C 0.22, Mn 1.65, S 0.020, P 0.025, Si 0.50, CE 0.54. E600 - Mn 1.70, CE 0.54. E650 - Mn 1.70, S 0.015, CE 0.55. CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15. Nitrogen at most 0.012 percent; Nb+V+Ti at most 0.25 percent. Product analysis tolerances: C 0.02 (below 0.20) or 0.03, Mn 0.05, Si 0.03, S and P 0.005. The row-to-grade mapping is read from a scanned copy - verify for critical use."
+    },
+    {
+     "heading": "Manufacture and defects",
+     "text": "Semi-killed or killed (killed by agreement), ingot or continuously cast, supplied as-rolled, normalized, normalizing rolled, controlled rolled or accelerated cooled. Material re-rolled from finished, used or scrap products, or of unknown history, is not acceptable. Surface defects may be ground out to 4 percent below minimum thickness (4-7 percent by agreement); weld repair is not allowed for E250C, E275C and E300-E650."
+    },
+    {
+     "heading": "Testing and marking",
+     "text": "Two tensile tests per cast/heat per product class (IS 1608), bend to IS 1599, Charpy V-notch to IS 1757 for 12 mm and above, chemistry to IS 228. Mass is calculated at 7.85 g/cm3. Products carry the maker's name or trademark and grade; plates and heavy sections carry the cast number. Always order grade and class together, for example E350 BR."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 250,
+     "grade": "E250",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 410,
+     "grade": "E250",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 23,
+     "grade": "E250",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.23,
+     "grade": "E250",
+     "category": "chemical"
+    },
+    {
+     "metric": "Carbon equivalent",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.42,
+     "grade": "E250",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 275,
+     "grade": "E275",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 430,
+     "grade": "E275",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 22,
+     "grade": "E275",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.23,
+     "grade": "E275",
+     "category": "chemical"
+    },
+    {
+     "metric": "Carbon equivalent",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.43,
+     "grade": "E275",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 300,
+     "grade": "E300",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 440,
+     "grade": "E300",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 22,
+     "grade": "E300",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.2,
+     "grade": "E300",
+     "category": "chemical"
+    },
+    {
+     "metric": "Carbon equivalent",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.44,
+     "grade": "E300",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 350,
+     "grade": "E350",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 490,
+     "grade": "E350",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 22,
+     "grade": "E350",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.2,
+     "grade": "E350",
+     "category": "chemical"
+    },
+    {
+     "metric": "Carbon equivalent",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.47,
+     "grade": "E350",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 410,
+     "grade": "E410",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 540,
+     "grade": "E410",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 20,
+     "grade": "E410",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.2,
+     "grade": "E410",
+     "category": "chemical"
+    },
+    {
+     "metric": "Carbon equivalent",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.5,
+     "grade": "E410",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 450,
+     "grade": "E450",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 570,
+     "grade": "E450",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 20,
+     "grade": "E450",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.22,
+     "grade": "E450",
+     "category": "chemical"
+    },
+    {
+     "metric": "Carbon equivalent",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.52,
+     "grade": "E450",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 550,
+     "grade": "E550",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 650,
+     "grade": "E550",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 12,
+     "grade": "E550",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.22,
+     "grade": "E550",
+     "category": "chemical"
+    },
+    {
+     "metric": "Carbon equivalent",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.54,
+     "grade": "E550",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 600,
+     "grade": "E600",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 730,
+     "grade": "E600",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 12,
+     "grade": "E600",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.22,
+     "grade": "E600",
+     "category": "chemical"
+    },
+    {
+     "metric": "Carbon equivalent",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.54,
+     "grade": "E600",
+     "category": "chemical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 650,
+     "grade": "E650",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 780,
+     "grade": "E650",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Elongation",
+     "unit": "%",
+     "kind": "min",
+     "value": 12,
+     "grade": "E650",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.22,
+     "grade": "E650",
+     "category": "chemical"
+    },
+    {
+     "metric": "Carbon equivalent",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.55,
+     "grade": "E650",
+     "category": "chemical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    },
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    },
+    {
+     "id": "IS 1599",
+     "name": "Bend test"
+    },
+    {
+     "id": "IS 1757 (Part 1)",
+     "name": "Charpy V-notch impact test"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 808:1989",
+     "title": "Dimensions for Hot Rolled Steel Beam, Column, Channel and Angle Sections (third revision)"
+    },
+    {
+     "id": "IS 8910:2010",
+     "title": "General Technical Delivery Requirements for Steel and Steel Products"
+    },
+    {
+     "id": "IS 15962:2012",
+     "title": "Structural Steels for Building and Structures with Improved Seismic Resistance - Specification"
+    },
+    {
+     "id": "IS 2830:2012",
+     "title": "Carbon Steel Cast Billet Ingots, Billets, Blooms and Slabs for Re-rolling into Steel for General Structural Purposes - Specification"
+    }
+   ]
+  },
+  {
+   "id": "IS 15962:2012",
+   "number": "15962",
+   "year": 2012,
+   "title": "Structural Steels for Building and Structures with Improved Seismic Resistance - Specification",
+   "product": "Seismic-resistant structural steel",
+   "products": [
+    "Seismic-resistant structural steel"
+   ],
+   "kind": "standard",
+   "summary": "Grades E250S-E450S with a maximum yield/tensile ratio (0.80-0.88) and 27 J at 0 degrees C.",
+   "compliance": {
+    "status": "Current",
+    "amendments": "Check BIS portal",
+    "supersedes": "-",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 15962:2012",
+    "source_url": "https://law.resource.org/pub/in/bis/S10/is.15962.2012.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Requirements",
+     "text": "Grades E250S, E300S, E350S and E450S. Yield (under 20 mm) 250, 300, 350 and 450 MPa; tensile 410, 440, 490 and 570 MPa; maximum yield/tensile ratio 0.80, 0.80, 0.85 and 0.88; elongation 23, 22, 22 and 20 percent; Charpy at 0 degrees C at least 27 J. Chemistry maximum: C 0.20 (0.22 for E450S), Mn 1.50-1.60, P 0.035, S 0.045, Si 0.40-0.45, CE 0.39, 0.40, 0.42 and 0.47. Micro-alloying (Nb, V, Ti, B) at most 0.15 percent; Cr+Ni+Mo at most 0.60 percent; N at most 0.012."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 350,
+     "grade": "E350S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "YS/TS ratio",
+     "unit": "",
+     "kind": "max",
+     "value": 0.85,
+     "grade": "E350S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 250,
+     "grade": "E250S",
+     "category": "mechanical"
+    },
+    {
+     "metric": "YS/TS ratio",
+     "unit": "",
+     "kind": "max",
+     "value": 0.8,
+     "grade": "E250S",
+     "category": "mechanical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    },
+    {
+     "id": "IS 1757 (Part 1)",
+     "name": "Charpy V-notch impact test"
+    },
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 2062:2011",
+     "title": "Hot Rolled Medium and High Tensile Structural Steel - Specification (seventh revision)"
+    }
+   ]
+  },
+  {
+   "id": "IS 1161:2014",
+   "number": "1161",
+   "year": 2014,
+   "title": "Steel Tubes for Structural Purposes - Specification (fifth revision)",
+   "product": "Structural steel tubes (round)",
+   "products": [
+    "Structural steel tubes (round)"
+   ],
+   "kind": "standard",
+   "summary": "Welded or seamless round tubes 15-350 NB in grades YSt 210, YSt 240 and YSt 310, light/medium/heavy classes.",
+   "compliance": {
+    "status": "Current edition 2014 (details below from the 1998 edition with amendments)",
+    "amendments": "Amendments 1-5 to the 1998 edition",
+    "supersedes": "Supersedes IS 1161:1998",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 1161:1998",
+    "source_url": "https://law.resource.org/pub/in/bis/S10/is.1161.1998.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "Steel and Steel Products (QC) Amendment Order, 2026",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Requirements",
+     "text": "Grades YSt 210, YSt 240 and YSt 310 with tensile strength at least 330, 410 and 450 MPa, yield 210, 240 and 310 MPa and elongation 20, 17 and 14 percent (12 percent for tubes up to 25 NB). Nominal bore 15 to 350 mm (21.3 to 355.6 mm OD) in Light, Medium and Heavy wall classes. Steel to IS 10748. Bend test (up to 50 NB) 180 degrees around 6 x OD; flattening test above 50 NB. OD tolerance +0.4/-0.8 mm up to 48.3 mm and +/- 1 percent above; wall -10 percent welded, -12.5 percent seamless. Random lengths 4 to 7 m. Tubes are marked with maker, class and grade."
+    },
+    {
+     "heading": "QCO note",
+     "text": "IS 1161:2014 appears in the Ministry of Steel's November 2025 HS-code exemption order (imports shipped on or before 31 March 2026)."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 210,
+     "grade": "YSt 210",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 240,
+     "grade": "YSt 240",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 310,
+     "grade": "YSt 310",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 330,
+     "grade": "YSt 210",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 410,
+     "grade": "YSt 240",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 450,
+     "grade": "YSt 310",
+     "category": "mechanical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    },
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 10748:2004",
+     "title": "Hot rolled steel strip for welded tubes and pipes"
+    },
+    {
+     "id": "IS 4923:2017",
+     "title": "Hollow Steel Sections for Structural Use - Specification"
+    }
+   ]
+  },
+  {
+   "id": "IS 1239 (Part 1):2004",
+   "number": "1239",
+   "year": 2004,
+   "title": "Steel Tubes, Tubulars and Other Wrought Steel Fittings - Specification: Part 1 Steel Tubes (sixth revision)",
+   "product": "MS/GI water and gas pipes (light, medium, heavy)",
+   "products": [
+    "MS/GI water and gas pipes (light, medium, heavy)"
+   ],
+   "kind": "standard",
+   "summary": "Welded/seamless pipes 6-150 NB for water, gas, air and steam; Light (yellow), Medium (blue) and Heavy (red) classes.",
+   "compliance": {
+    "status": "Edition cited by BIS lists varies (2004/2014) - check current edition",
+    "amendments": "Amendment 1 changed weighing lots to 10 t",
+    "supersedes": "-",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 1239 (Part 1):2004",
+    "source_url": "https://law.resource.org/pub/in/bis/S10/is.1239.1.2004.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "Steel and Steel Products (QC) Amendment Order, 2026",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Requirements",
+     "text": "Nominal bore 6 to 150 mm in Light (yellow band), Medium (blue) and Heavy (red) classes; steam tubes add a white band. Steel: C at most 0.20, Mn 1.30, S and P 0.040 percent. Tensile strength at least 320 MPa; elongation 12 percent up to 25 NB and 20 percent above for other services. Every tube is leak-tested hydrostatically at 5 MPa or by eddy current. Bend test up to 50 NB: 180 degrees around 6 x OD (galvanized 90 degrees around 8 x OD); flattening test above 50 NB. Threads to IS 554; galvanizing to IS 4736 before threading. Example: 100 NB medium tube OD 113.1-115.0 mm, wall 4.5 mm, 12.2 kg/m."
+    },
+    {
+     "heading": "QCO note",
+     "text": "Listed in the November 2025 HS-code exemption order (imports shipped on or before 31 March 2026)."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 320,
+     "category": "mechanical"
+    },
+    {
+     "metric": "Hydrostatic test pressure",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 5,
+     "category": "testing"
+    },
+    {
+     "metric": "Carbon",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.2,
+     "category": "chemical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    },
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 1239 (Part 2):2011",
+     "title": "Steel Tubes, Tubulars and Other Wrought Steel Fittings - Specification: Part 2 Steel Pipe Fittings"
+    }
+   ]
+  },
+  {
+   "id": "IS 4923:2017",
+   "number": "4923",
+   "year": 2017,
+   "title": "Hollow Steel Sections for Structural Use - Specification",
+   "product": "Square and rectangular hollow sections (SHS/RHS)",
+   "products": [
+    "Square and rectangular hollow sections (SHS/RHS)"
+   ],
+   "kind": "standard",
+   "summary": "Hot or cold formed SHS/RHS in YSt 210, YSt 240 and YSt 310, designated like '50 x 50 x 2.90 HF SHS'.",
+   "compliance": {
+    "status": "Current edition 2017 (details below from the 1997 edition)",
+    "amendments": "Amendments 1-5 to the 1997 edition",
+    "supersedes": "Supersedes IS 4923:1997",
+    "scheme": "BIS Scheme-I (ISI Mark) available",
+    "qco": "Not found in the BIS mandatory steel products list reviewed",
+    "qco_status": "Compulsory status unconfirmed - not found in the official QCO list; verify on bis.gov.in",
+    "licence": "Needed if the Standard Mark is used.",
+    "marking": "Maker's name/trademark embossed and size designation on each section.",
+    "sale_rule": "Verify QCO status before import or sale.",
+    "source_title": "Public.Resource.Org scan of IS 4923:1997",
+    "source_url": "https://law.resource.org/pub/in/bis/S10/is.4923.1997.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Requirements",
+     "text": "Hot formed (HF) and cold formed (CF) square and rectangular hollow sections, designated by outside dimensions and wall thickness, e.g. 50 x 50 x 2.90 HF SHS or 40 x 25 x 2.65 HF RHS. Grades YSt 210, YSt 240 and YSt 310: tensile at least 330, 410 and 450 MPa, yield 210, 240 and 310 MPa, elongation 20, 15 and 10 percent (hot formed). S and P each at most 0.050 percent. Square sizes 25 x 25 x 2.6 to 180 x 180 x 8 mm; rectangular 50 x 25 x 2.9 to 172 x 92 x 5.4 mm. Tolerances: thickness +/- 10 percent (welded), side +/- 1 percent (min 0.5 mm), mass +10/-8 percent per length, corners 90 +/- 2 degrees, outside corner radius at most 3t. One tensile test per 500 sections."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Yield stress",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 310,
+     "grade": "YSt 310",
+     "category": "mechanical"
+    },
+    {
+     "metric": "Tensile strength",
+     "unit": "MPa",
+     "kind": "min",
+     "value": 450,
+     "grade": "YSt 310",
+     "category": "mechanical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 1161:2014",
+     "title": "Steel Tubes for Structural Purposes - Specification (fifth revision)"
+    }
+   ]
+  },
+  {
+   "id": "IS 277:2018",
+   "number": "277",
+   "year": 2018,
+   "title": "Galvanized Steel Strips and Sheets (Plain and Corrugated) - Specification",
+   "product": "GI / GP sheets and corrugated (GC) roofing sheets",
+   "products": [
+    "GI / GP sheets and corrugated (GC) roofing sheets"
+   ],
+   "kind": "standard",
+   "summary": "Hot-dip galvanized sheet on IS 513/IS 1079 base; coating grades 80-600 g/m2 (triple spot); 275 g/m2 recommended for roofing.",
+   "compliance": {
+    "status": "Current edition 2018 (details below from the 2003 edition with Amendments 1-3)",
+    "amendments": "Check BIS portal",
+    "supersedes": "Supersedes IS 277:2003",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 277:2003",
+    "source_url": "https://law.resource.org/pub/in/bis/S10/is.277.2003.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Coating and grades",
+     "text": "Base steel to IS 1079 (hot rolled) or IS 513 (cold rolled). Grades include GP (ordinary), GPH, GPL (lock forming), GPD (drawing), GPED (extra deep drawing) and GC (corrugated). Zinc coating grades (total both sides, minimum triple spot / single spot, g/m2): 600/510, 450/380, 350/300, 275/235, 220/190, 200/170, 180, 120/100, 100/90 and 80/75 (the last two for non-critical, non-roofing use). Recommended minimum for roofing 275 g/m2. The coating must bend 180 degrees without flaking."
+    },
+    {
+     "heading": "Corrugated sheets and tolerances",
+     "text": "Corrugation profiles: A (17.5 mm deep, 75 mm pitch), B (12.5 mm, 75 mm), C (19 mm, 70 mm) and D (17.5 mm, 70 mm). Plain sheet lengths 1800-3000 mm and widths 750-1200 mm. Mass tolerance +/- 10 percent per sheet and +/- 5 percent per bundle. Each sheet or bundle tag shows maker, coating grade, size and number of corrugations."
+    },
+    {
+     "heading": "Input material",
+     "text": "Under the input adherence order, the substrate must conform to IS 513 (Parts 1 and 2), IS 1079, IS 2062 or IS 5986 depending on the product."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Zinc coating (roofing, triple spot)",
+     "unit": "g/m2",
+     "kind": "min",
+     "value": 275,
+     "category": "physical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 1599",
+     "name": "Bend test"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 513 (Part 1):2016",
+     "title": "Cold reduced carbon steel sheet and strip - for cold forming and drawing"
+    },
+    {
+     "id": "IS 1079:2017",
+     "title": "Hot rolled carbon steel sheet, plate and strip"
+    },
+    {
+     "id": "IS 14246:2013",
+     "title": "Continuously pre-painted galvanized steel sheets and coils"
+    }
+   ]
+  },
+  {
+   "id": "IS 2830:2012",
+   "number": "2830",
+   "year": 2012,
+   "title": "Carbon Steel Cast Billet Ingots, Billets, Blooms and Slabs for Re-rolling into Steel for General Structural Purposes - Specification",
+   "product": "Billets, blooms and slabs for re-rolling (structural)",
+   "products": [
+    "Billets, blooms and slabs for re-rolling (structural)"
+   ],
+   "kind": "standard",
+   "summary": "Semi-finished carbon steel (C15-C25 HMn, grades A/B/C) for re-rolling into structural products.",
+   "compliance": {
+    "status": "Current (Amendment 1 changed cast billet ingot size)",
+    "amendments": "Amendment 1",
+    "supersedes": "-",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Listed among the steel standards under Ministry of Steel quality control orders (BIS mandatory products list). Check the Schedule I entry, deferrals (e.g. S.O. 3300(E), 2026) and exemption orders before relying on dates.",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Public.Resource.Org scan of IS 2830:2012",
+    "source_url": "https://law.resource.org/pub/in/bis/S10/is.2830.2012.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Requirements",
+     "text": "Designations C15, C18 and C20 (carbon 0.12-0.18, 0.15-0.21 and 0.17-0.23 percent) with Mn 0.30-0.60, MMn 0.60-1.00 and HMn 1.00-1.80 percent, plus C25 HMn (C at most 0.30, Mn at most 1.80). Sulphur and phosphorus maximum 0.050 (grade A), 0.045 (B) and 0.040 (C); C25 HMn 0.060 each with S+P at most 0.11. Nitrogen at most 0.012; Nb+V+Ti at most 0.2 percent. No tensile requirements - properties depend on rolling."
+    },
+    {
+     "heading": "Dimensions and marking",
+     "text": "Billets up to 125 x 125 mm, blooms larger, slabs with thickness at most one-third of width, cast billet ingots up to 200 x 200 mm; lengths 3 to 13 m. Colour code: C15 grey, C18 green, C20 orange, with one dot for MMn and two for HMn. Ordered as, for example, C20 HMn B."
+    }
+   ],
+   "params": [
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.05,
+     "grade": "Grade A",
+     "category": "chemical"
+    },
+    {
+     "metric": "Sulphur",
+     "unit": "%",
+     "kind": "max",
+     "value": 0.04,
+     "grade": "Grade C",
+     "category": "chemical"
+    }
+   ],
+   "tests": [
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    }
+   ],
+   "refs": [
+    {
+     "id": "IS 14650:2023",
+     "title": "Carbon Steel Cast Billet Ingots, Billets, Blooms and Slabs for Re-rolling Purposes - Specification"
+    },
+    {
+     "id": "IS 2062:2011",
+     "title": "Hot Rolled Medium and High Tensile Structural Steel - Specification (seventh revision)"
+    }
+   ]
+  },
+  {
+   "id": "IS 18316:2023",
+   "number": "18316",
+   "year": 2023,
+   "title": "Hot Rolled and Cold Rolled Steel Strips Intended for Processing of Semi/Fully Processed Non-Grain Oriented Electrical Steel or Fully Processed Grain Oriented Electrical Steel",
+   "product": "Strip for electrical steel processing",
+   "products": [
+    "Strip for electrical steel processing"
+   ],
+   "kind": "standard",
+   "summary": "One of six standards added to the steel QCO by the 2024 Order (Schedule 1); implementation date 'to be decided' in the notification copy.",
+   "compliance": {
+    "status": "Current (2023)",
+    "amendments": "Check BIS portal",
+    "supersedes": "New standard",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Added by the Steel and Steel Products (QC) Order, 2024, Schedule 1; implementation date shown as 'to be decided' in the notification copy",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Ministry of Steel - Steel and Steel Products (QC) Order, 2024 (notification copy)",
+    "source_url": "https://steel.gov.in/sites/default/files/QCO%202024_notification_Eng.pdf",
+    "source_type": "Official (Ministry of Steel)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Scope and QCO entry",
+     "text": "IS 18316:2023 - Hot Rolled and Cold Rolled Steel Strips Intended for Processing of Semi/Fully Processed Non-Grain Oriented Electrical Steel or Fully Processed Grain Oriented Electrical Steel. It is one of the six standards in Schedule 1 of the Steel and Steel Products (Quality Control) Order, 2024 (with IS 18316, IS 18384, IS 18385, IS 18513, IS 1469 ferromolybdenum and IS 1466 ferrovanadium), which took the total to 151 standards. The notification copy shows the implementation date as 'to be decided'."
+    }
+   ],
+   "params": [],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    },
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "IS 18384:2023",
+   "number": "18384",
+   "year": 2023,
+   "title": "Hot-Rolled Steel Strip, Sheet and Plates for Welded Steel Pipe for Pipeline Transportation Systems",
+   "product": "Pipeline-grade hot rolled strip and plate",
+   "products": [
+    "Pipeline-grade hot rolled strip and plate"
+   ],
+   "kind": "standard",
+   "summary": "One of six standards added to the steel QCO by the 2024 Order (Schedule 1); implementation date 'to be decided' in the notification copy.",
+   "compliance": {
+    "status": "Current (2023)",
+    "amendments": "Check BIS portal",
+    "supersedes": "New standard",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Added by the Steel and Steel Products (QC) Order, 2024, Schedule 1; implementation date shown as 'to be decided' in the notification copy",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Ministry of Steel - Steel and Steel Products (QC) Order, 2024 (notification copy)",
+    "source_url": "https://steel.gov.in/sites/default/files/QCO%202024_notification_Eng.pdf",
+    "source_type": "Official (Ministry of Steel)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Scope and QCO entry",
+     "text": "IS 18384:2023 - Hot-Rolled Steel Strip, Sheet and Plates for Welded Steel Pipe for Pipeline Transportation Systems. It is one of the six standards in Schedule 1 of the Steel and Steel Products (Quality Control) Order, 2024 (with IS 18316, IS 18384, IS 18385, IS 18513, IS 1469 ferromolybdenum and IS 1466 ferrovanadium), which took the total to 151 standards. The notification copy shows the implementation date as 'to be decided'."
+    }
+   ],
+   "params": [],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    },
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "IS 18385:2023",
+   "number": "18385",
+   "year": 2023,
+   "title": "Hot-Dip Galvanized/Galvannealed Steel Sheet and Strips for Automotive Applications",
+   "product": "Automotive GI/GA sheet",
+   "products": [
+    "Automotive GI/GA sheet"
+   ],
+   "kind": "standard",
+   "summary": "One of six standards added to the steel QCO by the 2024 Order (Schedule 1); implementation date 'to be decided' in the notification copy.",
+   "compliance": {
+    "status": "Current (2023)",
+    "amendments": "Check BIS portal",
+    "supersedes": "New standard",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Added by the Steel and Steel Products (QC) Order, 2024, Schedule 1; implementation date shown as 'to be decided' in the notification copy",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Ministry of Steel - Steel and Steel Products (QC) Order, 2024 (notification copy)",
+    "source_url": "https://steel.gov.in/sites/default/files/QCO%202024_notification_Eng.pdf",
+    "source_type": "Official (Ministry of Steel)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Scope and QCO entry",
+     "text": "IS 18385:2023 - Hot-Dip Galvanized/Galvannealed Steel Sheet and Strips for Automotive Applications. It is one of the six standards in Schedule 1 of the Steel and Steel Products (Quality Control) Order, 2024 (with IS 18316, IS 18384, IS 18385, IS 18513, IS 1469 ferromolybdenum and IS 1466 ferrovanadium), which took the total to 151 standards. The notification copy shows the implementation date as 'to be decided'."
+    }
+   ],
+   "params": [],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    },
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "IS 18513:2023",
+   "number": "18513",
+   "year": 2023,
+   "title": "Hot-Dip Zinc-Aluminium-Magnesium Alloy Coated Steel Sheets, Plates and Strips",
+   "product": "ZAM coated sheet",
+   "products": [
+    "ZAM coated sheet"
+   ],
+   "kind": "standard",
+   "summary": "One of six standards added to the steel QCO by the 2024 Order (Schedule 1); implementation date 'to be decided' in the notification copy.",
+   "compliance": {
+    "status": "Current (2023)",
+    "amendments": "Check BIS portal",
+    "supersedes": "New standard",
+    "scheme": "BIS Scheme-I (ISI Mark) - product certification",
+    "qco": "Steel and Steel Products (Quality Control) Order, 2024 (S.O. 3716(E), 29 Aug 2024), as amended",
+    "qco_status": "Added by the Steel and Steel Products (QC) Order, 2024, Schedule 1; implementation date shown as 'to be decided' in the notification copy",
+    "licence": "Needs a BIS Scheme-I licence: separate licence for each IS and each factory, granted after laboratory testing of the product and a BIS factory audit; initial validity up to 2 years, then renewable. Each consignment must be accompanied by a Test Certificate bearing the Standard Mark. Foreign mills certify under FMCS.",
+    "marking": "Standard Mark (ISI) with licence number under a Scheme-I licence; the Test Certificate for each consignment must bear the Standard Mark.",
+    "sale_rule": "Covered steel must not be made, imported, sold or distributed without the Standard Mark once its QCO entry is in force; check Schedule I for deferrals and the Ministry's exemption orders.",
+    "source_title": "Ministry of Steel - Steel and Steel Products (QC) Order, 2024 (notification copy)",
+    "source_url": "https://steel.gov.in/sites/default/files/QCO%202024_notification_Eng.pdf",
+    "source_type": "Official (Ministry of Steel)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [
+    {
+     "id": "Steel and Steel Products (Quality Control) Order, 2024",
+     "rel": "GOVERNED_BY"
+    },
+    {
+     "id": "Scheme-I (ISI Mark)",
+     "rel": "CERTIFIED_UNDER"
+    },
+    {
+     "id": "BIS Act, 2016",
+     "rel": "LEGAL_BASIS"
+    },
+    {
+     "id": "Input Steel / Base Material Adherence Order, 2025",
+     "rel": "GOVERNED_BY"
+    }
+   ],
+   "sections": [
+    {
+     "heading": "Scope and QCO entry",
+     "text": "IS 18513:2023 - Hot-Dip Zinc-Aluminium-Magnesium Alloy Coated Steel Sheets, Plates and Strips. It is one of the six standards in Schedule 1 of the Steel and Steel Products (Quality Control) Order, 2024 (with IS 18316, IS 18384, IS 18385, IS 18513, IS 1469 ferromolybdenum and IS 1466 ferrovanadium), which took the total to 151 standards. The notification copy shows the implementation date as 'to be decided'."
+    }
+   ],
+   "params": [],
+   "tests": [
+    {
+     "id": "IS 1608 (Part 1):2018",
+     "name": "Tensile test - yield/proof stress, tensile strength, elongation"
+    },
+    {
+     "id": "IS 228",
+     "name": "Chemical analysis of steel"
+    }
+   ],
+   "refs": []
+  },
+  {
+   "id": "IS 1608 (Part 1):2018",
+   "number": "1608",
+   "year": 2018,
+   "title": "Metallic Materials - Tensile Testing: Part 1 Method of Test at Room Temperature",
+   "product": "Test method - tensile test of metals",
+   "products": [
+    "Test method - tensile test of metals"
+   ],
+   "kind": "standard",
+   "summary": "Room-temperature tensile test (identical to ISO 6892-1): ReH, ReL, Rp0.2, Rm, A, Agt, Z.",
+   "compliance": {
+    "status": "Current (methods/general standard)",
+    "amendments": "Check BIS portal for amendments",
+    "supersedes": "-",
+    "scheme": "Not applicable - test method / general standard (no product certification)",
+    "qco": "Not applicable - called up by the steel product standards",
+    "qco_status": "Not applicable",
+    "licence": "Not applicable - laboratories and mills follow it.",
+    "marking": "Not applicable",
+    "sale_rule": "Not applicable",
+    "source_title": "Public.Resource.Org scan of IS 1608:2005",
+    "source_url": "https://law.resource.org/pub/in/bis/S10/is.1608.2005.pdf",
+    "source_type": "Standard text (scanned copy)",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [],
+   "sections": [
+    {
+     "heading": "Definitions",
+     "text": "Upper yield strength ReH (first drop in force), lower yield strength ReL, proof strength Rp0.2 (0.2 percent non-proportional extension), tensile strength Rm (maximum force), percentage elongation after fracture A, total elongation at maximum force Agt and reduction of area Z."
+    },
+    {
+     "heading": "Test pieces and conditions",
+     "text": "Proportional test pieces have gauge length L0 = 5.65 root S0 (at least 20 mm). Tests run between 10 and 35 degrees C (23 +/- 5 degrees C if controlled). Elastic stressing rate 6 to 60 N/mm2/s for steel; strain rate during yield 0.00025 to 0.0025 per s. Machines class 1 to ISO 7500-1. Elongation is valid when fracture is at least L0/3 from a gauge mark and is rounded to 0.5 percent."
+    },
+    {
+     "heading": "Editions",
+     "text": "The 2018 Part 1 edition follows ISO 6892-1. The details above are from IS 1608:2005 (identical to ISO 6892:1998), which carries the same definitions and principles."
+    }
+   ],
+   "params": [],
+   "tests": [],
+   "refs": []
+  },
+  {
+   "id": "IS 228",
+   "number": "228",
+   "year": null,
+   "title": "Methods for Chemical Analysis of Steels (series)",
+   "product": "Test method - chemical analysis of steel",
+   "products": [
+    "Test method - chemical analysis of steel"
+   ],
+   "kind": "standard",
+   "summary": "Multi-part series of wet and instrumental methods for C, Mn, P, S, Si, N, Cu, H in steel; the referee method in steel standards.",
+   "compliance": {
+    "status": "Current (methods/general standard)",
+    "amendments": "Check BIS portal for amendments",
+    "supersedes": "-",
+    "scheme": "Not applicable - test method / general standard (no product certification)",
+    "qco": "Not applicable - called up by the steel product standards",
+    "qco_status": "Not applicable",
+    "licence": "Not applicable - laboratories and mills follow it.",
+    "marking": "Not applicable",
+    "sale_rule": "Not applicable",
+    "source_title": "Public.Resource.Org - MTD 4 manifest of Indian Standards",
+    "source_url": "https://law.resource.org/pub/in/bis/manifest.mtd.4.html",
+    "source_type": "Index of standards",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [],
+   "sections": [
+    {
+     "heading": "Parts",
+     "text": "Part 1 carbon by volumetric method (0.05-2.50 percent); Part 2 manganese by arsenite method; Part 3 phosphorus by alkalimetric method; Part 4 total carbon gravimetric; Part 8 silicon gravimetric; Part 9 sulphur by evolution; Part 14 carbon by thermal conductivity; Parts 17, 19, 23 and 24 nitrogen (thermal conductivity, steam distillation, optical emission, inert gas fusion); Part 20 carbon and sulphur by infrared absorption; Part 21 copper by spectrophotometry; Part 22 total hydrogen."
+    },
+    {
+     "heading": "Use",
+     "text": "IS 2062, IS 1786, IS 2830 and most steel product standards call up IS 228 for ladle and product analysis and name it the referee method in disputes. Sampling for analysis is covered by IS/ISO 14284."
+    }
+   ],
+   "params": [],
+   "tests": [],
+   "refs": []
+  },
+  {
+   "id": "IS 8910:2010",
+   "number": "8910",
+   "year": 2010,
+   "title": "General Technical Delivery Requirements for Steel and Steel Products",
+   "product": "General delivery requirements",
+   "products": [
+    "General delivery requirements"
+   ],
+   "kind": "standard",
+   "summary": "General supply conditions (ordering, inspection, test certificates, retests) for steel products.",
+   "compliance": {
+    "status": "Current (methods/general standard)",
+    "amendments": "Check BIS portal for amendments",
+    "supersedes": "-",
+    "scheme": "Not applicable - test method / general standard (no product certification)",
+    "qco": "Not applicable - called up by the steel product standards",
+    "qco_status": "Not applicable",
+    "licence": "Not applicable - laboratories and mills follow it.",
+    "marking": "Not applicable",
+    "sale_rule": "Not applicable",
+    "source_title": "Public.Resource.Org - MTD 4 manifest",
+    "source_url": "https://law.resource.org/pub/in/bis/manifest.mtd.4.html",
+    "source_type": "Index of standards",
+    "last_verified": "2026-10-15"
+   },
+   "regs": [],
+   "sections": [
+    {
+     "heading": "Use",
+     "text": "IS 8910 sets general technical delivery requirements that product standards such as IS 2062 and IS 15962 refer to."
+    }
+   ],
+   "params": [],
+   "tests": [],
+   "refs": []
+  }
+ ]
+}

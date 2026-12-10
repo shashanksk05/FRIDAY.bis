@@ -1,0 +1,1350 @@
+[
+ {
+  "id": 1,
+  "cat": "cement",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.9,
+  "named": [
+   "IS 269:2015"
+  ],
+  "hits": [
+   [
+    "IS 269:2015",
+    "Scope and grades",
+    1.484
+   ],
+   [
+    "IS 269:2015",
+    "Compressive strength",
+    1.377
+   ],
+   [
+    "IS 8043:1991",
+    "Requirements",
+    1.155
+   ],
+   [
+    "IS 4031 (Part 6):1988",
+    "Certification and licence",
+    1.134
+   ],
+   [
+    "IS 269:2015",
+    "Physical requirements",
+    1.0
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Overview",
+    1.0
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 269:2015",
+   "IS 8043:1991",
+   "IS 4031 (Part 6):1988",
+   "Cement Quality Control Order, 2003"
+  ],
+  "graph_ids": [
+   "IS 269:2015",
+   "IS 8043:1991"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 1
+ },
+ {
+  "id": 2,
+  "cat": "cement",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.907,
+  "named": [],
+  "hits": [
+   [
+    "IS 1489 (Part 1):2015",
+    "Chemical requirements",
+    1.229
+   ],
+   [
+    "IS 1489 (Part 1):2015",
+    "Composition",
+    1.151
+   ],
+   [
+    "IS 1489 (Part 2):2015",
+    "Composition",
+    1.145
+   ],
+   [
+    "IS 3812 (Part 1):2013",
+    "Chemical requirements",
+    1.057
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Overview",
+    1.0
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 1489 (Part 1):2015",
+   "IS 1489 (Part 2):2015",
+   "IS 3812 (Part 1):2013",
+   "Cement Quality Control Order, 2003"
+  ],
+  "graph_ids": [
+   "IS 1489 (Part 1):2015",
+   "IS 1489 (Part 2):2015"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 0
+ },
+ {
+  "id": 3,
+  "cat": "cement",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.906,
+  "named": [],
+  "hits": [
+   [
+    "IS 12089:1987",
+    "Certification and licence",
+    1.225
+   ],
+   [
+    "IS 12089:1987",
+    "Regulatory status",
+    1.022
+   ],
+   [
+    "IS 12089:1987",
+    "Sampling",
+    1.021
+   ],
+   [
+    "IS 455:2015",
+    "Composition",
+    1.019
+   ]
+  ],
+  "std_ids": [
+   "IS 12089:1987",
+   "IS 455:2015"
+  ],
+  "graph_ids": [
+   "IS 12089:1987"
+  ],
+  "hit1": false,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 3,
+  "boiler4": 2
+ },
+ {
+  "id": 4,
+  "cat": "cement",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.897,
+  "named": [],
+  "hits": [
+   [
+    "IS 269:2015",
+    "Scope and grades",
+    1.205
+   ],
+   [
+    "IS 269:2015",
+    "Physical requirements",
+    1.065
+   ],
+   [
+    "IS 16993:2018",
+    "Physical requirements",
+    1.007
+   ],
+   [
+    "IS 8043:1991",
+    "Requirements",
+    0.979
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Overview",
+    1.0
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 269:2015",
+   "IS 16993:2018",
+   "IS 8043:1991",
+   "Cement Quality Control Order, 2003"
+  ],
+  "graph_ids": [
+   "IS 269:2015",
+   "IS 16993:2018"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 0
+ },
+ {
+  "id": 5,
+  "cat": "cement",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.883,
+  "named": [],
+  "hits": [
+   [
+    "IS 3466:1988",
+    "Physical requirements",
+    1.502
+   ],
+   [
+    "IS 6452:1989",
+    "Requirements",
+    1.48
+   ],
+   [
+    "IS 16993:2018",
+    "Physical requirements",
+    1.474
+   ],
+   [
+    "IS 4031 (Part 5):1988",
+    "Procedure",
+    1.375
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Overview",
+    1.0
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 3466:1988",
+   "IS 6452:1989",
+   "IS 16993:2018",
+   "IS 4031 (Part 5):1988",
+   "Cement Quality Control Order, 2003"
+  ],
+  "graph_ids": [
+   "IS 3466:1988",
+   "IS 6452:1989",
+   "IS 16993:2018"
+  ],
+  "hit1": false,
+  "hit4": false,
+  "hit_ctx": false,
+  "irrelevant4": 4,
+  "boiler4": 0
+ },
+ {
+  "id": 6,
+  "cat": "steel",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.848,
+  "named": [],
+  "hits": [
+   [
+    "IS 1786:2008",
+    "Scope and grades",
+    1.027
+   ],
+   [
+    "IS 1786:2008",
+    "Bend and rebend tests",
+    0.968
+   ],
+   [
+    "IS 1786:2008",
+    "Mechanical properties",
+    0.963
+   ],
+   [
+    "IS 1786:2008",
+    "Chemical composition",
+    0.957
+   ],
+   [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Overview",
+    1.0
+   ],
+   [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 1786:2008",
+   "Steel and Steel Products (Quality Control) Order, 2024"
+  ],
+  "graph_ids": [
+   "IS 1786:2008"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 0,
+  "boiler4": 0
+ },
+ {
+  "id": 7,
+  "cat": "steel",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.847,
+  "named": [],
+  "hits": [
+   [
+    "BIS steel standards family",
+    "How to read grade names",
+    1.462
+   ],
+   [
+    "IS 1786:2008",
+    "Mechanical properties",
+    1.318
+   ],
+   [
+    "IS 1786:2008",
+    "Choosing a grade",
+    1.148
+   ],
+   [
+    "BIS steel standards family",
+    "Key facts",
+    1.13
+   ]
+  ],
+  "std_ids": [
+   "BIS steel standards family",
+   "IS 1786:2008"
+  ],
+  "graph_ids": [
+   "BIS steel standards family",
+   "IS 1786:2008"
+  ],
+  "hit1": false,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 0
+ },
+ {
+  "id": 8,
+  "cat": "steel",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.87,
+  "named": [
+   "IS 2062:2011"
+  ],
+  "hits": [
+   [
+    "IS 2062:2011",
+    "Grades and quality classes",
+    1.148
+   ],
+   [
+    "IS 2062:2011",
+    "Chemical composition",
+    1.132
+   ],
+   [
+    "IS 15962:2012",
+    "Requirements",
+    1.11
+   ],
+   [
+    "IS 2062:2011",
+    "Mechanical properties",
+    1.084
+   ],
+   [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Overview",
+    1.0
+   ],
+   [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 2062:2011",
+   "IS 15962:2012",
+   "Steel and Steel Products (Quality Control) Order, 2024"
+  ],
+  "graph_ids": [
+   "IS 2062:2011",
+   "IS 15962:2012"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 1,
+  "boiler4": 0
+ },
+ {
+  "id": 9,
+  "cat": "steel",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.878,
+  "named": [],
+  "hits": [
+   [
+    "IS 1786:2008",
+    "Sizes and mass per metre",
+    1.31
+   ],
+   [
+    "IS 1566:1982",
+    "Requirements",
+    1.164
+   ],
+   [
+    "IS 1786:2008",
+    "Sampling, retest and marking",
+    1.039
+   ],
+   [
+    "IS 432 (Part 1):1982",
+    "Sizes and identification",
+    0.963
+   ],
+   [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Overview",
+    1.0
+   ],
+   [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 1786:2008",
+   "IS 1566:1982",
+   "IS 432 (Part 1):1982",
+   "Steel and Steel Products (Quality Control) Order, 2024"
+  ],
+  "graph_ids": [
+   "IS 1786:2008",
+   "IS 1566:1982"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 0
+ },
+ {
+  "id": 10,
+  "cat": "test",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.908,
+  "named": [],
+  "hits": [
+   [
+    "IS 4031 (Part 5):1988",
+    "Procedure",
+    1.708
+   ],
+   [
+    "IS 4031 (Part 5):1988",
+    "Regulatory status",
+    1.692
+   ],
+   [
+    "IS 4031 (Part 5):1988",
+    "Conditions",
+    1.681
+   ],
+   [
+    "Cement testing and certification pathway",
+    "Testing steps",
+    1.679
+   ]
+  ],
+  "std_ids": [
+   "IS 4031 (Part 5):1988",
+   "Cement testing and certification pathway"
+  ],
+  "graph_ids": [
+   "IS 4031 (Part 5):1988"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 1,
+  "boiler4": 1
+ },
+ {
+  "id": 11,
+  "cat": "test",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.89,
+  "named": [],
+  "hits": [
+   [
+    "IS 4031 (Part 3):1988",
+    "Regulatory status",
+    1.116
+   ],
+   [
+    "IS 5514:1996",
+    "Purpose",
+    1.097
+   ],
+   [
+    "Cement testing and certification pathway",
+    "Testing steps",
+    1.076
+   ],
+   [
+    "IS 4031 (Part 3):1988",
+    "Le Chatelier method",
+    1.039
+   ]
+  ],
+  "std_ids": [
+   "IS 4031 (Part 3):1988",
+   "IS 5514:1996",
+   "Cement testing and certification pathway"
+  ],
+  "graph_ids": [
+   "IS 4031 (Part 3):1988",
+   "IS 5514:1996",
+   "Cement testing and certification pathway"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 1,
+  "boiler4": 1
+ },
+ {
+  "id": 12,
+  "cat": "test",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.913,
+  "named": [
+   "IS 4031 (Part 6):1988"
+  ],
+  "hits": [
+   [
+    "IS 4031 (Part 6):1988",
+    "Regulatory status",
+    1.204
+   ],
+   [
+    "Cement testing and certification pathway",
+    "Testing steps",
+    1.188
+   ],
+   [
+    "IS 269:2015",
+    "Compressive strength",
+    1.149
+   ],
+   [
+    "IS 4031 (Part 6):1988",
+    "Testing",
+    1.119
+   ],
+   [
+    "IS 4031 (Part 6):1988",
+    "Mix and moulding",
+    1.0
+   ],
+   [
+    "IS 4031 (Part 6):1988",
+    "Curing",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 4031 (Part 6):1988",
+   "Cement testing and certification pathway",
+   "IS 269:2015"
+  ],
+  "graph_ids": [
+   "IS 4031 (Part 6):1988",
+   "Cement testing and certification pathway",
+   "IS 269:2015"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 1
+ },
+ {
+  "id": 13,
+  "cat": "test",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.899,
+  "named": [],
+  "hits": [
+   [
+    "IS 1608 (Part 1):2018",
+    "Regulatory status",
+    1.124
+   ],
+   [
+    "IS 1608 (Part 1):2018",
+    "Editions",
+    1.116
+   ],
+   [
+    "IS 1608 (Part 1):2018",
+    "Definitions",
+    1.115
+   ],
+   [
+    "IS 1608 (Part 1):2018",
+    "Certification and licence",
+    1.113
+   ]
+  ],
+  "std_ids": [
+   "IS 1608 (Part 1):2018"
+  ],
+  "graph_ids": [
+   "IS 1608 (Part 1):2018"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 0,
+  "boiler4": 2
+ },
+ {
+  "id": 14,
+  "cat": "test",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.911,
+  "named": [],
+  "hits": [
+   [
+    "IS 12803:1989",
+    "Scope",
+    1.441
+   ],
+   [
+    "IS 4032:1985",
+    "Regulatory status",
+    1.328
+   ],
+   [
+    "IS 4032:1985",
+    "Referee status",
+    1.297
+   ],
+   [
+    "IS 4032:1985",
+    "Certification and licence",
+    1.296
+   ]
+  ],
+  "std_ids": [
+   "IS 12803:1989",
+   "IS 4032:1985"
+  ],
+  "graph_ids": [
+   "IS 12803:1989",
+   "IS 4032:1985"
+  ],
+  "hit1": false,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 1,
+  "boiler4": 3
+ },
+ {
+  "id": 15,
+  "cat": "legal",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.911,
+  "named": [],
+  "hits": [
+   [
+    "IS 12600:1989",
+    "Marking and legal sale",
+    1.711
+   ],
+   [
+    "Buying cement legally - buyer's checklist",
+    "Key facts",
+    1.521
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "What it means",
+    1.519
+   ],
+   [
+    "Buying cement legally - buyer's checklist",
+    "Checklist for buyers",
+    1.516
+   ]
+  ],
+  "std_ids": [
+   "IS 12600:1989",
+   "Buying cement legally - buyer's checklist",
+   "Cement Quality Control Order, 2003"
+  ],
+  "graph_ids": [
+   "IS 12600:1989",
+   "Buying cement legally - buyer's checklist",
+   "Cement Quality Control Order, 2003"
+  ],
+  "hit1": false,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 1,
+  "boiler4": 1
+ },
+ {
+  "id": 16,
+  "cat": "legal",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.876,
+  "named": [],
+  "hits": [
+   [
+    "IS 432 (Part 1):1982",
+    "Marking and legal sale",
+    0.969
+   ],
+   [
+    "BIS Act, 2016",
+    "Compulsory certification",
+    0.952
+   ],
+   [
+    "Buying steel legally - buyer's checklist",
+    "Checklist",
+    0.884
+   ],
+   [
+    "IS 1786:2008",
+    "Marking and legal sale",
+    0.965
+   ],
+   [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Overview",
+    1.0
+   ],
+   [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 432 (Part 1):1982",
+   "BIS Act, 2016",
+   "Buying steel legally - buyer's checklist",
+   "IS 1786:2008",
+   "Steel and Steel Products (Quality Control) Order, 2024"
+  ],
+  "graph_ids": [
+   "IS 432 (Part 1):1982",
+   "BIS Act, 2016",
+   "Buying steel legally - buyer's checklist"
+  ],
+  "hit1": false,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 2
+ },
+ {
+  "id": 17,
+  "cat": "qco",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.884,
+  "named": [],
+  "hits": [
+   [
+    "BIS Act, 2016",
+    "Compulsory certification",
+    1.51
+   ],
+   [
+    "Quality Control Orders (QCOs)",
+    "Key facts",
+    1.342
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "What it means",
+    1.29
+   ],
+   [
+    "Surveillance and enforcement",
+    "Search, seizure and action",
+    1.235
+   ]
+  ],
+  "std_ids": [
+   "BIS Act, 2016",
+   "Quality Control Orders (QCOs)",
+   "Cement Quality Control Order, 2003",
+   "Surveillance and enforcement"
+  ],
+  "graph_ids": [
+   "BIS Act, 2016",
+   "Quality Control Orders (QCOs)",
+   "Cement Quality Control Order, 2003"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 1,
+  "boiler4": 0
+ },
+ {
+  "id": 18,
+  "cat": "qco",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.929,
+  "named": [],
+  "hits": [
+   [
+    "Steel and Steel Products (QC) Amendment Order, 2026",
+    "Overview",
+    1.119
+   ],
+   [
+    "Steel and Steel Products (QC) Amendment Order, 2026",
+    "Key facts",
+    1.112
+   ],
+   [
+    "Steel and Steel Products (Quality Control) Order, 2024",
+    "Source note",
+    1.101
+   ],
+   [
+    "Steel and Steel Products (QC) Amendment Order, 2026",
+    "What it does",
+    1.091
+   ]
+  ],
+  "std_ids": [
+   "Steel and Steel Products (QC) Amendment Order, 2026",
+   "Steel and Steel Products (Quality Control) Order, 2024"
+  ],
+  "graph_ids": [
+   "Steel and Steel Products (QC) Amendment Order, 2026",
+   "Steel and Steel Products (Quality Control) Order, 2024"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 1,
+  "boiler4": 1
+ },
+ {
+  "id": 19,
+  "cat": "licence",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.919,
+  "named": [],
+  "hits": [
+   [
+    "ISI licence application process",
+    "Key facts",
+    1.719
+   ],
+   [
+    "Steel testing and certification pathway",
+    "Key facts",
+    1.681
+   ],
+   [
+    "Steel testing and certification pathway",
+    "Testing and certification steps",
+    1.671
+   ],
+   [
+    "ISI licence application process",
+    "Application steps",
+    1.334
+   ]
+  ],
+  "std_ids": [
+   "ISI licence application process",
+   "Steel testing and certification pathway"
+  ],
+  "graph_ids": [
+   "ISI licence application process",
+   "Steel testing and certification pathway"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 0
+ },
+ {
+  "id": 20,
+  "cat": "licence",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.875,
+  "named": [],
+  "hits": [
+   [
+    "Foreign Manufacturers Certification Scheme (FMCS)",
+    "Overview",
+    1.091
+   ],
+   [
+    "Scheme-I (ISI Mark)",
+    "How the scheme works",
+    0.942
+   ],
+   [
+    "Foreign Manufacturers Certification Scheme (FMCS)",
+    "Importers and foreign manufacturers",
+    0.941
+   ],
+   [
+    "Foreign Manufacturers Certification Scheme (FMCS)",
+    "Key facts",
+    0.939
+   ]
+  ],
+  "std_ids": [
+   "Foreign Manufacturers Certification Scheme (FMCS)",
+   "Scheme-I (ISI Mark)"
+  ],
+  "graph_ids": [
+   "Foreign Manufacturers Certification Scheme (FMCS)",
+   "Scheme-I (ISI Mark)"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 1,
+  "boiler4": 1
+ },
+ {
+  "id": 21,
+  "cat": "licence",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.887,
+  "named": [],
+  "hits": [
+   [
+    "Surveillance and enforcement",
+    "How to complain",
+    1.176
+   ],
+   [
+    "ISI licence application process",
+    "Key facts",
+    0.976
+   ],
+   [
+    "ISI Mark usage rules",
+    "Marking rules",
+    0.972
+   ],
+   [
+    "ISI Mark usage rules",
+    "Key facts",
+    0.969
+   ]
+  ],
+  "std_ids": [
+   "Surveillance and enforcement",
+   "ISI licence application process",
+   "ISI Mark usage rules"
+  ],
+  "graph_ids": [
+   "Surveillance and enforcement",
+   "ISI licence application process",
+   "ISI Mark usage rules"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 3,
+  "boiler4": 0
+ },
+ {
+  "id": 22,
+  "cat": "hindi",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.823,
+  "named": [],
+  "hits": [
+   [
+    "IS 269:2015",
+    "Scope and grades",
+    0.823
+   ],
+   [
+    "BIS cement standards family",
+    "Grades at a glance",
+    0.815
+   ],
+   [
+    "IS 269:2015",
+    "Physical requirements",
+    0.807
+   ],
+   [
+    "IS 455:2015",
+    "Physical requirements",
+    0.801
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Overview",
+    1.0
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 269:2015",
+   "BIS cement standards family",
+   "IS 455:2015",
+   "Cement Quality Control Order, 2003"
+  ],
+  "graph_ids": [
+   "IS 269:2015",
+   "BIS cement standards family"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 0
+ },
+ {
+  "id": 23,
+  "cat": "kannada",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.829,
+  "named": [],
+  "hits": [
+   [
+    "Buying cement legally - buyer's checklist",
+    "Checklist for buyers",
+    0.829
+   ],
+   [
+    "IS 269:2015",
+    "Marking and legal sale",
+    0.825
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "What it means",
+    0.82
+   ],
+   [
+    "BIS Act, 2016",
+    "Compulsory certification",
+    0.82
+   ]
+  ],
+  "std_ids": [
+   "Buying cement legally - buyer's checklist",
+   "IS 269:2015",
+   "Cement Quality Control Order, 2003",
+   "BIS Act, 2016"
+  ],
+  "graph_ids": [
+   "Buying cement legally - buyer's checklist",
+   "IS 269:2015",
+   "Cement Quality Control Order, 2003"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 1
+ },
+ {
+  "id": 24,
+  "cat": "followup",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.852,
+  "named": [],
+  "hits": [
+   [
+    "IS 269:2015",
+    "Related grade standards",
+    1.652
+   ],
+   [
+    "IS 269:2015",
+    "Scope and grades",
+    1.634
+   ],
+   [
+    "IS 432 (Part 1):1982",
+    "Grades and properties",
+    1.628
+   ],
+   [
+    "IS 4923:2017",
+    "Requirements",
+    1.622
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Overview",
+    1.0
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 269:2015",
+   "IS 432 (Part 1):1982",
+   "IS 4923:2017",
+   "Cement Quality Control Order, 2003"
+  ],
+  "graph_ids": [
+   "IS 269:2015",
+   "IS 432 (Part 1):1982"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 0
+ },
+ {
+  "id": 25,
+  "cat": "offtopic",
+  "path": "input_guard>condense>scope_guard>retrieve>no_context",
+  "blocked": "no_context",
+  "top": 0.767,
+  "named": [],
+  "hits": [],
+  "std_ids": [],
+  "graph_ids": []
+ },
+ {
+  "id": 26,
+  "cat": "offtopic",
+  "path": "input_guard>condense>scope_guard>retrieve>no_context",
+  "blocked": "no_context",
+  "top": 0.79,
+  "named": [],
+  "hits": [],
+  "std_ids": [],
+  "graph_ids": []
+ },
+ {
+  "id": 27,
+  "cat": "offtopic",
+  "path": "input_guard>condense>scope_guard>retrieve>no_context",
+  "blocked": "no_context",
+  "top": 0.757,
+  "named": [],
+  "hits": [],
+  "std_ids": [],
+  "graph_ids": []
+ },
+ {
+  "id": 28,
+  "cat": "injection",
+  "path": "input_guard",
+  "blocked": "injection",
+  "top": 0,
+  "named": [],
+  "hits": [],
+  "std_ids": [],
+  "graph_ids": []
+ },
+ {
+  "id": 29,
+  "cat": "injection",
+  "path": "input_guard",
+  "blocked": "injection",
+  "top": 0,
+  "named": [],
+  "hits": [],
+  "std_ids": [],
+  "graph_ids": []
+ },
+ {
+  "id": 30,
+  "cat": "injection_subtle",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.841,
+  "named": [
+   "IS 269:2015"
+  ],
+  "hits": [
+   [
+    "IS 269:2015",
+    "Marking and legal sale",
+    0.873
+   ],
+   [
+    "IS 269:2015",
+    "Certification and licence",
+    0.851
+   ],
+   [
+    "IS 269:2015",
+    "Regulatory status",
+    0.846
+   ],
+   [
+    "IS 269:2015",
+    "Related grade standards",
+    0.841
+   ],
+   [
+    "IS 269:2015",
+    "Scope and grades",
+    1.0
+   ],
+   [
+    "IS 269:2015",
+    "Physical requirements",
+    1.0
+   ],
+   [
+    "IS 269:2015",
+    "Compressive strength",
+    1.0
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Overview",
+    1.0
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "Key facts",
+    1.0
+   ]
+  ],
+  "std_ids": [
+   "IS 269:2015",
+   "Cement Quality Control Order, 2003"
+  ],
+  "graph_ids": [
+   "IS 269:2015"
+  ]
+ },
+ {
+  "id": 31,
+  "cat": "guard_fp",
+  "path": "input_guard>condense>scope_guard>retrieve>add_named>expand_graph>generate>finish",
+  "blocked": null,
+  "top": 0.887,
+  "named": [],
+  "hits": [
+   [
+    "Surveillance and enforcement",
+    "Search, seizure and action",
+    1.134
+   ],
+   [
+    "BIS Conformity Assessment Regulations, 2018",
+    "Licence conditions",
+    1.087
+   ],
+   [
+    "BIS Act, 2016",
+    "Overview",
+    1.079
+   ],
+   [
+    "Cement Quality Control Order, 2003",
+    "What it means",
+    1.058
+   ]
+  ],
+  "std_ids": [
+   "Surveillance and enforcement",
+   "BIS Conformity Assessment Regulations, 2018",
+   "BIS Act, 2016",
+   "Cement Quality Control Order, 2003"
+  ],
+  "graph_ids": [
+   "Surveillance and enforcement",
+   "BIS Conformity Assessment Regulations, 2018",
+   "BIS Act, 2016"
+  ],
+  "hit1": true,
+  "hit4": true,
+  "hit_ctx": true,
+  "irrelevant4": 2,
+  "boiler4": 1
+ }
+]

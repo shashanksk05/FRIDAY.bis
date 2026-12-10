@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# node / frontend
+node_modules/
+dist/
+
+# local caches, models, scratch
+.cache/
+*.npz
+extlibs/
+neo4j_data/
+.DS_Store
