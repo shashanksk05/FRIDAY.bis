@@ -73,6 +73,7 @@ def main():
         limit="max", value=0, unit="ppt",
         original="No negative tolerance shall be allowed on the gold content of gold jewellery/artefact, bullion, "
                  "and coin", condition="When first tested for hallmarking", tm=TM_ASSAY, clause="5.4",
+        note="The value 0 encodes 'no negative tolerance'; the text has no numeral, so the number check cannot match it.",
         find="No negative tolerance")
     add("retest_tolerance", group="purity", metric="negative_tolerance",
         label="Allowed shortfall when re-testing hallmarked jewellery", limit="max", value=2, unit="ppt",
