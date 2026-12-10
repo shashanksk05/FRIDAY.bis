@@ -142,6 +142,14 @@ Derived in preprocess (D-10), not hand-typed: `PART_OF`, `CITES` (every row to i
 - **`links.csv` holds only links no column already implies.** Preprocess derives `HAS_GRADE`, `HAS_REQUIREMENT`, `TESTED_BY`, `AMENDS`, `ITEM_OF`, `CITES` and `PART_OF` from the reference columns, so they can't be typed twice or disagree. Hand-written: `COVERED_BY`, `SUPERSEDED_BY`, `DEFERS`.
 - **Pages** are PDF page numbers of the file in `data/raw` (same as `data/extracted`), not the printed page numbers.
 
+## 3c. Additions from the law step (2026-12-11)
+
+- **`regulations`** gains `published` (deferral periods run from Gazette publication, which can differ from the order date). `kind`: act · rules · regulations · order · amendment_order · amendment_regulations · guidance.
+- **`regulation_items`** gains `is_number`, `in_force_text` (the source wording, e.g. "6 months from the date of notification"), `review` and `review_note`; `standard_ref` is filled only for standards we hold. `COVERED_BY` (standard → item) is derived from `standard_ref`; links.csv adds only extra cases (e.g. IS 1489 Part 2 under the cement QCO).
+- **`provisions`** gains `original_text`, `amended_by`, `history`, `review` and `review_note`; `confidence` is `law` or `guidance` (D-55).
+- **New link types:** `AMENDS` (amendment regulations/orders → principal), `REQUIRES_STANDARD` (Hallmarking Order → IS 1417).
+- **Districts** (`districts.csv`: id, state_code, state, district, regulation_id, source_id, page, review_note) wait for D-61.
+
 ## 4. Choices made (session 2)
 
 - D-56: legal rules go in a separate `provisions` table.

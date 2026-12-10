@@ -224,7 +224,7 @@ def item_as_row(r: dict[str, str]) -> dict[str, str]:
     """A QCO Schedule entry in the shape the review sheet uses; value = IS number digits, value_max = first HS code."""
     return {
         "id": r["id"],
-        "subject": f"Sl. {r['serial']} · {r['is_number']}",
+        "subject": f"Sl. {r['serial']}" + (f" · {r['is_number']}" if r["is_number"] else ""),
         "grade_id": "",
         "group": "regulation_item",
         "metric_label": r["product"],
@@ -238,11 +238,11 @@ def item_as_row(r: dict[str, str]) -> dict[str, str]:
         "history": "",
         "source_id": r["source_id"],
         "page": r["page"],
-        "clause": f"Schedule 1, Sl. {r['serial']}",
+        "clause": f"Schedule 1, Sl. {r['serial']}" if r["is_number"] else f"Listed item {r['serial']}",
         "table": "",
         "review": r.get("review", ""),
         "review_note": r.get("review_note", ""),
-        "_numbers": " ".join([re.search(r"\d+", r["is_number"]).group(0)] + r["hs_codes"].split()[:1]),
+        "_numbers": " ".join(re.findall(r"\d+", r["is_number"])[:1] + r["hs_codes"].split()[:1]),
     }
 
 
@@ -280,6 +280,9 @@ def verify_items(items: list[dict[str, str]], extracted: Path = EXTRACTED_DIR) -
     out = []
     for r in items:
         row = item_as_row(r)
+        if not row["_numbers"]:  # e.g. a named cement variety with no IS number or HS code to look for
+            out.append(Check(row, "text"))
+            continue
         pages = cache.setdefault(row["source_id"], load_pages(row["source_id"], extracted))
         page = int(row["page"])
         text = pages.get(page, "") + "\n" + pages.get(page + 1, "")

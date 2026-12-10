@@ -1,0 +1,2 @@
+from_id,rel,to_id,valid_from,valid_until,source_id,clause,note
+std:IS-1489-2-2015,COVERED_BY,item:SO-191E-2003:2,,,src:SO-191E-2003-Cement-QCO,2(d),Portland pozzolana cement; the order does not split fly ash and calcined clay PPC
