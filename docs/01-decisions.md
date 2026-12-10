@@ -114,7 +114,7 @@ Cement, steel and gold. Stated by the owner in the brief ("a proper subset of da
 
 ### D-18 Frontend stack — Decided: **React + TypeScript + shadcn/ui + Tailwind** ★
 - Options: ★ shadcn/ui + Tailwind · Material UI · Keep v2's custom CSS.
-- Still **Open**: the graph library. React Flow and Cytoscape.js were suggested; v2 used vis-network.
+- Graph library: React Flow (D-34).
 
 ### D-19 Follow-up questions — Decided: **yes, within the session only** ★
 - Options: ★ Keep the conversation in page memory and use the last few turns in the intent step · No follow-ups.
@@ -123,8 +123,8 @@ Cement, steel and gold. Stated by the owner in the brief ("a proper subset of da
 ### D-20 Features kept — Decided: **knowledge graph page + compare charts only**
 - Multi-select. The owner kept "Knowledge graph page" and "Compare charts".
 - The owner did **not** keep chat history or PDF uploads.
-- **Decided, to be confirmed:** dropping history and uploads means MongoDB and Redis are no longer needed. The answer cache and rate limiter would be in memory. Confirm with the owner.
-- Also not asked yet: v2's compliance badges ("ISI mark mandatory"…). Ask whether to keep them.
+- Dropping history and uploads means MongoDB and Redis aren't needed: confirmed in D-32.
+- Compliance badges: kept, driven by graph data (D-33).
 
 ### D-21 Evaluation — Decided: **automated golden question set** ★
 - Options: ★ ~50 questions with expected standard, intent and key facts, run after every change · Golden set + LLM judge · Manual spot checks.
@@ -181,7 +181,25 @@ Owner's instruction on guardrails: *"Analyse how sophisticated these are… just
 ### D-30 Repository and architecture — Decided
 - Options offered: ★ Rewrite on a new branch · New repository · Refactor in place.
 - Owner's answer: **"A new clean repository but every layer of the pipeline needs to be properly separated for layer debugging as well as the frontend and the preprocessing and the data and all proper layered project architecture."**
-- Repository: <https://github.com/shashanksk05/FRIDAY.bis> (**public**), plus "a new folder locally". The path is **Open**: ask, and recommend a folder outside OneDrive.
+- Repository: <https://github.com/shashanksk05/FRIDAY.bis> (**public**), plus "a new folder locally". Local path: `~/dev/FRIDAY.bis` (D-31).
+
+## G. Session 2 (2026-12-10, new Mac)
+
+### D-31 Local folder (O-1) — Decided: **`~/dev/FRIDAY.bis`** ★
+- Options: ★ `~/dev/FRIDAY.bis` · Keep on Desktop · Desktop with `.nosync` exclusions.
+- Why: the Mac's Desktop is synced to iCloud, which can lock files that Docker, `node_modules` and `.venv` use heavily. GitHub is the backup.
+
+### D-32 MongoDB and Redis (O-6) — Decided: **drop both** ★
+- Options: ★ Drop both · Keep Redis only · Keep both.
+- Confirms D-20's consequence: only Neo4j runs in Docker; the answer cache and rate limiter are in memory and reset on restart.
+
+### D-33 Compliance badges (O-5) — Decided: **keep, driven by graph data** ★
+- Options: ★ Keep, from graph data · Drop · Keep as in v2.
+- A badge (e.g. "ISI mark mandatory") appears only when a governing-order node in the retrieved path backs it.
+
+### D-34 Graph library (O-4) — Decided: **React Flow** ★
+- Options: ★ React Flow · Cytoscape.js · vis-network.
+- Why: nodes are real React components, matching shadcn/ui + Tailwind (D-18).
 
 ---
 
@@ -189,11 +207,7 @@ Owner's instruction on guardrails: *"Analyse how sophisticated these are… just
 
 | ID | Question |
 |---|---|
-| O-1 | Local folder path on the new computer |
 | O-2 | Exact standards per category (from the download list) |
 | O-3 | CSV schema: columns, ID format, units |
-| O-4 | Graph library: React Flow vs Cytoscape.js vs vis-network |
-| O-5 | Keep compliance badges? |
-| O-6 | Confirm no MongoDB/Redis (in-memory cache and rate limit) |
 | O-7 | Layered folder structure (propose, then ask) |
 | O-8 | Gemini model and embedding model, after the golden-set comparison |

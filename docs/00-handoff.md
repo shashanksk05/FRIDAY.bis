@@ -23,17 +23,16 @@ The trigger for the rebuild: in v2, query output "is not user readable and the r
 | 9 | Retrieval experiment: parts → whole record | "Best part + support" ranking: **96% hit@1, 100% hit@3** vs 88%/96% (chunk-style) vs 72%/100% (one truncated e5 vector) | `docs/05-experiments.md` E4 |
 | 10 | Owner chose "parts → whole record" and asked for the nomic long-context test | nomic needed a patch (`get_extended_attention_mask` was removed in newer transformers). **Result: nomic is worse.** One vector per record 64%/88%, parts → whole 84%/92%, fused 68%/88% (hit@1/hit@3), against e5-small parts → whole 96%/100%. CPU time: 7 min for records, 8.5 min for parts. D-11 confirmed; no long-context model needed. | `docs/05-experiments.md` E5 |
 | 11 | Packaged everything into this repo for the move to a new computer | — | this file |
+| 12 | Session 2 (new Mac): told the owner the nomic result; owner answered O-1, O-4, O-5, O-6 | Repo moved to `~/dev/FRIDAY.bis` (out of iCloud); Mongo/Redis dropped; badges kept (graph-backed); React Flow | `docs/01-decisions.md` D-31…D-34 |
 
 ## 3. Open items (blocking or pending)
 
-1. **Tell the owner the nomic result.** The run finished just before the handoff and the owner may not have seen it. nomic lost to e5-small (see the progress log, row 10). Nothing needs rerunning.
-2. **Local folder for the new repo.** The owner gave the GitHub URL and said "a new folder locally", but named no path. Ask on the new computer. Recommend a folder **outside OneDrive**, because sync locks files that Docker, `node_modules` and `.venv` use heavily.
-3. **The per-standard download list isn't produced yet.** Next deliverable for the owner (see §4 step 2).
-4. **Repo visibility:** `FRIDAY.bis` is **public**. Confirm with the owner that this is intended before adding anything beyond public BIS material.
+1. **The per-standard download list isn't produced yet.** Next deliverable for the owner (see §4 step 2).
+2. **Repo visibility:** `FRIDAY.bis` is **public**. Confirm with the owner that this is intended before adding anything beyond public BIS material.
 
 ## 4. Next steps (in order; ask the owner before starting each)
 
-1. **Ask the owner the open questions** in `docs/01-decisions.md` → "Still to decide" (start with O-1, the local folder).
+1. **Ask the owner the open questions** in `docs/01-decisions.md` → "Still to decide" (O-1, O-4, O-5, O-6 answered in session 2; O-2, O-3, O-7 follow from the steps below; O-8 needs the golden set).
 2. **Download list.** For each category (cement, steel, gold), list the ~10–20 consumer-relevant standards and documents with the exact official page for each: standard number, title, and why a consumer needs it. Starting points are in `docs/04-research.md` §1. The owner downloads them (the BIS standard PDFs need a free login) and gives back the files or links.
    Candidate seeds, to be **confirmed by the owner**, from the v2 dataset and research:
    - Cement: IS 269 (OPC), IS 1489-1 (PPC fly ash), IS 455 (PSC), IS 16415 (composite), IS 8112/12269 (older 43/53-grade OPC numbers; verify whether they are fully merged into IS 269:2015), IS 4031 test parts, Cement QCO 2003.
