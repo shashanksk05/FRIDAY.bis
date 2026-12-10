@@ -45,6 +45,8 @@ def test_find_number_respects_boundaries():
     assert find_number("0.78", "with 0'78 times the water")
     assert find_number("6", "for more than six months")
     assert not find_number("6", "sixty")
+    assert find_number("2000", "a fee of two thousand rupees")
+    assert find_number("90", "within ninety days")
     assert not find_number("78", "with 0'78 times")
     assert find_number("24", "Substitute '24 ± 1 hours'")
 

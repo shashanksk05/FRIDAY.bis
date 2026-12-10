@@ -1,0 +1,7 @@
+from_id,rel,to_id,valid_from,valid_until,source_id,clause,note
+law:BIS-HM-Regs-2018:A2021,AMENDS,law:BIS-HM-Regs-2018,2021-10-27,,src:BIS-HM-Regulations-Amendment-2021,,
+law:BIS-HM-Regs-2018:A2022,AMENDS,law:BIS-HM-Regs-2018,2022-03-04,,src:BIS-HM-Regulations-Amendment-2022,,
+law:BIS-HM-Regs-2018:A2026,AMENDS,law:BIS-HM-Regs-2018,2026-09-14,,src:BIS-HM-Regulations-Amendment-2026,,
+reg:SO-5997E-2026,AMENDS,reg:SO-205E-2020,2026-11-02,,src:SO-5997E-2026-Hallmarking-Order-Amendment-4,,
+law:BIS-HM-Regs-2018:A2022,SUPERSEDED_BY,law:BIS-HM-Regs-2018:A2026,2026-09-14,,src:BIS-HM-Regulations-Amendment-2026,Schedule IV,Fee schedule replaced
+reg:SO-205E-2020,REQUIRES_STANDARD,std:IS-1417-2016,2021-01-15,,src:SO-205E-2020-Hallmarking-Order,Table,IS 1417 as amended from time to time

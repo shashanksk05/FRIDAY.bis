@@ -76,6 +76,11 @@ def validate(
             ref(name, row, "standard_id", ids["standards"])
     for row in tables.get("grades", []):
         ref("grades", row, "added_by", ids["amendments"])
+    for row in tables.get("provisions", []):
+        ref("provisions", row, "regulation_id", ids["regulations"])
+        ref("provisions", row, "amended_by", ids["regulations"])
+        if row.get("confidence") not in ("law", "guidance"):
+            errors.append(f"provisions: {row['id']} confidence must be law or guidance")
     for row in tables.get("regulation_items", []):
         ref("regulation_items", row, "regulation_id", ids["regulations"])
         ref("regulation_items", row, "standard_ref", ids["standards"])
@@ -141,6 +146,12 @@ NUMBER_WORDS = {
     9: "nine",
     10: "ten",
     12: "twelve",
+    20: "twenty",
+    30: "thirty",
+    50: "fifty",
+    60: "sixty",
+    90: "ninety",
+    2000: "two thousand",
 }
 
 
@@ -149,7 +160,7 @@ def find_number(value: str, text: str) -> bool:
         if re.search(rf"(?<!\d)(?<!\d[.,·']){re.escape(s)}(?![\d])", text):
             return True
     word = NUMBER_WORDS.get(abs(float(value))) if float(value).is_integer() else None
-    return bool(word and re.search(rf"\b{word}\b", text, re.IGNORECASE))
+    return bool(word and re.search(r"\b" + word.replace(" ", r"\s+") + r"\b", text, re.IGNORECASE))
 
 
 @dataclass
