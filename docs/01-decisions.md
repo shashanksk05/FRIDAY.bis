@@ -335,6 +335,18 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-70 Embedding model — Decided: **bge-base-en-v1.5 now; finish the Gemini check after its quota resets** ★
 - Local results (hit@1 / hit@3 / MRR, best-part scoring): bge-base 92.5 / 86.8 / 93.2 · e5-small 90.6 / 84.9 / 92.5 · bge-small 77.4 / 77.4 / 82.7. gemini-embedding-001 stopped at 900 of 1,824 parts on the free tier's 1,000-per-day cap; it replaces bge-base only if it beats 94.5% hit@1 (D-68). Options: ★ Pick bge-base now, test Gemini later · Wait for Gemini · Drop Gemini. Closes the embedding half of O-8; the LLM half stays open.
 
+## L. Intent layer (2026-12-11)
+
+### D-71 Intent models — Decided: **gemini-3.5-flash-lite, escalating to gemini-3.5-flash** ★ (revised the same day)
+- First chosen as gemini-2.5-flash-lite → gemini-2.5-flash; Google returns 404 "no longer available to new users" for both on the owner's key, so the owner picked the current generation (options: ★ 3.5-flash-lite → 3.5-flash · 3.5-flash-lite → 3.8-flash · 3.5-flash only). 3.5 Flash thinks before answering (~100 thought tokens, ~5 s), so its token budget is larger.
+- D-25's chain: Flash-Lite with a response schema → validate → retry once → retry on Flash → safe "couldn't confirm". Both are then scored on the golden intents; the cheaper one stays if it is as accurate (LLM half of O-8). Options: ★ Flash-Lite → Flash · Flash only · Gemini 3 Flash preview.
+
+### D-72 Intent types — Decided: **the 9 golden-set types** ★
+- limit · compare · compliance · explain · process · remedy · verify · out_of_scope · injection; each maps to its own Cypher template (D-14). Options: ★ 9 types · Fewer coarse types · Schema doc first.
+
+### D-73 Intent + search — Decided: **both always, merged** ★
+- Vector search (D-11/D-69) finds records; when intent names a standard, grade or product, its Cypher template adds the exact rows. Both sources are traced (D-28). Options: ★ Both merged · Intent first, search as fallback · Search only.
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 
