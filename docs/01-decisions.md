@@ -297,6 +297,22 @@ Context: `docs/07-dataset-plan.md` (inventory, gaps, step plan).
 
 Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 
+## I. Law documents (session 2, 2026-12-11)
+
+### D-60 BIS Act 2016 and BIS Rules 2018 scope — Decided: **consumer + business rules**
+- Options: ★ Consumer-facing only (~20–30 rows) · Consumer + business rules (~60–80 rows) · Every section.
+- The owner chose the wider scope, **against the recommendation**: penalties, compensation, complaints and hallmark misuse, plus licensing, fees and certification schemes.
+
+### D-61 Hallmarking district history — Decided: **owner fetches the earlier amendment orders**
+- Options: ★ Current list only · Owner fetches earlier amendments · Dates from the BIS Brief.
+- The owner chose to download them, **against the recommendation**, so each district gets the date it became mandatory (`valid_from` on its link to the order that added it). Until they arrive, districts load from S.O. 5997(E) with no start date.
+
+### D-62 Cement QCO S.O. 191(E) — Decided: **transcribe by eye, flag as possibly outdated** ★
+- The 2003 scan has no text layer. Rows note that later amendments (not supplied) may have changed the list. Options: ★ This · Owner fetches amendments first · Skip.
+
+### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
+- The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
+
 ---
 
 ## Still to decide (ask the owner)
