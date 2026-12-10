@@ -264,7 +264,7 @@ Context: `docs/07-dataset-plan.md` (inventory, gaps, step plan).
 ### D-50 Review — Decided: **flagged rows + ~10% sample** ★
 - The owner reviews every flagged row and a ~10% random sample per standard in a readable review sheet. Options: ★ This · Every row · None.
 
-### D-51 Steel QCO list — Decided: **all 145 entries as a light list** ★
+### D-51 Steel QCO list — Decided: **all entries as a light list** ★ (151 in S.O. 3716(E), which superseded the 145-entry S.O. 574(E))
 - Each entry: IS number, title, HS codes, implementation date, deferral if any. Full detail only for in-scope standards. Options: ★ This · In-scope only · All in full.
 
 ### D-52 Hallmarking districts — Decided: **every district as a row** ★

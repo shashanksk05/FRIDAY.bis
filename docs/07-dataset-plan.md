@@ -29,16 +29,20 @@ Text check done with `pypdf` (pages, extractable characters, title line).
 
 ## 3. Gaps (owner to add, D-44 / D-45)
 
-PDFs:
-1. **Cement (Quality Control) Order, 2003**, S.O. 191(E), 17 Feb 2003, and any amendments.
-2. **Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020**, S.O. 205(E), 15 Jan 2020 (the principal order; the Fourth Amendment only replaces its district list).
-3. **Steel QCO 2024, S.O. 3716(E), 29 Aug 2024.** The 2026 amendment says it amends this issue, not the Feb 2024 S.O. 574(E) we have. Its serial numbers (23, 129, 51–53) must be checked against the right schedule.
-4. **Steel QCO amendment S.O. 5134(E), 20 Nov 2025.**
-5. **IS 1786 Amendments 1, 2 and 3.** Also check on the portal whether a fifth revision of IS 1786 has been published.
-6. **BIS Act, 2016.**
-7. Optional: IS 4031 (Part 4) Amendment 1.
+Second upload (same day) closed most gaps:
 
-Web pages to print to PDF (D-45): hallmarking FAQ, hallmarking consumer protection, enforcement activities/complaints, BIS apps (BIS Care), Scheme-I compulsory certification list.
+| # | Gap | Status |
+|---|---|---|
+| 1 | Cement QCO 2003, S.O. 191(E) | **Received.** A 4-page scan with no text layer; short enough to transcribe and check by eye. No amendments supplied |
+| 2 | Hallmarking Order 2020, S.O. 205(E) | **Still missing** |
+| 3 | Steel QCO S.O. 3716(E), 29 Aug 2024 | **Received.** It supersedes S.O. 574(E) and has **151** Schedule 1 entries, not 145 (adds IS 18316, 18384, 18385, 18513, 1469, 1466). The 2026 amendment's deferrals hit serials 23 (IS 2879), 129 (IS 5518) and 51–53 (stainless utensil sheet) only; IS 1786 (11), IS 2062 (17) and IS 432-1 (18) stay in force |
+| 4 | Steel QCO amendment S.O. 5134(E), Nov 2025 | **Still missing.** Secondary sources say it deferred IS 2062/IS 1786 entries; only the Gazette text can confirm |
+| 5 | IS 1786 amendments | **A2 (2013), A3 (2017), A4 (2019) received; A1 still missing.** A3 replaces clause 1.1, the chemistry table and Tables 3 and 4 outright (adds Fe 415S/500S/650/700, TS/YS ratios, max yield for S grades), so most of A1 is superseded. A new IS 1786 copy (reaffirmed 2013/2018 reprint) replaces the first one |
+| 6 | BIS Act, 2016 | **Received** (17 pages, clean text) |
+| 7 | IS 4031 (Part 4) Amendment 1 | Optional, still missing |
+| 8 | Web pages printed to PDF (D-45) | **Not yet received**: hallmarking FAQ, hallmarking consumer protection, enforcement/complaints, BIS apps (BIS Care), Scheme-I list |
+
+Steel QCO entries are 151 (D-51 said 145, from the superseded order).
 
 ## 4. Steps
 
