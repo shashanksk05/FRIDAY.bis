@@ -232,6 +232,7 @@ Context: `docs/07-dataset-plan.md` (inventory, gaps, step plan).
 ### D-41 Unreadable cement PDFs — Decided: **compendium values + visual check** ★
 - Options: ★ Take values from the BIS compendium's tables and check each against the standard's page images · OCR the PDFs · Owner re-downloads.
 - Affects IS 269, IS 455, IS 16415 (no extractable text) and IS 1489 (Part 2) (partly). Cause: broken font encoding in the BIS PDFs.
+- **Revised 2026-12-11 (owner chose option 1):** the encoding turned out to be hex glyph names (`/G43` = "C"), which extraction decodes in full. The **standard's own text is now the source**; the compendium is a cross-check only. The visual check remains for S.O. 191(E) (scan, no text) and the IS 1786 scan (OCR noise).
 
 ### D-42 Superseded steel editions — Decided: **keep both, newer is current** ★
 - Options: ★ Both, linked `SUPERSEDED_BY`, answers use the new edition and note what the QCO cites · Newest only · QCO-cited only.
@@ -282,6 +283,20 @@ Context: `docs/07-dataset-plan.md` (inventory, gaps, step plan).
 - Where sources disagree, the Gazette wins over the Brief (e.g. 398 districts in S.O. 5997(E) vs 392 in the Brief). Claims found only in the Brief (Kundan/Polki/Jadau exemption) are flagged, not stated as law.
 - **Privacy:** BIS standard PDFs carry a per-download watermark with the downloader's name, email and IP. Text extraction strips it, and it must never appear in committed files, citations or answers.
 
+### D-56 Legal rules — Decided: **separate `provisions` table** ★
+- One row per consumer-facing rule (fee, compensation, exemption, alteration limit, HUID) with value, unit, condition, clause and `confidence` (law | guidance, per D-55). Options: ★ Provisions table · Reuse requirements · Text parts only.
+
+### D-57 Size and age conditions — Decided: **condition text + `size_min_mm`, `size_max_mm`, `age_h`** ★
+- Options: ★ Text + structured columns · Condition text only · Generic qualifier key/value columns.
+
+### D-58 Per-size tables — Decided: **every cell as a row** ★
+- e.g. IS 1786 Table 1 (mass per metre, 13 sizes) and Table 2 (tolerances). Options: ★ Every cell · Common sizes only · Text part.
+
+### D-59 QCO deferrals — Decided: **dates on the `DEFERS` link** ★
+- `valid_from` / `valid_until` on `links.csv`, so "is it compulsory on date X" is a date comparison. Options: ★ Link dates · Separate deferrals table · Item text only.
+
+Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
+
 ---
 
 ## Still to decide (ask the owner)
@@ -289,5 +304,5 @@ Context: `docs/07-dataset-plan.md` (inventory, gaps, step plan).
 | ID | Question |
 |---|---|
 | O-2 | Exact standards per category: scope set by D-35…D-37 and `docs/06-download-list.md`; closes once the owner has downloaded them |
-| O-3 | CSV schema: shape set by D-46…D-54; exact columns to be proposed with the first extracted standard and confirmed |
+| O-3 | CSV schema: shape approved (D-56…D-59, `docs/08-schema.md`); column details confirmed once IS 1786 is fully extracted |
 | O-8 | Gemini model and embedding model, after the golden-set comparison |
