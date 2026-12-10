@@ -24,10 +24,11 @@ The trigger for the rebuild: in v2, query output "is not user readable and the r
 | 10 | Owner chose "parts → whole record" and asked for the nomic long-context test | nomic needed a patch (`get_extended_attention_mask` was removed in newer transformers). **Result: nomic is worse.** One vector per record 64%/88%, parts → whole 84%/92%, fused 68%/88% (hit@1/hit@3), against e5-small parts → whole 96%/100%. CPU time: 7 min for records, 8.5 min for parts. D-11 confirmed; no long-context model needed. | `docs/05-experiments.md` E5 |
 | 11 | Packaged everything into this repo for the move to a new computer | — | this file |
 | 12 | Session 2 (new Mac): told the owner the nomic result; owner answered O-1, O-4, O-5, O-6 | Repo moved to `~/dev/FRIDAY.bis` (out of iCloud); Mongo/Redis dropped; badges kept (graph-backed); React Flow | `docs/01-decisions.md` D-31…D-34 |
+| 13 | Researched and drafted the per-standard download list; owner set its scope | 24 P1 entries across cement, steel, gold and BIS law (IS 4031 counts once for 4 parts); 6 P2. IS 8112/12269 not needed (merged into IS 269:2015); 9K gold added to IS 1417 in Jul 2025 | `docs/06-download-list.md`, D-35…D-37 |
 
 ## 3. Open items (blocking or pending)
 
-1. **The per-standard download list isn't produced yet.** Next deliverable for the owner (see §4 step 2).
+1. **Download list done and scoped:** `docs/06-download-list.md` (D-35…D-37). Waiting on the owner to download the files.
 2. **Repo visibility:** `FRIDAY.bis` is **public**. Confirm with the owner that this is intended before adding anything beyond public BIS material.
 
 ## 4. Next steps (in order; ask the owner before starting each)

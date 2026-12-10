@@ -29,6 +29,7 @@ docs/
   audit/                      the five full audit reports (data, storage, retrieval, LLM, graph/UI)
   04-research.md              research notes with source links
   05-experiments.md           experiments and their results
+  06-download-list.md         official documents to download per category (scoped)
 experiments/
   README.md                   how to rerun the experiments
   scripts/                    the exact scripts used (they target the v2 code)

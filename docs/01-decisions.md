@@ -201,13 +201,25 @@ Owner's instruction on guardrails: *"Analyse how sophisticated these are… just
 - Options: ★ React Flow · Cytoscape.js · vis-network.
 - Why: nodes are real React components, matching shadcn/ui + Tailwind (D-18).
 
+### D-35 Test-method standards — Decided: **only the key ones** ★
+- Options: ★ Only IS 4031 Parts 3–6 · All listed (adds IS 4031 Part 2, IS 1608) · None.
+- Why: these are the parts v2's eval questions use; less data to clean.
+
+### D-36 Steel beyond bars and sections — Decided: **leave out for now** ★
+- Options: ★ Leave out · Include IS 277 and IS 1239 · Roofing sheets only.
+- Steel stays at TMT bars (IS 1786, IS 432-1) and structural steel (IS 2062) plus the QCOs.
+
+### D-37 Jeweller and centre rules — Decided: **drop both** ★
+- Options: ★ Drop Guidelines for Jewellers and IS 15820 · Jeweller guidelines only · Keep both.
+- Why: strict D-02. Consumer facts come from IS 1417, the hallmarking FAQ and the consumer-protection page.
+
 ---
 
 ## Still to decide (ask the owner)
 
 | ID | Question |
 |---|---|
-| O-2 | Exact standards per category (from the download list) |
+| O-2 | Exact standards per category: scope set by D-35…D-37 and `docs/06-download-list.md`; closes once the owner has downloaded them |
 | O-3 | CSV schema: columns, ID format, units |
 | O-7 | Layered folder structure (propose, then ask) |
 | O-8 | Gemini model and embedding model, after the golden-set comparison |
