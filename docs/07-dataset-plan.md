@@ -34,10 +34,10 @@ Second upload (same day) closed most gaps:
 | # | Gap | Status |
 |---|---|---|
 | 1 | Cement QCO 2003, S.O. 191(E) | **Received.** A 4-page scan with no text layer; short enough to transcribe and check by eye. No amendments supplied |
-| 2 | Hallmarking Order 2020, S.O. 205(E) | **Still missing** |
+| 2 | Hallmarking Order 2020, S.O. 205(E) | **Received** (third upload). In force 15 Jan 2021; seven exemptions in cl. 2(3): export, under 2 g, in transit to an Indian AHC, medical/dental/veterinary/scientific/industrial use, gold thread, unfinished articles, bullion |
 | 3 | Steel QCO S.O. 3716(E), 29 Aug 2024 | **Received.** It supersedes S.O. 574(E) and has **151** Schedule 1 entries, not 145 (adds IS 18316, 18384, 18385, 18513, 1469, 1466). The 2026 amendment's deferrals hit serials 23 (IS 2879), 129 (IS 5518) and 51–53 (stainless utensil sheet) only; IS 1786 (11), IS 2062 (17) and IS 432-1 (18) stay in force |
-| 4 | Steel QCO amendment S.O. 5134(E), Nov 2025 | **Still missing.** Secondary sources say it deferred IS 2062/IS 1786 entries; only the Gazette text can confirm |
-| 5 | IS 1786 amendments | **A2 (2013), A3 (2017), A4 (2019) received; A1 still missing.** A3 replaces clause 1.1, the chemistry table and Tables 3 and 4 outright (adds Fe 415S/500S/650/700, TS/YS ratios, max yield for S grades), so most of A1 is superseded. A new IS 1786 copy (reaffirmed 2013/2018 reprint) replaces the first one |
+| 4 | Steel QCO amendment S.O. 5134(E), 20 Nov 2025 | **Received** (third upload). Defers 42 serials for 3 years (to 20 Nov 2028) and 13 serials for 1 year (lapsed 20 Nov 2026, so back in force). **IS 1786 (11), IS 2062 (17) and IS 432-1 (18) are not deferred**; the secondary sources were wrong. Deferrals need from/until dates in the data so answers are date-correct |
+| 5 | IS 1786 amendments | **A2 (2013), A3 (2017), A4 (2019) received; A1 still missing.** A3 replaces clause 1.1, the chemistry table and Tables 3 and 4 outright (adds Fe 415S/500S/650/700, TS/YS ratios, max yield for S grades), so most of A1 is superseded. A new IS 1786 copy (reaffirmed 2013/2018 reprint) replaces the first one. Product Manual **Rev 4 (Jul 2020)** received in the third upload; it replaces Rev 2 (counts 4 amendments, sizes to 50 mm, same 3 m marking rule) |
 | 6 | BIS Act, 2016 | **Received** (17 pages, clean text) |
 | 7 | IS 4031 (Part 4) Amendment 1 | Optional, still missing |
 | 8 | Web pages printed to PDF (D-45) | **Not yet received**: hallmarking FAQ, hallmarking consumer protection, enforcement/complaints, BIS apps (BIS Care), Scheme-I list |
