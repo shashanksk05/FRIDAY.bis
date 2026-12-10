@@ -213,6 +213,18 @@ Owner's instruction on guardrails: *"Analyse how sophisticated these are… just
 - Options: ★ Drop Guidelines for Jewellers and IS 15820 · Jeweller guidelines only · Keep both.
 - Why: strict D-02. Consumer facts come from IS 1417, the hallmarking FAQ and the consumer-protection page.
 
+### D-38 Folder structure (O-7) — Decided: **one Python package, one sub-package per layer** ★
+- Options: ★ `backend/friday/<layer>/`, each runnable via `python -m friday.<layer>` · Numbered top-level stages · Separate installable packages.
+- Layers: `config`, `preprocess`, `loader`, `retrieval`, `guards`, `intent`, `llm`, `factcheck`, `pipeline`, `trace`, `api`. Top level: `data/`, `backend/`, `frontend/`, `eval/`, `infra/`.
+
+### D-39 Python tooling — Decided: **uv** ★
+- Options: ★ uv · pip + venv · Poetry.
+- Why: fast installs and a lockfile (`backend/uv.lock`).
+
+### D-40 API framework — Decided: **FastAPI** ★
+- Options: ★ FastAPI · Litestar · Flask.
+- Why: v2 used it, and its Pydantic models can be shared with the Gemini response schemas (D-25).
+
 ---
 
 ## Still to decide (ask the owner)
@@ -221,5 +233,4 @@ Owner's instruction on guardrails: *"Analyse how sophisticated these are… just
 |---|---|
 | O-2 | Exact standards per category: scope set by D-35…D-37 and `docs/06-download-list.md`; closes once the owner has downloaded them |
 | O-3 | CSV schema: columns, ID format, units |
-| O-7 | Layered folder structure (propose, then ask) |
 | O-8 | Gemini model and embedding model, after the golden-set comparison |

@@ -20,3 +20,11 @@ dist/
 extlibs/
 neo4j_data/
 .DS_Store
+.ruff_cache/
+
+# official BIS PDFs the owner downloads: copyrighted, never in this public repo
+data/raw/*
+!data/raw/.gitkeep
+
+# request traces (contain user questions and raw model replies)
+traces/

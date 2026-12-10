@@ -15,17 +15,13 @@ These rules come from the owner's own instructions. Follow them strictly.
 
 ## Where things stand (short version)
 
-- **Done:** v2 audit, research, all major design decisions, retrieval experiments.
-- **Not started:** v3 code.
-- **Immediate next steps:** see `docs/00-handoff.md` § "Next steps". In order:
-  1. Tell the owner the nomic result (it finished at handoff; nomic lost to e5-small).
-  2. Ask the open questions (O-1…O-8 in `docs/01-decisions.md`).
-  3. Produce the exact per-standard download list for the owner.
-  4. Agree the CSV schema, then the project skeleton.
+- **Done:** v2 audit, research, design decisions (D-01…D-40), retrieval experiments, the scoped download list (`docs/06-download-list.md`), and the v3 skeleton with its `config` and `trace` layers plus Neo4j in Docker.
+- **Waiting on the owner:** the downloaded official documents.
+- **Next:** see `docs/00-handoff.md` § "Next steps".
 
 ## Environment notes
 
-- The owner's laptop: Windows 11, Intel i3-1005G1 (2 cores, no GPU). Embedding long texts on CPU is slow, so plan for that.
-- The owner is moving to a new computer. Nothing local carries over except this repository.
+- Current machine (since session 2): macOS, Apple M2, 8 GB RAM. Repo at `~/dev/FRIDAY.bis`, outside iCloud (D-31). Tools: Python 3.13, uv, Node 24, Docker. 8 GB is tight: keep the Neo4j heap and page cache small.
+- Old laptop (session 1, no longer used): Windows 11, Intel i3-1005G1, no GPU. The experiment timings in `docs/05-experiments.md` come from it.
 - Gemini is used through the `google-genai` SDK with `GEMINI_API_KEY` in `.env`. The v2 model was `gemini-3.1-flash-lite`. Newer models were listed as available on 2026-12-10, including gemini-3.5-flash-lite and 3.x-flash. Choose by the golden test set (decision D-22).
 - Watch out: on the old laptop a separate `GOOGLE_API_KEY` was set in the Windows environment. v2 silently fell back to it. v3 must read the key only from `.env` and say which source it used, without ever logging the value.

@@ -1,0 +1,32 @@
+[project]
+name = "friday"
+version = "0.1.0"
+description = "FRIDAY v3: consumer Graph-RAG assistant for BIS cement, steel and gold topics"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1.0",
+    "neo4j>=5.26",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["friday"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

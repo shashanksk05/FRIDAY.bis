@@ -1,0 +1,30 @@
+# Neo4j for FRIDAY (D-09). Run from the repo root:
+#   docker compose --env-file .env -f infra/docker-compose.yml up -d
+# Ports bind to 127.0.0.1 only; v2 exposed them on all interfaces with a default password.
+# Not "friday": v2 used that project name, and its leftover volume friday_neo4j_data still holds v2 data.
+name: friday-bis
+
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    environment:
+      NEO4J_AUTH: "neo4j/${NEO4J_PASSWORD:?set NEO4J_PASSWORD in .env}"
+      # Sized for an 8 GB Mac; the dataset is thousands of nodes.
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 512m
+      NEO4J_server_memory_pagecache_size: 256m
+    volumes:
+      - neo4j_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p \"$${NEO4J_AUTH#neo4j/}\" 'RETURN 1' >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 20s
+
+volumes:
+  neo4j_data:

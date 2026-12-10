@@ -25,6 +25,7 @@ The trigger for the rebuild: in v2, query output "is not user readable and the r
 | 11 | Packaged everything into this repo for the move to a new computer | — | this file |
 | 12 | Session 2 (new Mac): told the owner the nomic result; owner answered O-1, O-4, O-5, O-6 | Repo moved to `~/dev/FRIDAY.bis` (out of iCloud); Mongo/Redis dropped; badges kept (graph-backed); React Flow | `docs/01-decisions.md` D-31…D-34 |
 | 13 | Researched and drafted the per-standard download list; owner set its scope | 24 P1 entries across cement, steel, gold and BIS law (IS 4031 counts once for 4 parts); 6 P2. IS 8112/12269 not needed (merged into IS 269:2015); 9K gold added to IS 1417 in Jul 2025 | `docs/06-download-list.md`, D-35…D-37 |
+| 14 | Owner chose layout, tooling and API framework; built the skeleton, `config` and `trace` layers and Neo4j Docker | 10 tests pass; config and trace CLIs checked against a live Neo4j | D-38…D-40, §6 |
 
 ## 3. Open items (blocking or pending)
 
@@ -33,21 +34,32 @@ The trigger for the rebuild: in v2, query output "is not user readable and the r
 
 ## 4. Next steps (in order; ask the owner before starting each)
 
-1. **Ask the owner the open questions** in `docs/01-decisions.md` → "Still to decide" (O-1, O-4, O-5, O-6 answered in session 2; O-2, O-3, O-7 follow from the steps below; O-8 needs the golden set).
-2. **Download list.** For each category (cement, steel, gold), list the ~10–20 consumer-relevant standards and documents with the exact official page for each: standard number, title, and why a consumer needs it. Starting points are in `docs/04-research.md` §1. The owner downloads them (the BIS standard PDFs need a free login) and gives back the files or links.
-   Candidate seeds, to be **confirmed by the owner**, from the v2 dataset and research:
-   - Cement: IS 269 (OPC), IS 1489-1 (PPC fly ash), IS 455 (PSC), IS 16415 (composite), IS 8112/12269 (older 43/53-grade OPC numbers; verify whether they are fully merged into IS 269:2015), IS 4031 test parts, Cement QCO 2003.
-   - Steel: IS 1786 (TMT bars), IS 2062 (structural), IS 432, the Steel QCOs.
-   - Gold: IS 1417 (purity grades), IS 15820 (hallmarking centres), the HUID rules, the consumer-protection and complaints pages, Guidelines for Jewellers 2026.
-3. **CSV schema.** Propose and agree the normalised tables (`standards.csv`, `requirements.csv`, `test_methods.csv`, `regulations.csv`, `sources.csv`, `links.csv`, and a parts table if needed) with columns, ID conventions and units. Ask before fixing it.
-4. **Project skeleton.** Propose the layered folder structure (data → preprocessing/loader → retrieval → intent/LLM → guards → API → frontend, plus eval and trace). Ask before creating it.
-5. **Golden question set.** About 50 questions across the three categories, each with expected standard, intent and key facts. `experiments/data/eval_questions.json` (31 v2 questions) is a starting point but covers cement/steel/ISI, **not gold**.
-6. Then build layer by layer, checking each against the golden set.
+The owner is downloading the documents in `docs/06-download-list.md` and will say when they're ready. Until then, build only layers that don't depend on the data. The owner offered these and picked the skeleton first; the rest are still to start:
+1. ~~Skeleton + config + trace + Neo4j Docker~~ (done in session 2; see §6).
+2. **Guards** (D-23, D-24, D-27): regex PII redaction, LLM Guard prompt injection, local topic classifier with in-scope and out-of-scope example questions.
+3. **Gemini layer** (D-25): small Pydantic schemas, validate, retry, escalate, and treat MAX_TOKENS as a failure. Pass `api_key` from `friday.config` explicitly; never let the SDK read the environment.
+4. **Frontend shell** (D-16, D-17, D-34): verdict card, reasoning steps and a React Flow graph using mock data.
+
+Once the data arrives:
+5. **CSV schema** (O-3): propose the tables, columns, ID conventions and units, and ask before fixing them.
+6. **Golden question set** (D-21): about 50 questions with expected standard, intent and key facts. `experiments/data/eval_questions.json` (31 v2 questions) is a start but has **no gold questions**.
+7. Preprocess → loader → retrieval → intent → fact check → pipeline → API, checking each against the golden set.
 
 ## 5. Things the owner explicitly does NOT want
 
-- No chat history persistence, no PDF uploads (decision D-20). It follows that MongoDB and Redis aren't needed, but **confirm** this (O-6).
+- No chat history persistence, no PDF uploads (D-20), and no MongoDB or Redis (D-32).
 - No in-memory store fallback; Neo4j is required (D-08).
 - No Hindi or Kannada; English only (D-12).
 - No ASCII or plain-text answer layouts in the UI; real UI components (D-16).
 - No relying on "just ask the LLM" for safety checks (D-23, D-24).
+
+## 6. Code status
+
+| Layer | Status | Run it alone |
+|---|---|---|
+| `config` | Built and tested. Reads `.env` only; reports any `GOOGLE_API_KEY`/`GEMINI_API_KEY` in the shell as ignored; prints a key fingerprint, never the key | `uv run python -m friday.config --ping-neo4j` |
+| `trace` | Built and tested. One JSON file per request under `traces/<date>/`, one step per layer, errors recorded | `uv run python -m friday.trace list` / `show <id>` |
+| Neo4j | `infra/docker-compose.yml`, project `friday-bis`, ports on 127.0.0.1, 512 MB heap | see README |
+| All other layers | Empty packages with a one-line purpose | — |
+
+Docker gotcha found in session 2: this Mac has leftover v2 containers and a v2 volume `friday_neo4j_data` from Compose project `friday`. v3 uses project `friday-bis` so the two never share data. Leave the v2 volume alone unless the owner says to delete it.

@@ -2,12 +2,28 @@
 
 FRIDAY is a consumer-facing Graph-RAG assistant for **Bureau of Indian Standards (BIS)** topics. A user asks a plain-language question, such as "Can cement be sold without the ISI mark?", "Is Fe 500D better than Fe 500?" or "What does 22K on my gold chain mean?". FRIDAY answers in plain words, shows which standards and orders the answer comes from, and shows *why* it chose them, using a highlighted knowledge-graph path.
 
-This repository is the **clean rebuild (v3)** of an earlier prototype. **No v3 code has been written yet.** So far the work covers:
+This repository is the **clean rebuild (v3)** of an earlier prototype. So far the work covers:
 
 1. An audit of the old system (v2), done by five parallel audits plus manual checks.
 2. Research into data sources, frameworks, guardrails, structured output and embeddings.
-3. 30+ design decisions taken by the project owner, with the reasoning for each.
+3. 40 design decisions taken by the project owner, with the reasoning for each.
 4. Experiments on retrieval quality using the old data.
+5. The v3 skeleton: one package per pipeline layer, with the `config` and `trace` layers built, and Neo4j in Docker.
+
+## Running
+
+Needs Docker and [uv](https://docs.astral.sh/uv/).
+
+```sh
+cp .env.example .env            # then fill in GEMINI_API_KEY and NEO4J_PASSWORD
+docker compose --env-file .env -f infra/docker-compose.yml up -d --wait
+cd backend
+uv sync
+uv run python -m friday.config --ping-neo4j   # where settings come from; is Neo4j up?
+uv run pytest
+```
+
+Neo4j Browser is at <http://127.0.0.1:7474>. Every layer runs alone with `uv run python -m friday.<layer>`.
 
 ## Start here
 
@@ -19,6 +35,15 @@ This repository is the **clean rebuild (v3)** of an earlier prototype. **No v3 c
 ## Repository map
 
 ```
+backend/
+  friday/<layer>/             one package per layer: config, trace, preprocess, loader, retrieval,
+                              guards, intent, llm, factcheck, pipeline, api (D-38)
+  tests/<layer>/              tests per layer
+data/raw/                     the owner's downloaded BIS PDFs (git-ignored: copyrighted)
+data/csv/                     the normalised tables (D-06)
+eval/                         golden question set and runner (D-21)
+infra/docker-compose.yml      Neo4j on 127.0.0.1 (D-09)
+.env.example                  copy to .env; the only place settings are read from
 AGENTS.md                     how an agent must work with this owner + next steps
 CLAUDE.md                     points to AGENTS.md
 docs/
