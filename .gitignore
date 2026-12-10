@@ -30,3 +30,4 @@ data/extracted/
 
 # request traces (contain user questions and raw model replies)
 traces/
+data/build/

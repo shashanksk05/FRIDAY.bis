@@ -24,7 +24,34 @@ def main() -> int:
     p_ck = sub.add_parser("check", help="validate one data/csv/<standard> folder and write its review sheet")
     p_ck.add_argument("folder", help="folder name under data/csv, e.g. IS-1786-2008")
 
+    p_pt = sub.add_parser("parts", help="build searchable parts into data/build/parts.jsonl (git-ignored, D-65)")
+    p_pt.add_argument("--show", help="print the parts of one record id instead of a summary")
+    p_pt.add_argument("--no-clauses", action="store_true", help="skip clause parts (no data/extracted needed)")
+
     args = parser.parse_args()
+
+    if args.cmd == "parts":
+        from collections import Counter
+
+        from friday.preprocess.parts import build_parts, check_parts, load_tables, write_parts
+
+        tables = load_tables()
+        parts = build_parts(tables, with_clauses=not args.no_clauses)
+        errors = check_parts(parts, tables)
+        for e in errors:
+            print(f"ERROR {e}")
+        if args.show:
+            for p in parts:
+                if p.record_id == args.show:
+                    print(f"[{p.kind}] {p.text}\n")
+            return 1 if errors else 0
+        out = write_parts(parts)
+        by = Counter((p.record_type, p.kind) for p in parts)
+        for (rtype, kind), n in sorted(by.items()):
+            print(f"{rtype:16} {kind:12} {n:6}")
+        records = len({p.record_id for p in parts})
+        print(f"\n{len(parts)} parts for {records} records; {len(errors)} errors\nwritten: {out}")
+        return 1 if errors else 0
 
     if args.cmd == "check":
         from friday.preprocess.crosscheck import CSV_DIR, check_folder

@@ -310,6 +310,17 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-62 Cement QCO S.O. 191(E) — Decided: **transcribe by eye, flag as possibly outdated** ★
 - The 2003 scan has no text layer. Rows note that later amendments (not supplied) may have changed the list. Options: ★ This · Owner fetches amendments first · Skip.
 
+## J. Searchable parts (step 7, 2026-12-11)
+
+### D-64 Requirement sentences — Decided: **template from the row** ★
+- One sentence per requirement built from its CSV fields (standard, grade, label, limit, value, unit, condition). Free, repeatable, testable, always matches stored numbers. Options: ★ Template · Gemini writes · Template + Gemini polish.
+
+### D-65 Clause parts — Decided: **source text, built locally, kept out of git** ★
+- Clause text comes from `data/extracted` and is built into git-ignored `data/build/` at load time, so no copyrighted BIS text is published (BIS Act s.11; the repo is public). Options: ★ This · Plain-language summaries in git · No clause parts.
+
+### D-66 Searchable records — Decided: **standards, provisions, QCO entries and orders** ★
+- Each law provision, each QCO entry and each order/regulation is its own findable record, besides standards. Options: ★ This · Standards + provisions · Standards only.
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 
