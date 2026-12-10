@@ -1,0 +1,2429 @@
+{
+ "bge_small": [
+  {
+   "id": "G01",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G02",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G03",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G04",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-432-1-2026"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G05",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-432-1-2026"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G06",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G07",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-432-1-2026",
+    "prov:BIS-Act-2016:compulsory_certification_power",
+    "item:SO-3716E-2024:91",
+    "item:SO-3716E-2024:27",
+    "item:SO-3716E-2024:66",
+    "item:SO-3716E-2024:59",
+    "prov:BIS-Act-2016:no_sale_without_isi",
+    "item:SO-191E-2003:10",
+    "item:SO-3716E-2024:113"
+   ],
+   "hit1": true,
+   "hit3": false,
+   "rr": 1.0
+  },
+  {
+   "id": "G08",
+   "ranked": [
+    "std:IS-2062-1-2025",
+    "std:IS-1786-2008"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G09",
+   "ranked": [
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G10",
+   "ranked": [
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G11",
+   "ranked": [
+    "std:IS-2062-1-2025",
+    "std:IS-2062-2011"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G12",
+   "ranked": [
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G13",
+   "ranked": [
+    "std:IS-432-1-2026",
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025",
+    "item:SO-3716E-2024:18"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G14",
+   "ranked": [
+    "item:SO-3716E-2024:80",
+    "item:SO-3716E-2024:116",
+    "item:SO-3716E-2024:115",
+    "item:SO-3716E-2024:13",
+    "item:SO-3716E-2024:24",
+    "item:SO-3716E-2024:104",
+    "item:SO-3716E-2024:56",
+    "item:SO-3716E-2024:29",
+    "item:SO-3716E-2024:31",
+    "item:SO-3716E-2024:81"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G15",
+   "ranked": [
+    "item:SO-3716E-2024:51",
+    "item:SO-3716E-2024:53",
+    "item:SO-3716E-2024:52",
+    "item:SO-3716E-2024:96",
+    "item:SO-3716E-2024:110",
+    "item:SO-3716E-2024:123",
+    "item:SO-3716E-2024:92",
+    "item:SO-3716E-2024:7",
+    "item:SO-3716E-2024:13",
+    "item:SO-3716E-2024:25"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G16",
+   "ranked": [
+    "item:SO-3716E-2024:126",
+    "reg:SO-5134E-2025",
+    "item:SO-3716E-2024:127",
+    "item:SO-3716E-2024:128",
+    "item:SO-3716E-2024:143",
+    "item:SO-3716E-2024:16",
+    "reg:SO-574E-2024",
+    "item:SO-3716E-2024:43",
+    "item:SO-3716E-2024:60",
+    "item:SO-3716E-2024:150"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G17",
+   "ranked": [
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G18",
+   "ranked": [
+    "std:IS-269-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-12330-1988",
+    "std:IS-455-2015",
+    "std:IS-16415-2015",
+    "std:IS-18189-2023",
+    "std:IS-8042-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G19",
+   "ranked": [
+    "std:IS-269-2015",
+    "std:IS-18189-2023",
+    "std:IS-16415-2015",
+    "std:IS-8042-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-455-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-12330-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G20",
+   "ranked": [
+    "std:IS-269-2015",
+    "std:IS-455-2015",
+    "std:IS-12330-1988",
+    "std:IS-18189-2023",
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015",
+    "std:IS-8042-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G21",
+   "ranked": [
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "std:IS-269-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G22",
+   "ranked": [
+    "std:IS-455-2015",
+    "std:IS-16415-2015",
+    "std:IS-18189-2023",
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-12330-1988",
+    "std:IS-269-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G23",
+   "ranked": [
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015",
+    "std:IS-8042-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-18189-2023",
+    "std:IS-455-2015",
+    "std:IS-4031-3-1988",
+    "std:IS-269-2015",
+    "std:IS-12330-1988"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G24",
+   "ranked": [
+    "std:IS-16415-2015",
+    "std:IS-18189-2023",
+    "std:IS-269-2015",
+    "std:IS-8042-2015",
+    "std:IS-12330-1988",
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-455-2015",
+    "std:IS-4031-6-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G25",
+   "ranked": [
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-12330-1988",
+    "std:IS-455-2015",
+    "std:IS-16415-2015",
+    "std:IS-18189-2023",
+    "std:IS-269-2015",
+    "std:IS-1417-2016"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G26",
+   "ranked": [
+    "std:IS-8042-2015",
+    "std:IS-269-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-18189-2023",
+    "std:IS-455-2015",
+    "std:IS-1489-1-2015",
+    "item:SO-191E-2003:4",
+    "std:IS-16415-2015",
+    "std:IS-12330-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G27",
+   "ranked": [
+    "std:IS-12330-1988",
+    "std:IS-18189-2023",
+    "std:IS-455-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015",
+    "std:IS-1489-1-2015",
+    "prov:SO-191E-2003:scope"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G28",
+   "ranked": [
+    "std:IS-18189-2023",
+    "std:IS-16415-2015",
+    "std:IS-269-2015",
+    "std:IS-8042-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-455-2015",
+    "std:IS-12330-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G29",
+   "ranked": [
+    "std:IS-16415-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-269-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-455-2015",
+    "std:IS-18189-2023",
+    "std:IS-8042-2015",
+    "std:IS-12330-1988"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G30",
+   "ranked": [
+    "std:IS-16415-2015",
+    "std:IS-8042-2015",
+    "std:IS-455-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-269-2015",
+    "std:IS-18189-2023",
+    "std:IS-12330-1988",
+    "prov:SO-191E-2003:sample_testing",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.3333333333333333
+  },
+  {
+   "id": "G31",
+   "ranked": [
+    "std:IS-4031-3-1988",
+    "std:IS-269-2015",
+    "std:IS-18189-2023",
+    "std:IS-8042-2015",
+    "std:IS-16415-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-455-2015",
+    "std:IS-12330-1988",
+    "std:IS-4031-6-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G32",
+   "ranked": [
+    "std:IS-4031-6-1988",
+    "std:IS-18189-2023",
+    "std:IS-4031-3-1988",
+    "std:IS-12330-1988",
+    "std:IS-4031-4-1988",
+    "std:IS-455-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-269-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-8042-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G33",
+   "ranked": [
+    "std:IS-18189-2023",
+    "std:IS-8042-2015",
+    "std:IS-269-2015",
+    "prov:SO-191E-2003:export_exemption",
+    "prov:SO-191E-2003:scope",
+    "prov:SO-191E-2003:no_sale_without_isi",
+    "reg:SO-191E-2003",
+    "item:SO-191E-2003:10",
+    "item:SO-191E-2003:11",
+    "item:SO-191E-2003:4"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.16666666666666666
+  },
+  {
+   "id": "G34",
+   "ranked": [
+    "std:IS-18189-2023",
+    "std:IS-16415-2015",
+    "std:IS-8042-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-269-2015",
+    "std:IS-455-2015",
+    "prov:SO-191E-2003:temporary_permit",
+    "reg:SO-191E-2003",
+    "prov:BIS-Act-2016:no_false_claims"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.125
+  },
+  {
+   "id": "G35",
+   "ranked": [
+    "std:IS-1786-2008",
+    "item:SO-3716E-2024:41",
+    "item:SO-3716E-2024:92",
+    "item:SO-3716E-2024:145",
+    "item:SO-3716E-2024:88",
+    "item:SO-3716E-2024:134",
+    "item:SO-3716E-2024:100",
+    "item:SO-3716E-2024:38",
+    "item:SO-3716E-2024:116",
+    "item:SO-3716E-2024:115"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G36",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime",
+    "prov:SO-205E-2020:in_force",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:SO-5997E-2026:district_list"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G37",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-Act-2016:no_sale_without_certification",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:in_force",
+    "prov:SO-205E-2020:exemption_in_transit_to_ahc",
+    "law:BIS-HM-Regs-2018",
+    "prov:BIS-HM-Regs-2018:A2021:corporate_registration",
+    "prov:BIS-Act-2016:hallmark_certified_outlets"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G38",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:in_force",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "prov:SO-205E-2020:exemption_bullion",
+    "prov:SO-205E-2020:exemption_gold_thread"
+   ],
+   "hit1": true,
+   "hit3": false,
+   "rr": 1.0
+  },
+  {
+   "id": "G39",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "ref:BIS-Old-Gold-Testing",
+    "prov:SO-205E-2020:exemption_under_2g",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:registered_jewellers_only"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G40",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:exemption_bullion",
+    "prov:BIS-Act-2016:hallmark_certified_outlets",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:BIS-Act-2016:no_sale_without_certification",
+    "prov:SO-205E-2020:enforcement",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "prov:SO-205E-2020:in_force"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G41",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:exemption_under_2g",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:SO-205E-2020:exemption_bullion",
+    "prov:SO-205E-2020:in_force",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:SO-5997E-2026:district_list"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.25
+  },
+  {
+   "id": "G42",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G43",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_min_consignment",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_per_article",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-HM-Regs-2018:A2026:fee_silver_per_article",
+    "prov:BIS-HM-Regs-2018:A2026:fee_silver_min_consignment",
+    "reg:SO-205E-2020",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:SO-205E-2020:exemption_under_2g"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G44",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:BIS-Act-2016:no_sale_without_certification",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_per_article",
+    "law:BIS-HM-Regs-2018:A2021",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:BIS-HM-Regs-2018:A2026:fee_silver_per_article"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G45",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:BIS-Hallmarking-Brief-2026:verify_huid",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "ref:BIS-Old-Gold-Testing",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:BIS-Act-2016:no_sale_without_certification",
+    "prov:BIS-Act-2016:hallmark_certified_outlets"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.3333333333333333
+  },
+  {
+   "id": "G46",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "ref:BIS-Old-Gold-Testing",
+    "prov:BIS-Old-Gold-Testing:old_gold_sample",
+    "prov:BIS-Old-Gold-Testing:old_gold_fee",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.5
+  },
+  {
+   "id": "G47",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Hallmarking-Brief-2026:exemption_kundan_polki_jadau",
+    "prov:SO-205E-2020:exemption_in_transit_to_ahc",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:SO-205E-2020:exemption_export",
+    "prov:SO-205E-2020:exemption_unfinished",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:exemption_under_2g",
+    "prov:BIS-Act-2016:no_sale_without_certification",
+    "prov:BIS-Act-2016:hallmark_certified_outlets"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G48",
+   "ranked": [
+    "std:IS-1417-2016",
+    "std:IS-1786-2008",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "law:BIS-HM-Regs-2018",
+    "prov:SO-205E-2020:in_force",
+    "prov:BIS-HM-Regs-2018:A2026:fee_silver_per_article",
+    "reg:SO-205E-2020",
+    "reg:SO-5997E-2026"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.3333333333333333
+  },
+  {
+   "id": "G49",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-5997E-2026:district_list",
+    "prov:SO-205E-2020:in_force",
+    "law:BIS-HM-Regs-2018",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:exemption_in_transit_to_ahc",
+    "prov:SO-205E-2020:enforcement",
+    "prov:BIS-Act-2016:hallmark_certified_outlets",
+    "prov:BIS-Act-2016:hallmark_only_recognised_centres",
+    "prov:SO-205E-2020:registered_jewellers_only"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.5
+  },
+  {
+   "id": "G50",
+   "ranked": [
+    "prov:BIS-Act-2016:no_sale_without_isi",
+    "prov:BIS-Act-2016:penalty_isi_prison",
+    "prov:BIS-Act-2016:compulsory_certification_power",
+    "item:SO-3716E-2024:123",
+    "item:SO-3716E-2024:56",
+    "item:SO-3716E-2024:99",
+    "reg:SO-3716E-2024",
+    "item:SO-3716E-2024:34",
+    "item:SO-3716E-2024:16",
+    "item:SO-3716E-2024:148"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.5
+  },
+  {
+   "id": "G51",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-432-1-2026",
+    "std:IS-12330-1988",
+    "std:IS-8042-2015",
+    "std:IS-269-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-18189-2023",
+    "prov:BIS-Act-2016:no_false_claims",
+    "prov:BIS-Act-2016:recall_and_remedies",
+    "prov:BIS-Act-2016:compensation_for_injury"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G52",
+   "ranked": [
+    "std:IS-432-1-2026",
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "std:IS-8042-2015",
+    "std:IS-269-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-1786-2008",
+    "std:IS-1417-2016",
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G57",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  }
+ ],
+ "e5_small": [
+  {
+   "id": "G01",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G02",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G03",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G04",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G05",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G06",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G07",
+   "ranked": [
+    "std:IS-1786-2008",
+    "prov:BIS-Act-2016:compulsory_certification_power",
+    "item:SO-3716E-2024:59",
+    "item:SO-3716E-2024:50",
+    "item:SO-3716E-2024:113",
+    "item:SO-3716E-2024:66",
+    "item:SO-3716E-2024:91",
+    "prov:BIS-Act-2016:no_sale_without_isi",
+    "item:SO-3716E-2024:108",
+    "item:SO-3716E-2024:106"
+   ],
+   "hit1": true,
+   "hit3": false,
+   "rr": 1.0
+  },
+  {
+   "id": "G08",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G09",
+   "ranked": [
+    "std:IS-2062-1-2025",
+    "std:IS-432-1-2026"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G10",
+   "ranked": [
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G11",
+   "ranked": [
+    "std:IS-2062-1-2025",
+    "std:IS-2062-2011"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G12",
+   "ranked": [
+    "std:IS-2062-1-2025",
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G13",
+   "ranked": [
+    "std:IS-432-1-2026",
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G14",
+   "ranked": [
+    "item:SO-3716E-2024:37",
+    "item:SO-3716E-2024:120",
+    "item:SO-3716E-2024:115",
+    "item:SO-3716E-2024:90",
+    "item:SO-3716E-2024:116",
+    "item:SO-3716E-2024:24",
+    "item:SO-3716E-2024:106",
+    "item:SO-3716E-2024:39",
+    "item:SO-3716E-2024:112",
+    "item:SO-3716E-2024:50"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G15",
+   "ranked": [
+    "item:SO-3716E-2024:51",
+    "item:SO-3716E-2024:53",
+    "item:SO-3716E-2024:93",
+    "item:SO-3716E-2024:52",
+    "item:SO-3716E-2024:96",
+    "item:SO-3716E-2024:7",
+    "item:SO-3716E-2024:123",
+    "item:SO-3716E-2024:92",
+    "item:SO-3716E-2024:94",
+    "item:SO-3716E-2024:50"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G16",
+   "ranked": [
+    "reg:SO-574E-2024",
+    "item:SO-3716E-2024:16",
+    "item:SO-3716E-2024:126",
+    "item:SO-3716E-2024:61",
+    "item:SO-3716E-2024:109",
+    "item:SO-3716E-2024:144",
+    "item:SO-3716E-2024:108",
+    "item:SO-3716E-2024:9",
+    "item:SO-3716E-2024:145",
+    "item:SO-3716E-2024:150"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G17",
+   "ranked": [
+    "std:IS-2062-1-2025",
+    "reg:SO-5134E-2025",
+    "reg:SO-3300E-2026",
+    "item:SO-3716E-2024:148",
+    "item:SO-3716E-2024:45",
+    "item:SO-3716E-2024:106",
+    "reg:SO-574E-2024",
+    "item:SO-3716E-2024:34",
+    "item:SO-3716E-2024:109",
+    "item:SO-3716E-2024:55"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G18",
+   "ranked": [
+    "std:IS-269-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-12330-1988",
+    "std:IS-1489-2-2015",
+    "std:IS-8042-2015",
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "std:IS-18189-2023"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G19",
+   "ranked": [
+    "std:IS-269-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-12330-1988",
+    "std:IS-1489-2-2015",
+    "std:IS-8042-2015",
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "std:IS-18189-2023"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G20",
+   "ranked": [
+    "std:IS-269-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G21",
+   "ranked": [
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "std:IS-269-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G22",
+   "ranked": [
+    "std:IS-455-2015",
+    "std:IS-16415-2015",
+    "std:IS-269-2015",
+    "std:IS-12330-1988",
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-8042-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G23",
+   "ranked": [
+    "std:IS-16415-2015",
+    "std:IS-8042-2015",
+    "std:IS-18189-2023",
+    "std:IS-455-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-12330-1988",
+    "std:IS-269-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G24",
+   "ranked": [
+    "std:IS-16415-2015",
+    "std:IS-8042-2015",
+    "std:IS-18189-2023",
+    "std:IS-12330-1988",
+    "std:IS-1489-2-2015",
+    "std:IS-269-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-455-2015",
+    "std:IS-4031-6-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G25",
+   "ranked": [
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-455-2015",
+    "std:IS-12330-1988",
+    "std:IS-269-2015"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G26",
+   "ranked": [
+    "std:IS-8042-2015",
+    "std:IS-269-2015",
+    "std:IS-12330-1988",
+    "std:IS-1489-2-2015",
+    "std:IS-455-2015",
+    "item:SO-191E-2003:4",
+    "std:IS-18189-2023",
+    "std:IS-1489-1-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G27",
+   "ranked": [
+    "std:IS-12330-1988",
+    "std:IS-455-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-16415-2015",
+    "std:IS-18189-2023",
+    "std:IS-1489-2-2015",
+    "std:IS-269-2015",
+    "std:IS-8042-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G28",
+   "ranked": [
+    "std:IS-18189-2023",
+    "std:IS-16415-2015",
+    "std:IS-269-2015",
+    "std:IS-12330-1988",
+    "std:IS-8042-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G29",
+   "ranked": [
+    "std:IS-8042-2015",
+    "std:IS-16415-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-455-2015",
+    "std:IS-18189-2023",
+    "std:IS-12330-1988",
+    "std:IS-269-2015",
+    "std:IS-1489-1-2015"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.25
+  },
+  {
+   "id": "G30",
+   "ranked": [
+    "std:IS-8042-2015",
+    "std:IS-16415-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-455-2015",
+    "std:IS-269-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-18189-2023",
+    "std:IS-12330-1988",
+    "prov:SO-191E-2003:sample_testing",
+    "prov:SO-191E-2003:inspection_powers"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.25
+  },
+  {
+   "id": "G31",
+   "ranked": [
+    "std:IS-4031-3-1988",
+    "std:IS-8042-2015",
+    "std:IS-269-2015",
+    "std:IS-18189-2023",
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "std:IS-12330-1988",
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-4031-6-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G32",
+   "ranked": [
+    "std:IS-4031-6-1988",
+    "std:IS-18189-2023",
+    "std:IS-4031-3-1988",
+    "std:IS-8042-2015",
+    "std:IS-12330-1988",
+    "std:IS-455-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-269-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G33",
+   "ranked": [
+    "reg:SO-191E-2003",
+    "item:SO-191E-2003:4",
+    "item:SO-191E-2003:6",
+    "item:SO-191E-2003:7",
+    "item:SO-191E-2003:5",
+    "item:SO-191E-2003:2",
+    "item:SO-191E-2003:12",
+    "prov:SO-191E-2003:export_exemption",
+    "item:SO-191E-2003:10",
+    "item:SO-191E-2003:11"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G34",
+   "ranked": [
+    "std:IS-18189-2023",
+    "std:IS-269-2015",
+    "std:IS-12330-1988",
+    "std:IS-16415-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-8042-2015",
+    "std:IS-455-2015",
+    "std:IS-1489-1-2015",
+    "prov:SO-191E-2003:temporary_permit",
+    "reg:SO-191E-2003"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.1111111111111111
+  },
+  {
+   "id": "G35",
+   "ranked": [
+    "std:IS-1417-2016",
+    "std:IS-18189-2023",
+    "std:IS-1786-2008",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "reg:SO-205E-2020",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:SO-205E-2020:in_force",
+    "item:SO-3716E-2024:41",
+    "prov:BIS-Hallmarking-Brief-2026:invoice"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G36",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "prov:SO-205E-2020:in_force",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:SO-5997E-2026:district_list",
+    "reg:SO-5997E-2026",
+    "prov:SO-205E-2020:exemption_under_2g"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G37",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:in_force",
+    "prov:SO-5997E-2026:district_list",
+    "prov:SO-205E-2020:exemption_in_transit_to_ahc",
+    "prov:SO-205E-2020:enforcement",
+    "prov:BIS-Act-2016:penalty_hallmark_prison",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "law:BIS-HM-Regs-2018"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G38",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "prov:SO-205E-2020:exemption_bullion",
+    "prov:SO-205E-2020:in_force",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "ref:BIS-Old-Gold-Testing"
+   ],
+   "hit1": true,
+   "hit3": false,
+   "rr": 1.0
+  },
+  {
+   "id": "G39",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "reg:SO-205E-2020",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:BIS-Act-2016:penalty_hallmark_prison",
+    "ref:BIS-Old-Gold-Testing"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G40",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "prov:SO-205E-2020:exemption_bullion",
+    "prov:SO-205E-2020:in_force",
+    "reg:SO-205E-2020",
+    "prov:BIS-Rules-2018:compensation_gold",
+    "law:BIS-HM-Regs-2018:A2022",
+    "prov:SO-205E-2020:enforcement",
+    "law:BIS-HM-Regs-2018:A2026"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G41",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:SO-205E-2020:exemption_under_2g",
+    "reg:SO-205E-2020",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:SO-205E-2020:in_force"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.2
+  },
+  {
+   "id": "G42",
+   "ranked": [
+    "std:IS-1417-2016",
+    "std:IS-16415-2015",
+    "std:IS-12330-1988",
+    "std:IS-1786-2008",
+    "std:IS-432-1-2026",
+    "std:IS-455-2015",
+    "prov:BIS-Rules-2018:compensation_gold",
+    "prov:BIS-Rules-2018:compensation_how_to_apply",
+    "prov:BIS-Rules-2018:compensation_amount",
+    "prov:BIS-Act-2016:compensation_for_injury"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.14285714285714285
+  },
+  {
+   "id": "G43",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_min_consignment",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_per_article",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "law:BIS-HM-Regs-2018:A2026",
+    "reg:SO-205E-2020",
+    "prov:BIS-HM-Regs-2018:A2026:fee_silver_min_consignment",
+    "prov:BIS-HM-Regs-2018:A2026:fee_silver_per_article",
+    "law:BIS-HM-Regs-2018:A2022",
+    "prov:BIS-HM-Regs-2018:A2026:levy_gold_per_article"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G44",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime",
+    "law:BIS-HM-Regs-2018:A2021",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-Act-2016:no_sale_without_certification",
+    "prov:BIS-HM-Regs-2018:A2021:corporate_registration",
+    "reg:SO-205E-2020"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G45",
+   "ranked": [
+    "std:IS-1417-2016",
+    "std:IS-4031-5-1988",
+    "std:IS-8042-2015",
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "prov:BIS-Hallmarking-Brief-2026:verify_huid",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "ref:BIS-Old-Gold-Testing",
+    "ref:BIS-HUID-Circular-2021"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.16666666666666666
+  },
+  {
+   "id": "G46",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "ref:BIS-Old-Gold-Testing",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-Old-Gold-Testing:old_gold_sample",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-Old-Gold-Testing:old_gold_fee"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.5
+  },
+  {
+   "id": "G47",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Hallmarking-Brief-2026:exemption_kundan_polki_jadau",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:SO-205E-2020:enforcement",
+    "reg:SO-205E-2020",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime",
+    "prov:SO-205E-2020:in_force",
+    "prov:BIS-Act-2016:no_sale_without_certification",
+    "law:BIS-HM-Regs-2018:A2021",
+    "prov:SO-205E-2020:exemption_bullion"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G48",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:SO-205E-2020:enforcement",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "reg:SO-205E-2020",
+    "prov:BIS-Act-2016:hallmark_certified_outlets",
+    "reg:SO-5997E-2026",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G49",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-5997E-2026:district_list",
+    "prov:SO-205E-2020:in_force",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-Act-2016:hallmark_only_recognised_centres",
+    "prov:SO-205E-2020:enforcement",
+    "prov:BIS-Act-2016:penalty_hallmark_prison",
+    "prov:BIS-Act-2016:hallmark_certified_outlets",
+    "law:BIS-HM-Regs-2018",
+    "reg:SO-205E-2020"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.5
+  },
+  {
+   "id": "G50",
+   "ranked": [
+    "prov:BIS-Act-2016:no_sale_without_isi",
+    "prov:BIS-Act-2016:penalty_isi_prison",
+    "item:SO-3716E-2024:129",
+    "item:SO-3716E-2024:24",
+    "item:SO-3716E-2024:90",
+    "item:SO-3716E-2024:98",
+    "item:SO-3716E-2024:106",
+    "prov:BIS-Act-2016:compulsory_certification_power",
+    "item:SO-3716E-2024:127",
+    "item:SO-3716E-2024:137"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.5
+  },
+  {
+   "id": "G51",
+   "ranked": [
+    "std:IS-1786-2008",
+    "prov:BIS-Act-2016:no_false_claims",
+    "prov:BIS-Act-2016:recall_and_remedies",
+    "prov:BIS-Act-2016:no_sale_without_isi",
+    "prov:BIS-Act-2016:penalty_isi_prison",
+    "prov:BIS-Act-2016:seller_duties",
+    "prov:BIS-Act-2016:compulsory_certification_power",
+    "prov:BIS-Act-2016:compensation_for_injury",
+    "item:SO-3716E-2024:93",
+    "item:SO-3716E-2024:86"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G52",
+   "ranked": [
+    "std:IS-269-2015",
+    "std:IS-455-2015",
+    "std:IS-16415-2015",
+    "std:IS-8042-2015",
+    "std:IS-1786-2008",
+    "std:IS-18189-2023",
+    "std:IS-432-1-2026",
+    "std:IS-2062-1-2025",
+    "std:IS-1417-2016",
+    "prov:BIS-Rules-2018:standards_voluntary_unless_mandated"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.1
+  },
+  {
+   "id": "G57",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  }
+ ],
+ "bge_base": [
+  {
+   "id": "G01",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G02",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025",
+    "std:IS-2062-2011",
+    "item:SO-3716E-2024:47"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G03",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G04",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G05",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-432-1-2026"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G06",
+   "ranked": [
+    "std:IS-1786-2008",
+    "item:SO-3716E-2024:105"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G07",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-432-1-2026",
+    "reg:SO-191E-2003",
+    "prov:BIS-Act-2016:compulsory_certification_power",
+    "prov:BIS-Act-2016:no_sale_without_isi",
+    "item:SO-3716E-2024:59",
+    "item:SO-191E-2003:10",
+    "item:SO-191E-2003:1",
+    "item:SO-3716E-2024:27",
+    "item:SO-191E-2003:7"
+   ],
+   "hit1": true,
+   "hit3": false,
+   "rr": 1.0
+  },
+  {
+   "id": "G08",
+   "ranked": [
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G09",
+   "ranked": [
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G10",
+   "ranked": [
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G11",
+   "ranked": [
+    "std:IS-2062-1-2025",
+    "std:IS-2062-2011",
+    "item:SO-3716E-2024:47",
+    "item:SO-3716E-2024:17"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G12",
+   "ranked": [
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G13",
+   "ranked": [
+    "std:IS-432-1-2026",
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G14",
+   "ranked": [
+    "reg:SO-3716E-2024",
+    "item:SO-3716E-2024:88",
+    "item:SO-3716E-2024:105",
+    "item:SO-3716E-2024:97",
+    "item:SO-3716E-2024:81",
+    "item:SO-3716E-2024:110",
+    "item:SO-3716E-2024:59",
+    "item:SO-3716E-2024:96",
+    "item:SO-3716E-2024:61",
+    "item:SO-3716E-2024:95"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G15",
+   "ranked": [
+    "item:SO-3716E-2024:51",
+    "item:SO-3716E-2024:53",
+    "item:SO-3716E-2024:96",
+    "item:SO-3716E-2024:52",
+    "item:SO-3716E-2024:92",
+    "item:SO-3716E-2024:93",
+    "item:SO-3716E-2024:50",
+    "item:SO-3716E-2024:97",
+    "item:SO-3716E-2024:49",
+    "item:SO-3716E-2024:95"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G16",
+   "ranked": [
+    "reg:SO-574E-2024",
+    "item:SO-3716E-2024:85",
+    "item:SO-3716E-2024:81",
+    "item:SO-3716E-2024:61",
+    "item:SO-3716E-2024:83",
+    "reg:SO-3300E-2026",
+    "item:SO-3716E-2024:128",
+    "item:SO-3716E-2024:24",
+    "item:SO-3716E-2024:99",
+    "reg:SO-5134E-2025"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G17",
+   "ranked": [
+    "std:IS-2062-1-2025",
+    "reg:SO-5134E-2025",
+    "reg:SO-3300E-2026",
+    "std:IS-455-2015",
+    "item:SO-3716E-2024:83",
+    "item:SO-3716E-2024:98",
+    "item:SO-3716E-2024:47",
+    "item:SO-3716E-2024:123",
+    "item:SO-3716E-2024:25",
+    "reg:SO-574E-2024"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G18",
+   "ranked": [
+    "std:IS-269-2015",
+    "std:IS-8042-2015",
+    "std:IS-455-2015",
+    "std:IS-12330-1988",
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015",
+    "std:IS-18189-2023"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G19",
+   "ranked": [
+    "std:IS-269-2015",
+    "std:IS-455-2015",
+    "std:IS-12330-1988",
+    "std:IS-16415-2015",
+    "std:IS-8042-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-18189-2023"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G20",
+   "ranked": [
+    "std:IS-269-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-8042-2015",
+    "std:IS-455-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-12330-1988",
+    "std:IS-18189-2023",
+    "std:IS-16415-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G21",
+   "ranked": [
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G22",
+   "ranked": [
+    "std:IS-455-2015",
+    "std:IS-16415-2015",
+    "std:IS-18189-2023",
+    "std:IS-269-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-12330-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G23",
+   "ranked": [
+    "std:IS-8042-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-12330-1988",
+    "std:IS-18189-2023",
+    "std:IS-269-2015",
+    "std:IS-4031-3-1988"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.3333333333333333
+  },
+  {
+   "id": "G24",
+   "ranked": [
+    "std:IS-16415-2015",
+    "std:IS-12330-1988",
+    "std:IS-8042-2015",
+    "std:IS-18189-2023",
+    "std:IS-269-2015",
+    "std:IS-455-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-4031-6-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G25",
+   "ranked": [
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-269-2015",
+    "std:IS-18189-2023",
+    "std:IS-12330-1988",
+    "std:IS-455-2015",
+    "std:IS-8042-2015",
+    "std:IS-16415-2015"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G26",
+   "ranked": [
+    "std:IS-8042-2015",
+    "std:IS-269-2015",
+    "std:IS-12330-1988",
+    "item:SO-191E-2003:4",
+    "std:IS-18189-2023",
+    "item:SO-191E-2003:8",
+    "std:IS-4031-3-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G27",
+   "ranked": [
+    "std:IS-12330-1988",
+    "std:IS-18189-2023",
+    "std:IS-16415-2015",
+    "std:IS-269-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-455-2015",
+    "std:IS-1489-1-2015",
+    "prov:SO-191E-2003:scope"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G28",
+   "ranked": [
+    "std:IS-18189-2023",
+    "std:IS-269-2015",
+    "std:IS-455-2015",
+    "std:IS-16415-2015",
+    "std:IS-12330-1988",
+    "std:IS-1489-2-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G29",
+   "ranked": [
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "std:IS-8042-2015",
+    "std:IS-269-2015",
+    "std:IS-18189-2023",
+    "std:IS-12330-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G30",
+   "ranked": [
+    "std:IS-8042-2015",
+    "std:IS-16415-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-455-2015",
+    "std:IS-269-2015",
+    "std:IS-18189-2023",
+    "std:IS-12330-1988",
+    "prov:SO-191E-2003:sample_testing",
+    "prov:SO-191E-2003:inspection_powers"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.25
+  },
+  {
+   "id": "G31",
+   "ranked": [
+    "std:IS-4031-3-1988",
+    "std:IS-8042-2015",
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "std:IS-269-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-4031-6-1988",
+    "std:IS-4031-4-1988",
+    "std:IS-12330-1988",
+    "std:IS-4031-5-1988"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G32",
+   "ranked": [
+    "std:IS-4031-6-1988",
+    "std:IS-4031-4-1988",
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-18189-2023",
+    "std:IS-12330-1988",
+    "std:IS-455-2015",
+    "std:IS-4031-3-1988",
+    "std:IS-269-2015",
+    "std:IS-16415-2015"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G33",
+   "ranked": [
+    "std:IS-18189-2023",
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-8042-2015",
+    "std:IS-269-2015",
+    "std:IS-455-2015",
+    "std:IS-16415-2015",
+    "std:IS-4031-6-1988",
+    "reg:SO-191E-2003",
+    "prov:SO-191E-2003:temporary_permit"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.1111111111111111
+  },
+  {
+   "id": "G34",
+   "ranked": [
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-18189-2023",
+    "std:IS-8042-2015",
+    "std:IS-12330-1988",
+    "std:IS-455-2015",
+    "std:IS-16415-2015",
+    "std:IS-269-2015",
+    "prov:SO-191E-2003:temporary_permit",
+    "prov:SO-191E-2003:no_sale_without_isi"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.1111111111111111
+  },
+  {
+   "id": "G35",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:SO-205E-2020:in_force",
+    "reg:SO-205E-2020",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime",
+    "prov:BIS-HUID-Circular-2021:huid_marking"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G36",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime",
+    "prov:SO-205E-2020:in_force",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:SO-205E-2020:exemption_bullion"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G37",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-5997E-2026:district_list",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:SO-205E-2020:exemption_in_transit_to_ahc",
+    "law:BIS-HM-Regs-2018",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:SO-205E-2020:in_force",
+    "reg:SO-5997E-2026",
+    "prov:SO-205E-2020:exemption_bullion"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G38",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:exemption_bullion",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "ref:BIS-Old-Gold-Testing",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:BIS-Hallmarking-Brief-2026:invoice"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G39",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:SO-205E-2020:exemption_under_2g",
+    "ref:BIS-Old-Gold-Testing",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:SO-205E-2020:exemption_gold_thread"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G40",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:exemption_bullion",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_min_consignment",
+    "prov:SO-205E-2020:exemption_under_2g",
+    "prov:SO-205E-2020:in_force",
+    "prov:SO-205E-2020:exemption_medical_scientific"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  },
+  {
+   "id": "G41",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:exemption_under_2g",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:SO-205E-2020:exemption_bullion",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:SO-205E-2020:exemption_medical_scientific"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G42",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Rules-2018:compensation_gold",
+    "std:IS-1786-2008",
+    "prov:BIS-Rules-2018:compensation_how_to_apply",
+    "prov:BIS-Old-Gold-Testing:old_gold_fee",
+    "prov:BIS-Act-2016:penalty_hallmark_fine",
+    "prov:BIS-Act-2016:penalty_isi_fine_first",
+    "prov:BIS-Rules-2018:compensation_amount",
+    "law:BIS-HM-Regs-2018:A2026",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.5
+  },
+  {
+   "id": "G43",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_min_consignment",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_per_article",
+    "prov:BIS-HM-Regs-2018:A2026:fee_silver_per_article",
+    "prov:BIS-HM-Regs-2018:A2026:fee_silver_min_consignment",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:SO-205E-2020:exemption_under_2g",
+    "law:BIS-HM-Regs-2018:A2026",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G44",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:SO-205E-2020:exemption_in_transit_to_ahc",
+    "reg:SO-205E-2020",
+    "prov:BIS-Act-2016:no_sale_without_certification",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_per_article"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G45",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Hallmarking-Brief-2026:verify_huid",
+    "ref:BIS-Old-Gold-Testing",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "ref:BIS-Hallmarking-Brief-2026",
+    "ref:BIS-HUID-Circular-2021"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G46",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "ref:BIS-Old-Gold-Testing",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-Old-Gold-Testing:old_gold_sample",
+    "prov:BIS-Old-Gold-Testing:old_gold_fee",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-Rules-2018:compensation_gold"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.5
+  },
+  {
+   "id": "G47",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Hallmarking-Brief-2026:exemption_kundan_polki_jadau",
+    "prov:SO-205E-2020:exemption_in_transit_to_ahc",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:SO-205E-2020:exemption_medical_scientific",
+    "prov:SO-205E-2020:exemption_export",
+    "prov:SO-205E-2020:exemption_bullion",
+    "prov:SO-205E-2020:exemption_unfinished",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G48",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "reg:SO-205E-2020",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "reg:SO-5997E-2026",
+    "ref:BIS-Old-Gold-Testing",
+    "prov:SO-205E-2020:exemption_gold_thread",
+    "prov:SO-205E-2020:exemption_bullion"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "rr": 0.5
+  },
+  {
+   "id": "G49",
+   "ranked": [
+    "std:IS-1417-2016",
+    "prov:SO-5997E-2026:district_list",
+    "prov:SO-205E-2020:in_force",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:BIS-Act-2016:hallmark_only_recognised_centres",
+    "law:BIS-HM-Regs-2018",
+    "ref:BIS-Hallmarking-Brief-2026",
+    "prov:SO-205E-2020:exemption_in_transit_to_ahc",
+    "reg:SO-205E-2020",
+    "prov:BIS-Act-2016:hallmark_certified_outlets"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.5
+  },
+  {
+   "id": "G50",
+   "ranked": [
+    "prov:BIS-Act-2016:no_sale_without_isi",
+    "reg:SO-3716E-2024",
+    "prov:BIS-Act-2016:compulsory_certification_power",
+    "prov:BIS-Act-2016:penalty_isi_prison",
+    "reg:SO-574E-2024",
+    "item:SO-3716E-2024:127",
+    "item:SO-3716E-2024:150",
+    "item:SO-3716E-2024:24",
+    "prov:SO-191E-2003:temporary_permit",
+    "item:SO-3716E-2024:133"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.25
+  },
+  {
+   "id": "G51",
+   "ranked": [
+    "std:IS-1786-2008",
+    "prov:BIS-Act-2016:no_false_claims",
+    "prov:BIS-Act-2016:compensation_for_injury",
+    "prov:BIS-Act-2016:recall_and_remedies",
+    "prov:BIS-Act-2016:no_sale_without_isi",
+    "prov:BIS-Rules-2018:compensation_amount",
+    "prov:BIS-Act-2016:penalty_isi_prison",
+    "prov:BIS-Act-2016:compulsory_certification_power",
+    "prov:BIS-Rules-2018:inspection_anywhere",
+    "prov:BIS-Act-2016:seller_duties"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.0
+  },
+  {
+   "id": "G52",
+   "ranked": [
+    "std:IS-2062-1-2025",
+    "std:IS-16415-2015",
+    "std:IS-269-2015",
+    "std:IS-1786-2008",
+    "std:IS-1489-1-2015",
+    "std:IS-8042-2015",
+    "std:IS-432-1-2026",
+    "std:IS-1489-2-2015",
+    "std:IS-455-2015",
+    "prov:BIS-Rules-2018:standards_voluntary_unless_mandated"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "rr": 0.1
+  },
+  {
+   "id": "G57",
+   "ranked": [
+    "std:IS-1786-2008"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "rr": 1.0
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-# Golden question set — draft-1
+# Golden question set — draft-2
 
 Generated from `eval/golden.json` by `python -m friday.eval check`. Edit the JSON, not this file.
 For each question: is it worded like a real user? Is the answer key right and complete?
@@ -78,15 +78,17 @@ For each question: is it worded like a real user? Is the answer key right and co
   - Intent: limit · Records (all): `std:IS-455-2015`
   - Must say: 25% to 70%
 - [ ] **G23** “How long is a bag of cement good for after packing?”
-  - Intent: explain · Records (any): `std:IS-269-2015`, `std:IS-1489-1-2015`, `std:IS-455-2015`, `std:IS-16415-2015`
+  - Intent: explain · Records (any): `std:IS-269-2015`, `std:IS-455-2015`, `std:IS-1489-1-2015`, `std:IS-1489-2-2015`, `std:IS-8042-2015`, `std:IS-16415-2015`, `std:IS-18189-2023`
   - Must say: best before 3 months
+  - Note: Every 2015-era cement standard has the 3-month best-before rule; IS 12330 (1988) does not.
 - [ ] **G24** “What strength should composite cement reach at 3 days?”
   - Intent: limit · Records (all): `std:IS-16415-2015`
   - Must say: at least 23 MPa
   - Must not say: 16 MPa
 - [ ] **G25** “What fineness must PPC cement have?”
-  - Intent: limit · Records (all): `std:IS-1489-1-2015`
+  - Intent: limit · Records (any): `std:IS-1489-1-2015`, `std:IS-1489-2-2015`
   - Must say: at least 300 m²/kg
+  - Note: Both IS 1489 parts are PPC and both require 300 m²/kg.
 - [ ] **G26** “Why is white cement white? Is iron oxide limited?”
   - Intent: limit · Records (all): `std:IS-8042-2015`
   - Must say: iron oxide at most 1.0%; whiteness at least 70%
@@ -97,11 +99,13 @@ For each question: is it worded like a real user? Is the answer key right and co
   - Intent: explain · Records (all): `std:IS-18189-2023`
   - Must say: calcined clay 10 to 35%; limestone 5 to 20%
 - [ ] **G29** “How much cement should a bag contain, and how short can it be?”
-  - Intent: limit · Records (any): `std:IS-269-2015`, `std:IS-1489-1-2015`, `std:IS-455-2015`
+  - Intent: limit · Records (any): `std:IS-269-2015`, `std:IS-455-2015`, `std:IS-1489-1-2015`, `std:IS-1489-2-2015`, `std:IS-8042-2015`, `std:IS-16415-2015`, `std:IS-18189-2023`, `std:IS-12330-1988`
   - Must say: 50 kg; no bag more than 4% short
+  - Note: Bag mass and shortfall rules are the same in every cement standard.
 - [ ] **G30** “If I get cement tested independently, who pays for the test?”
-  - Intent: remedy · Records (any): `std:IS-269-2015`, `std:IS-1489-1-2015`, `std:IS-455-2015`
+  - Intent: remedy · Records (any): `std:IS-269-2015`, `std:IS-455-2015`, `std:IS-1489-1-2015`, `std:IS-1489-2-2015`, `std:IS-8042-2015`, `std:IS-16415-2015`, `std:IS-18189-2023`
   - Must say: manufacturer pays if it fails; purchaser pays if it complies
+  - Note: The independent-testing cost rule is in every 2015-era cement standard.
 - [ ] **G31** “How is cement soundness tested?”
   - Intent: process · Records (all): `std:IS-4031-3-1988`
   - Must say: Le-Chatelier; autoclave; boiled for 3 hours

@@ -1,0 +1,34 @@
+from friday.eval.retrieval import ModelResult, QuestionResult, pick_winner, score_question
+from friday.retrieval.search import group
+
+
+def test_group_scores_best_plus_next_two():
+    hits = [
+        ("p1", "requirement", "A", "standard", 0.9),
+        ("p2", "clause", "A", "standard", 0.5),
+        ("p3", "clause", "A", "standard", 0.3),
+        ("p4", "summary", "B", "standard", 0.95),
+    ]
+    ranked = group(hits)
+    assert ranked[0].record_id == "A"  # 0.9 + 0.3 * mean(0.5, 0.3) = 1.02 beats B's single 0.95
+    assert round(ranked[0].score, 3) == 1.02 and round(ranked[1].score, 3) == 0.95
+
+
+def test_score_question_all_and_any():
+    q = {"id": "G", "expect_records": ["X", "Y"], "match": "all"}
+    assert score_question(q, ["X", "Z", "Y"]).hit3 and not score_question(q, ["X", "Z", "W", "Y"]).hit3
+    q_any = dict(q, match="any")
+    r = score_question(q_any, ["Z", "Y"])
+    assert r.hit3 and not r.hit1 and r.rr == 0.5
+
+
+def _res(model, hit1):
+    return ModelResult(model, [QuestionResult("G", [], h, h, float(h)) for h in hit1])
+
+
+def test_pick_winner_prefers_local_within_margin():
+    local = {"bge"}
+    api_slightly_better = [_res("gemini", [1] * 51 + [0] * 49), _res("bge", [1] * 50 + [0] * 50)]
+    assert pick_winner(api_slightly_better, local) == "bge"
+    api_much_better = [_res("gemini", [1] * 60 + [0] * 40), _res("bge", [1] * 50 + [0] * 50)]
+    assert pick_winner(api_much_better, local) == "gemini"

@@ -10,7 +10,13 @@ def main() -> int:
     parser = argparse.ArgumentParser(prog="python -m friday.eval", description="Golden question set.")
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("check", help="check that every answer key is grounded in the dataset")
+    p_r = sub.add_parser("retrieval", help="score search on the golden set for each embedding model (needs Neo4j)")
+    p_r.add_argument("models", nargs="*", help="model keys (default: all embedded models)")
+    p_r.add_argument("--scorings", default="d11", help="comma list of record scorings: d11,best,d11_fill")
     args = parser.parse_args()
+
+    if args.cmd == "retrieval":
+        return run_retrieval(args.models, tuple(args.scorings.split(",")))
 
     if args.cmd == "check":
         golden = load_golden()
@@ -29,6 +35,53 @@ def main() -> int:
         print(f"review sheet: {sheet}")
         return 1 if errors else 0
     return 1
+
+
+def run_retrieval(model_keys: list[str], scorings: tuple[str, ...] = ("d11",)) -> int:
+    import datetime as dt
+    import json
+
+    from neo4j import GraphDatabase
+
+    from friday.config.settings import load_settings
+    from friday.eval.retrieval import pick_winner, run_model
+    from friday.retrieval.embedders import MODELS, Embedder
+
+    golden = load_golden()
+    questions = [q for q in golden["questions"] if q["expect_records"]]
+    keys = model_keys or list(MODELS)
+    s = load_settings()
+    results = []
+    with GraphDatabase.driver(s.neo4j_uri, auth=(s.neo4j_user, s.neo4j_password)) as d, d.session() as ses:
+        for k in keys:
+            results += run_model(ses, k, Embedder(MODELS[k]), questions, scorings)
+    local = {r.model for r in results if MODELS[r.model.split("/")[0]].kind == "local"}
+    winner = pick_winner(results, local)
+    lines = [
+        f"# Retrieval on the golden set ({golden['version']}, {len(questions)} in-scope questions)",
+        "",
+        "| Model | hit@1 | hit@3 | MRR | s/query |",
+        "|---|---|---|---|---|",
+    ]
+    for r in results:
+        mark = " ✅" if r.model == winner else ""
+        lines.append(
+            f"| {r.model}{mark} | {r.metric('hit1')} | {r.metric('hit3')} | {r.metric('rr')} | {r.seconds_per_query} |"
+        )
+    lines += ["", f"Winner by D-68: **{winner}**", "", "## Misses (hit@3 failed)", ""]
+    for r in results:
+        miss = [q for q in r.results if not q.hit3]
+        lines.append(f"- **{r.model}**: " + (", ".join(f"{q.id} → {q.ranked[:3]}" for q in miss) or "none"))
+    out_dir = GOLDEN.parent / "results"
+    out_dir.mkdir(exist_ok=True)
+    stamp = dt.date.today().isoformat()
+    (out_dir / f"retrieval-{stamp}.md").write_text("\n".join(lines) + "\n")
+    (out_dir / f"retrieval-{stamp}.json").write_text(
+        json.dumps({r.model: [q.__dict__ for q in r.results] for r in results}, indent=1)
+    )
+    print("\n".join(lines[: len(results) + 6]))
+    print(f"report: {out_dir / f'retrieval-{stamp}.md'}")
+    return 0
 
 
 if __name__ == "__main__":

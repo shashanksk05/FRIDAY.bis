@@ -321,6 +321,14 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-66 Searchable records — Decided: **standards, provisions, QCO entries and orders** ★
 - Each law provision, each QCO entry and each order/regulation is its own findable record, besides standards. Options: ★ This · Standards + provisions · Standards only.
 
+## K. Search (2026-12-11)
+
+### D-67 Embedding candidates — Decided: **bge-small-en-v1.5, e5-small-v2, bge-base-en-v1.5 (local) and gemini-embedding-001 (API)**
+- Multi-select; the owner picked all four. Scored on the golden set (hit@1, hit@3, MRR) through the real Neo4j vector index, one vector property and index per model, so evaluation and production use the same scoring path (lesson of D-08).
+
+### D-68 Tie-break — Decided: **prefer a local model unless an API model wins by more than 2 points of hit@1** ★
+- Options: ★ Prefer local within 2 points · Highest hit@1 then hit@3 · Smallest model within 2 points. Keeps search offline, free and key-less when scores are close.
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 

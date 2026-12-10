@@ -168,6 +168,7 @@ def build_parts(
             sources = [s["source_id"]] + sorted(set(amend_sources.get(sid, [])) - {s["source_id"]})
             parts += clause_parts(sid, label, sources, extracted)
 
+    standards = {s["id"]: s for s in tables.get("standards", [])}
     regs = {r["id"]: r for r in tables.get("regulations", [])}
     for r in regs.values():
         parts.append(
@@ -206,6 +207,9 @@ def build_parts(
         if it["exclusions"]:
             text += f" ({it['exclusions']})"
         text += f". ISI mark compulsory from {it['in_force_from'] or it['in_force_text']}."
+        std = standards.get(it["standard_ref"])
+        if std:  # everyday words for the product, e.g. "beams, angles, channels, plates"
+            text += f" Standard: {standard_label(std)}, {std['plain_name'].rstrip('., ')}."
         for d in deferrals.get(it["id"], []):
             order = regs.get(d["from_id"], {}).get("number", d["from_id"])
             text += f" Not enforced from {d['valid_from']} until {d['valid_until']} ({order})."
