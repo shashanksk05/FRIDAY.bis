@@ -76,7 +76,7 @@ class GeminiClient:
             try:
                 return self._api().models.generate_content(model=model, contents=prompt, config=config)
             except errors.ClientError as e:
-                if e.code != 429:
+                if e.code != 429 or "per day" in str(e):  # a daily cap will not clear by waiting
                     raise
                 delay = re.search(r"retry in ([\d.]+)s", str(e))
                 time.sleep(min(MAX_429_WAIT, float(delay.group(1)) + 1 if delay else 30))

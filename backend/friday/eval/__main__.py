@@ -15,10 +15,11 @@ def main() -> int:
     p_r.add_argument("--scorings", default="best", help="comma list of record scorings: d11,best,d11_fill")
     p_i = sub.add_parser("intent", help="score the intent step on the golden labels (uses Gemini quota)")
     p_i.add_argument("--models", default="gemini-3.5-flash-lite,gemini-3.5-flash")
+    p_i.add_argument("--sample", type=int, help="score a fixed sample of N questions (saves quota)")
     args = parser.parse_args()
 
     if args.cmd == "intent":
-        return run_intent_eval(args.models.split(","))
+        return run_intent_eval(args.models.split(","), args.sample)
 
     if args.cmd == "retrieval":
         return run_retrieval(args.models, tuple(args.scorings.split(",")))
@@ -89,33 +90,39 @@ def run_retrieval(model_keys: list[str], scorings: tuple[str, ...] = ("d11",)) -
     return 0
 
 
-def run_intent_eval(models: list[str]) -> int:
+def run_intent_eval(models: list[str], n: int | None = None) -> int:
     import datetime as dt
     import json
 
-    from friday.eval.intent import run_intent
+    from friday.eval.intent import run_intent, sample
     from friday.llm.client import GeminiClient
 
     golden = load_golden()
     client = GeminiClient()
-    results = [run_intent(client, golden["questions"], m) for m in models]
+    questions = sample(golden["questions"], n)
+    res_dir = GOLDEN.parent / "results"
+    tag = f"-sample{n}" if n else ""
+    results = [run_intent(client, questions, m, res_dir / f"intent-progress-{m}{tag}.jsonl") for m in models]
     lines = [
         f"# Intent step on the golden set ({golden['version']}, {len(golden['questions'])} questions)",
         "",
-        "| Model | valid JSON | intent | category | median ms |",
-        "|---|---|---|---|---|",
+        "| Model | scored | not scored (quota) | valid JSON | intent | category | median ms |",
+        "|---|---|---|---|---|---|---|",
     ]
     for r in results:
         lines.append(
-            f"| {r['model']} | {r['valid_json']} | {r['intent_acc']} | {r['category_acc']} | {r['median_ms']} |"
+            f"| {r['model']} | {r['scored']} | {r['pending']} | {r['valid_json']} | {r['intent_acc']} | "
+            f"{r['category_acc']} | {r['median_ms']} |"
         )
     lines += ["", "## Wrong intents", ""]
     for r in results:
         bad = [
-            f"{x['id']} {x['want_intent']}→{x['got_intent']}" for x in r["rows"] if x["want_intent"] != x["got_intent"]
+            f"{x['id']} {x['want_intent']}→{x['got_intent']}"
+            for x in r["rows"]
+            if not x["quota"] and x["want_intent"] != x["got_intent"]
         ]
         lines.append(f"- **{r['model']}**: " + (", ".join(bad) or "none"))
-    out = GOLDEN.parent / "results" / f"intent-{dt.date.today().isoformat()}"
+    out = res_dir / f"intent-{dt.date.today().isoformat()}{tag}"
     out.parent.mkdir(exist_ok=True)
     out.with_suffix(".md").write_text("\n".join(lines) + "\n")
     out.with_suffix(".json").write_text(json.dumps(results, indent=1))
