@@ -456,6 +456,16 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 - Colours: teal `#0F3B3A` (hero, top bar, primary actions), amber `#E0A526` (send button, highlights), page `#F7F9F8`, text `#12201F`. Family colours in the graph stay as D-91. Options: Steel blue + gold · Cement + terracotta · ★ (chosen) Deep teal + amber.
 - Below the hero: how FRIDAY answers, what it covers, and once a question is asked, the steps, the verdict card and the source panel, centred.
 
+### D-102 Analyze as one chat thread (owner, 2026-12-11; amends D-17, D-96, D-101)
+- Owner: "when a query is asked, i dont want to show the process of how the answer is retrieved … remove the sources part next to the answer box … in one session multiple questions can be asked and it should be one after the other."
+- While answering: the typed question in a bubble and one line "FRIDAY is finding the answer…" with Stop; no pipeline steps, and no "How we checked" list on the card. The live step list of D-17 is dropped from the page (the steps are still in the trace).
+- No side source panel: "Why we're sure" stays inside the card as a plain list (document, page, clause).
+- After the first question: one thread, oldest first, each question in a bubble above its card; the ask bar is docked at the bottom.
+- The FRIDAY logo goes home (the hero) and keeps the conversation, with "Back to your conversation" (★). The hero's line about cement, steel and gold was removed.
+- Every click has a ~200 ms fade or slide (★ subtle); off with reduced motion.
+- The pending bubble shows the typed words until the answer arrives, then the server's redacted question (owner's choice; relaxes the "never show the raw question" rule while a question is in flight).
+- Stop ends the wait in the page and gives the question back; the server still finishes it (backend cancel skipped for now).
+
 ---
 
 ## Still to decide (ask the owner)

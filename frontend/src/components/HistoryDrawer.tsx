@@ -1,4 +1,6 @@
 // This conversation's questions (redacted versions only, D-87), newest first.
+import { cn } from "@/lib/cn";
+import { useExit } from "@/lib/useExit";
 import { scrollBehavior } from "@/lib/motion";
 import { useEffect, useRef } from "react";
 import { Network, X } from "lucide-react";
@@ -22,7 +24,8 @@ export function HistoryDrawer() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open, setOpen]);
 
-  if (!open) return null;
+  const { render, leaving } = useExit(open);
+  if (!render) return null;
   const goTo = (key: string) => {
     setOpen(false);
     setTab("analyze");
@@ -35,12 +38,12 @@ export function HistoryDrawer() {
 
   return (
     <div className="fixed inset-0 z-40" role="presentation">
-      <div className="absolute inset-0 bg-ink/20" onClick={() => setOpen(false)} aria-hidden />
+      <div className={cn("absolute inset-0 bg-ink/20", leaving ? "animate-fade-out" : "animate-fade-in")} onClick={() => setOpen(false)} aria-hidden />
       <aside
         role="dialog"
         aria-modal="true"
         aria-labelledby="history-title"
-        className="absolute top-0 right-0 bottom-0 flex w-[420px] flex-col border-l border-rule bg-surface shadow-float"
+        className={cn("absolute top-0 right-0 bottom-0 flex w-[420px] flex-col border-l border-rule bg-surface shadow-float", leaving ? "animate-slide-out-right" : "animate-slide-in-right")}
       >
         <div className="flex h-12 shrink-0 items-center justify-between border-b border-rule px-5">
           <h2 id="history-title" className="text-ui font-semibold text-ink">

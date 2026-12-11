@@ -32,9 +32,16 @@ interface AppState {
   graphSel: Selection | null; // Knowledge Graph tab node panel
   questionFilter: number | null; // Conversation view: null = all
   answerFocus: string | null; // which answer "This answer" shows (key); null = latest
+  home: boolean; // the hero is shown although a conversation exists (logo click)
+  pendingText: string | null; // the typed question, shown only while it is being answered (owner's choice)
+  draft: string | null; // a question handed back to the ask box after Stop or a failure
+  started: boolean; // a question was asked in this conversation: stay in the chat view
+  takeDraft: () => string | null;
 
   dispatch: (a: AskAction) => void;
   submit: (question: string) => Promise<void>;
+  goHome: () => void;
+  leaveHome: () => void;
   stop: () => void;
   newConversation: () => Promise<void>;
   setTab: (t: Tab) => void;
@@ -65,6 +72,15 @@ export const useApp = create<AppState>((set, get) => ({
   graphSel: null,
   questionFilter: null,
   answerFocus: null,
+  home: false,
+  pendingText: null,
+  draft: null,
+  started: false,
+  takeDraft: () => {
+    const d = get().draft;
+    if (d !== null) set({ draft: null });
+    return d;
+  },
 
   dispatch: (a) => set((s) => ({ ask: askReducer(s.ask, a) })),
 
@@ -76,7 +92,8 @@ export const useApp = create<AppState>((set, get) => ({
     controller = ctrl;
     const { dispatch } = get();
     dispatch({ type: "send", now: Date.now() });
-    set({ sourceSel: null });
+    set({ sourceSel: null, home: false, pendingText: q, draft: null, started: true });
+    let answered = false;
     try {
       await ask(
         { question: q, session_id: get().ask.sessionId },
@@ -87,10 +104,12 @@ export const useApp = create<AppState>((set, get) => ({
             set({ answers: [], sessionGraph: null, questionFilter: null, answerFocus: null });
           }
           if (event.type === "card") {
+            answered = true;
             const card = event.card;
             const key = card.trace_id || `a${Date.now()}`;
             const hasGraph = card.status === "answered" && card.graph?.nodes?.length > 0;
             set((s) => ({
+              pendingText: null,
               answers: [...s.answers, { key, card }],
               graphUnseen: hasGraph && s.tab !== "graph" ? true : s.graphUnseen,
               answerFocus: null,
@@ -111,13 +130,26 @@ export const useApp = create<AppState>((set, get) => ({
         dispatch({ type: "http_error", status: e.status, detail: e.detail, retryAfter: e.retryAfter, now: Date.now() });
       else dispatch({ type: "network_error", now: Date.now() });
     } finally {
-      if (controller === ctrl) controller = null;
+      if (controller === ctrl) {
+        controller = null;
+        // a failed question goes back to the box; an answered one never does (privacy)
+        set({ pendingText: null, draft: answered ? null : q });
+      }
     }
   },
 
+  goHome: () => {
+    set({ home: true, historyOpen: false });
+    get().setTab("analyze");
+    if (typeof window !== "undefined") window.scrollTo({ top: 0 });
+  },
+  leaveHome: () => set({ home: false }),
+
   stop: () => {
+    const back = get().pendingText;
     controller?.abort();
     controller = null;
+    set({ pendingText: null, draft: back });
     get().dispatch({ type: "stopped" });
   },
 
@@ -132,7 +164,7 @@ export const useApp = create<AppState>((set, get) => ({
       sid = null; // the next question opens a session anyway
     }
     get().dispatch({ type: "new_session", sessionId: sid });
-    set({ answers: [], sessionGraph: null, graphUnseen: false, sourceSel: null, graphSel: null, questionFilter: null, answerFocus: null, graphView: "overview", historyOpen: false });
+    set({ answers: [], sessionGraph: null, graphUnseen: false, sourceSel: null, graphSel: null, questionFilter: null, answerFocus: null, graphView: "overview", historyOpen: false, home: false, pendingText: null, started: false });
   },
 
   setTab: (t) => {

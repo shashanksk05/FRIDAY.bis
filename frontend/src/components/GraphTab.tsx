@@ -1,6 +1,6 @@
 // Knowledge Graph tab (D-77, D-86, D-88, D-97): This answer · Conversation · All standards, a legend that
 // filters, search-to-focus, and the read-only node panel.
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ReactFlowProvider, useReactFlow } from "@xyflow/react";
 import { useQuery } from "@tanstack/react-query";
 import { ChevronLeft, Search, X } from "lucide-react";
@@ -13,6 +13,7 @@ import { GraphCanvas } from "@/graph/GraphCanvas";
 import { FAMILY_NAME, isNumberOf, type Family } from "@/graph/model";
 import { familyOfId, useKnownFamilies, useOverview } from "@/graph/useOverview";
 import { cn } from "@/lib/cn";
+import { useExit } from "@/lib/useExit";
 import { focusedAnswer, useApp, type GraphView } from "@/state/store";
 import { RecordDetails } from "./RecordDetails";
 import { Segmented } from "./ui/Segmented";
@@ -76,6 +77,11 @@ function GraphTabInner() {
   const qFilter = useApp((s) => s.questionFilter);
   const setQFilter = useApp((s) => s.setQuestionFilter);
   const sel = useApp((s) => s.graphSel);
+  // keep the last record on screen while its panel slides out
+  const lastSel = useRef(sel);
+  if (sel) lastSel.current = sel;
+  const panel = useExit(!!sel);
+  const panelSel = sel ?? lastSel.current;
   const select = useApp((s) => s.selectGraphNode);
   const setTab = useApp((s) => s.setTab);
   const [openStd, setOpenStd] = useState<GraphNode | null>(null);
@@ -116,10 +122,10 @@ function GraphTabInner() {
   }, [sessionGraph]);
 
   const selNode = useMemo(() => {
-    if (!sel || !built) return undefined;
-    const n = built.nodes.find((x) => x.id === sel.id && x.type === "sheet");
+    if (!panelSel || !built) return undefined;
+    const n = built.nodes.find((x) => x.id === panelSel.id && x.type === "sheet");
     return n ? (n.data as { node: GraphNode }).node : undefined;
-  }, [sel, built]);
+  }, [panelSel, built]);
 
   const focusIds = useMemo(() => {
     if (view === "answer" && answerGraph) return answerGraph.nodes.filter((n) => n.highlight).map((n) => n.id);
@@ -239,7 +245,7 @@ function GraphTabInner() {
             className="h-8 w-full rounded-[4px] border border-control bg-surface pr-2 pl-8 text-ui placeholder:text-muted focus-visible:outline-2"
           />
           {matches.length > 0 && (
-            <ul className="absolute top-9 right-0 left-0 z-20 overflow-hidden rounded-[12px] border border-rule bg-surface shadow-float" role="listbox" aria-label="Matching records">
+            <ul className="absolute top-9 right-0 left-0 z-20 animate-fade-in overflow-hidden rounded-[12px] border border-rule bg-surface shadow-float" role="listbox" aria-label="Matching records">
               {matches.map((m) => (
                 <li key={m.id}>
                   <button
@@ -262,6 +268,7 @@ function GraphTabInner() {
 
       <div className="relative min-h-0 flex-1">
         {shown && !empty && (
+          <div key={`${view}:${openStd?.id ?? ""}`} className="h-full animate-fade-in">
           <GraphCanvas
             nodes={shown.nodes}
             edges={shown.edges}
@@ -272,6 +279,7 @@ function GraphTabInner() {
             backLabel={view === "session" ? `Back to Q${qFilter}` : "Back to answer"}
             ariaLabel={view === "answer" ? "Graph of the records this answer used" : view === "session" ? "Graph of every record this conversation used" : "Overview of every standard, grade and order"}
           />
+          </div>
         )}
         {empty && (
           <div className="grid h-full place-items-center p-8">
@@ -302,7 +310,7 @@ function GraphTabInner() {
             type="button"
             onClick={() => setLegendOpen(true)}
             aria-expanded={false}
-            className="absolute top-4 left-4 flex h-8 items-center gap-2 rounded-full border border-rule bg-surface px-3 text-ui text-ink shadow-float hover:border-control"
+            className="absolute top-4 left-4 flex h-8 animate-fade-in items-center gap-2 rounded-full border border-rule bg-surface px-3 text-ui text-ink shadow-float hover:border-control"
           >
             <span aria-hidden className="flex gap-0.5">
               {FAMILIES.map((f) => (
@@ -313,7 +321,7 @@ function GraphTabInner() {
           </button>
         )}
         {!empty && shown && legendOpen && (
-          <div className="absolute top-4 left-4 w-56 rounded-[12px] border border-rule bg-surface p-3 shadow-float" role="group" aria-label="Legend and filter">
+          <div className="absolute top-4 left-4 w-56 animate-fade-in rounded-[12px] border border-rule bg-surface p-3 shadow-float" role="group" aria-label="Legend and filter">
             <div className="mb-2 flex items-center justify-between">
               <span className="kicker">Legend · click to hide</span>
               <button
@@ -366,9 +374,9 @@ function GraphTabInner() {
           </div>
         )}
 
-        {sel && (
+        {panel.render && panelSel && (
           <aside
-            className="absolute top-0 right-0 bottom-0 z-10 w-[380px] overflow-y-auto border-l border-rule bg-surface p-5 shadow-float"
+            className={cn("absolute top-0 right-0 bottom-0 z-10 w-[380px] overflow-y-auto border-l border-rule bg-surface p-5 shadow-float", panel.leaving ? "animate-slide-out-right" : "animate-slide-in-right")}
             aria-label="Record details"
           >
             <button
@@ -380,11 +388,11 @@ function GraphTabInner() {
               <X className="size-4" />
             </button>
             <RecordDetails
-              key={sel.id}
-              id={sel.id}
-              family={familyOfId(sel.id, known)}
+              key={panelSel.id}
+              id={panelSel.id}
+              family={familyOfId(panelSel.id, known)}
               viewNode={selNode}
-              fallbackTitle={sel.title}
+              fallbackTitle={panelSel.title}
               actions={
                 view === "overview" && !openStd && selNode?.label === "Standard" && (selNode.hidden_children ?? 0) > 0 ? (
                   <button

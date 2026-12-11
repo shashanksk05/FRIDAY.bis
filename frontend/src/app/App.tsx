@@ -44,10 +44,10 @@ export function App() {
         <StartingScreen health={health.data} unreachable={health.isError} />
       ) : (
         <main className="flex-1">
-          <div id="panel-analyze" role="tabpanel" aria-labelledby="tab-analyze" hidden={tab !== "analyze"}>
+          <div id="panel-analyze" role="tabpanel" aria-labelledby="tab-analyze" hidden={tab !== "analyze"} className="animate-fade-in">
             <AnalyzeTab />
           </div>
-          <div id="panel-graph" role="tabpanel" aria-labelledby="tab-graph" hidden={tab !== "graph"} className="h-[calc(100vh-48px)] overflow-hidden">
+          <div id="panel-graph" role="tabpanel" aria-labelledby="tab-graph" hidden={tab !== "graph"} className="h-[calc(100vh-48px)] animate-fade-in overflow-hidden">
             {tab === "graph" && (
               <Suspense fallback={<p className="p-8 text-ui text-muted">Loading the graph…</p>}>
                 <GraphTab />

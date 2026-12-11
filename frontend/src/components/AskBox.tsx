@@ -14,23 +14,23 @@ import { FAM } from "@/graph/familyStyle";
 const SOFT_LIMIT = 1000; // the server refuses longer questions with a friendly card
 const HARD_LIMIT = 2000;
 
-export function AskBox({ compact }: { compact?: boolean }) {
+export function AskBox({ docked }: { docked?: boolean }) {
   const phase = useApp((s) => s.ask.phase);
   const submit = useApp((s) => s.submit);
   const stop = useApp((s) => s.stop);
   const [text, setText] = useState("");
-  const pending = useRef<string | null>(null);
   const ref = useRef<HTMLTextAreaElement>(null);
   const busy = isBusy(phase);
   const limited = phase === "rate_limited";
 
-  // put the text back only when a request failed or was stopped
+  // a stopped or failed question comes back into the box (kept in the store: the box may have been replaced)
+  const draft = useApp((s) => s.draft);
+  const takeDraft = useApp((s) => s.takeDraft);
   useEffect(() => {
-    if (pending.current === null || busy) return;
-    const back = pending.current;
-    pending.current = null;
-    if (phase !== "done") setText((t) => t || back);
-  }, [phase, busy]);
+    if (draft === null || busy) return;
+    const back = takeDraft();
+    if (back) setText((t) => t || back);
+  }, [draft, busy, takeDraft]);
 
   // grow with the text; never a scrollbar
   useLayoutEffect(() => {
@@ -43,12 +43,11 @@ export function AskBox({ compact }: { compact?: boolean }) {
   const send = (q0?: string) => {
     const q = (q0 ?? text).trim();
     if (!q || busy || limited || q.length > HARD_LIMIT) return;
-    pending.current = q0 ? null : q;
     setText("");
     void submit(q);
   };
 
-  const examples = EXAMPLES.flatMap((g) => g.questions.slice(0, compact ? 1 : 2).map((q) => ({ q, family: g.family })));
+  const examples = EXAMPLES.flatMap((g) => g.questions.slice(0, 2).map((q) => ({ q, family: g.family })));
 
   return (
     <form
@@ -56,7 +55,7 @@ export function AskBox({ compact }: { compact?: boolean }) {
         e.preventDefault();
         send();
       }}
-      className="glass w-full rounded-[22px] p-2"
+      className={cn("on-dark w-full rounded-[22px] p-2", docked ? "bg-brand shadow-float" : "glass")}
     >
       <label htmlFor="question" className="sr-only">
         Your question
@@ -103,7 +102,8 @@ export function AskBox({ compact }: { compact?: boolean }) {
         )}
       </div>
 
-      <div className="px-3 pt-3 pb-1.5">
+      <div className={cn("px-3", docked ? "pt-1.5 pb-0.5" : "pt-3 pb-1.5")}>
+        {!docked && (
         <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Example questions">
           <span className="mr-1 text-label font-medium tracking-[0.04em] text-white/70 uppercase">Try</span>
           {examples.map(({ q, family }) => (
@@ -119,7 +119,8 @@ export function AskBox({ compact }: { compact?: boolean }) {
             </button>
           ))}
         </div>
-        <div id="ask-hint" className="mt-2.5 flex items-start justify-between gap-4 text-meta text-white/65">
+        )}
+        <div id="ask-hint" className={cn("flex items-start justify-between gap-4 text-meta text-white/65", docked ? "mt-0 text-[12px]" : "mt-2.5")}>
           <span>Answers come only from the BIS standards, laws and orders loaded into FRIDAY, with the document, page and clause.</span>
           {text.length > SOFT_LIMIT * 0.8 && (
             <span className={cn("ident shrink-0", text.length > SOFT_LIMIT ? "text-amber" : "")} aria-live="polite">
