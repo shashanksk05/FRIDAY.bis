@@ -14,11 +14,14 @@ def main() -> int:
     p_r.add_argument("models", nargs="*", help="model keys (default: all embedded models)")
     p_r.add_argument("--rerank", default="", help="comma list of re-rankers to compare on the first model (D-74)")
     p_r.add_argument("--scorings", default="best", help="comma list of record scorings: d11,best,d11_fill")
+    sub.add_parser("assembly", help="are the key facts in the assembled records? (oracle and end-to-end)")
     p_i = sub.add_parser("intent", help="score the intent step on the golden labels (uses Gemini quota)")
     p_i.add_argument("--models", default="gemini-3.5-flash-lite,gemini-3.5-flash")
     p_i.add_argument("--sample", type=int, help="score a fixed sample of N questions (saves quota)")
     args = parser.parse_args()
 
+    if args.cmd == "assembly":
+        return run_assembly_eval()
     if args.cmd == "intent":
         return run_intent_eval(args.models.split(","), args.sample)
 
@@ -134,6 +137,49 @@ def run_intent_eval(models: list[str], n: int | None = None) -> int:
     out.parent.mkdir(exist_ok=True)
     out.with_suffix(".md").write_text("\n".join(lines) + "\n")
     out.with_suffix(".json").write_text(json.dumps(results, indent=1))
+    print("\n".join(lines))
+    return 0
+
+
+def run_assembly_eval() -> int:
+    import datetime as dt
+    import json
+
+    from neo4j import GraphDatabase
+
+    from friday.config.settings import load_settings
+    from friday.eval.assembly import check, summary
+    from friday.retrieval.retrieve import Retriever
+
+    golden = load_golden()
+    qs = [q for q in golden["questions"] if q["expect_records"]]
+    s = load_settings()
+    retriever = Retriever()
+    oracle, e2e = [], []
+    with GraphDatabase.driver(s.neo4j_uri, auth=(s.neo4j_user, s.neo4j_password)) as d, d.session() as ses:
+        for q in qs:
+            want = q["expect_records"] if q["match"] == "all" else q["expect_records"][:1]
+            oracle.append(check(ses, q, want))
+            hits, _ = retriever.retrieve(ses, " ".join([*q.get("context", []), q["question"]]), top=3)
+            e2e.append(check(ses, q, [h.record_id for h in hits], {h.record_id: h.score for h in hits}))
+    lines = [
+        f"# Record assembly on the golden set ({golden['version']}, {len(qs)} in-scope questions)",
+        "",
+        "| Mode | key facts complete | median context chars | max chars | median graph nodes |",
+        "|---|---|---|---|---|",
+    ]
+    for name, rows in (("oracle (expected records)", oracle), ("end-to-end (search top 3)", e2e)):
+        sm = summary(rows)
+        lines.append(
+            f"| {name} | {sm['complete_pct']}% | {sm['median_chars']} | {sm['max_chars']} | "
+            f"{sm['median_graph_nodes']} |"
+        )
+    for name, rows in (("oracle", oracle), ("end-to-end", e2e)):
+        lines += ["", f"## Missing facts: {name}", ""]
+        lines += [f"- {r['id']} {r['records']}: {r['missing']}" for r in rows if r["missing"]] or ["- none"]
+    out = GOLDEN.parent / "results" / f"assembly-{dt.date.today().isoformat()}"
+    out.with_suffix(".md").write_text("\n".join(lines) + "\n")
+    out.with_suffix(".json").write_text(json.dumps({"oracle": oracle, "end_to_end": e2e}, indent=1))
     print("\n".join(lines))
     return 0
 

@@ -1,0 +1,1167 @@
+{
+ "oracle": [
+  {
+   "id": "G01",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G02",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G03",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G04",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G05",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G06",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G07",
+   "records": [
+    "std:IS-1786-2008",
+    "item:SO-3716E-2024:11"
+   ],
+   "missing": [],
+   "chars": 44211,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G08",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G09",
+   "records": [
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 51459,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G10",
+   "records": [
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 51459,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G11",
+   "records": [
+    "std:IS-2062-2011",
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 51942,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G12",
+   "records": [
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 51459,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G13",
+   "records": [
+    "std:IS-432-1-2026"
+   ],
+   "missing": [],
+   "chars": 5551,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G14",
+   "records": [
+    "item:SO-3716E-2024:17",
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 52005,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G15",
+   "records": [
+    "item:SO-3716E-2024:51"
+   ],
+   "missing": [],
+   "chars": 468,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G16",
+   "records": [
+    "reg:SO-3716E-2024"
+   ],
+   "missing": [],
+   "chars": 523,
+   "complete": true,
+   "graph_nodes": 2
+  },
+  {
+   "id": "G17",
+   "records": [
+    "reg:SO-5134E-2025"
+   ],
+   "missing": [],
+   "chars": 426,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G18",
+   "records": [
+    "std:IS-269-2015"
+   ],
+   "missing": [],
+   "chars": 16807,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G19",
+   "records": [
+    "std:IS-269-2015"
+   ],
+   "missing": [],
+   "chars": 16807,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G20",
+   "records": [
+    "std:IS-269-2015"
+   ],
+   "missing": [],
+   "chars": 16807,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G21",
+   "records": [
+    "std:IS-1489-1-2015"
+   ],
+   "missing": [],
+   "chars": 7555,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G22",
+   "records": [
+    "std:IS-455-2015"
+   ],
+   "missing": [],
+   "chars": 7042,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G23",
+   "records": [
+    "std:IS-269-2015"
+   ],
+   "missing": [],
+   "chars": 16807,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G24",
+   "records": [
+    "std:IS-16415-2015"
+   ],
+   "missing": [],
+   "chars": 7838,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G25",
+   "records": [
+    "std:IS-1489-1-2015"
+   ],
+   "missing": [],
+   "chars": 7555,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G26",
+   "records": [
+    "std:IS-8042-2015"
+   ],
+   "missing": [],
+   "chars": 6979,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G27",
+   "records": [
+    "std:IS-12330-1988"
+   ],
+   "missing": [],
+   "chars": 5518,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G28",
+   "records": [
+    "std:IS-18189-2023"
+   ],
+   "missing": [],
+   "chars": 7957,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G29",
+   "records": [
+    "std:IS-269-2015"
+   ],
+   "missing": [],
+   "chars": 16807,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G30",
+   "records": [
+    "std:IS-269-2015"
+   ],
+   "missing": [],
+   "chars": 16807,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G31",
+   "records": [
+    "std:IS-4031-3-1988"
+   ],
+   "missing": [],
+   "chars": 2283,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G32",
+   "records": [
+    "std:IS-4031-6-1988"
+   ],
+   "missing": [],
+   "chars": 2479,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G33",
+   "records": [
+    "reg:SO-191E-2003"
+   ],
+   "missing": [],
+   "chars": 2239,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G34",
+   "records": [
+    "prov:SO-191E-2003:temporary_permit"
+   ],
+   "missing": [],
+   "chars": 1212,
+   "complete": true,
+   "graph_nodes": 2
+  },
+  {
+   "id": "G35",
+   "records": [
+    "std:IS-1417-2016"
+   ],
+   "missing": [],
+   "chars": 7653,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G36",
+   "records": [
+    "std:IS-1417-2016"
+   ],
+   "missing": [],
+   "chars": 7653,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G37",
+   "records": [
+    "std:IS-1417-2016"
+   ],
+   "missing": [],
+   "chars": 7653,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G38",
+   "records": [
+    "std:IS-1417-2016",
+    "prov:BIS-HUID-Circular-2021:huid_marking"
+   ],
+   "missing": [],
+   "chars": 8224,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G39",
+   "records": [
+    "std:IS-1417-2016"
+   ],
+   "missing": [],
+   "chars": 7653,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G40",
+   "records": [
+    "std:IS-1417-2016"
+   ],
+   "missing": [],
+   "chars": 7653,
+   "complete": true,
+   "graph_nodes": 1
+  },
+  {
+   "id": "G41",
+   "records": [
+    "prov:SO-205E-2020:exemption_under_2g"
+   ],
+   "missing": [],
+   "chars": 1446,
+   "complete": true,
+   "graph_nodes": 2
+  },
+  {
+   "id": "G42",
+   "records": [
+    "prov:BIS-Rules-2018:compensation_gold",
+    "prov:BIS-Rules-2018:compensation_how_to_apply"
+   ],
+   "missing": [],
+   "chars": 3250,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G43",
+   "records": [
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_per_article",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_min_consignment"
+   ],
+   "missing": [],
+   "chars": 2542,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G44",
+   "records": [
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share"
+   ],
+   "missing": [],
+   "chars": 820,
+   "complete": true,
+   "graph_nodes": 2
+  },
+  {
+   "id": "G45",
+   "records": [
+    "prov:BIS-Hallmarking-Brief-2026:verify_huid"
+   ],
+   "missing": [],
+   "chars": 698,
+   "complete": true,
+   "graph_nodes": 2
+  },
+  {
+   "id": "G46",
+   "records": [
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:BIS-Old-Gold-Testing:old_gold_fee"
+   ],
+   "missing": [],
+   "chars": 2255,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G47",
+   "records": [
+    "prov:BIS-Hallmarking-Brief-2026:exemption_kundan_polki_jadau"
+   ],
+   "missing": [],
+   "chars": 461,
+   "complete": true,
+   "graph_nodes": 2
+  },
+  {
+   "id": "G48",
+   "records": [
+    "prov:BIS-Hallmarking-Brief-2026:invoice"
+   ],
+   "missing": [],
+   "chars": 1082,
+   "complete": true,
+   "graph_nodes": 2
+  },
+  {
+   "id": "G49",
+   "records": [
+    "prov:SO-5997E-2026:district_list",
+    "prov:SO-205E-2020:registered_jewellers_only"
+   ],
+   "missing": [],
+   "chars": 1660,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G50",
+   "records": [
+    "prov:BIS-Act-2016:penalty_isi_prison",
+    "prov:BIS-Act-2016:penalty_isi_fine_first"
+   ],
+   "missing": [],
+   "chars": 3442,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G51",
+   "records": [
+    "prov:BIS-Act-2016:who_can_complain"
+   ],
+   "missing": [],
+   "chars": 556,
+   "complete": true,
+   "graph_nodes": 2
+  },
+  {
+   "id": "G52",
+   "records": [
+    "prov:BIS-Rules-2018:standards_voluntary_unless_mandated"
+   ],
+   "missing": [],
+   "chars": 614,
+   "complete": true,
+   "graph_nodes": 2
+  },
+  {
+   "id": "G57",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  }
+ ],
+ "end_to_end": [
+  {
+   "id": "G01",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G02",
+   "records": [
+    "std:IS-1786-2008",
+    "item:SO-3716E-2024:47",
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 95497,
+   "complete": true,
+   "graph_nodes": 7
+  },
+  {
+   "id": "G03",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G04",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G05",
+   "records": [
+    "std:IS-1786-2008",
+    "std:IS-432-1-2026"
+   ],
+   "missing": [],
+   "chars": 49213,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G06",
+   "records": [
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025",
+    "item:SO-3716E-2024:105"
+   ],
+   "missing": [],
+   "chars": 95569,
+   "complete": true,
+   "graph_nodes": 8
+  },
+  {
+   "id": "G07",
+   "records": [
+    "item:SO-3716E-2024:11",
+    "item:SO-3716E-2024:50",
+    "item:SO-3716E-2024:105"
+   ],
+   "missing": [],
+   "chars": 1379,
+   "complete": true,
+   "graph_nodes": 6
+  },
+  {
+   "id": "G08",
+   "records": [
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 95121,
+   "complete": true,
+   "graph_nodes": 6
+  },
+  {
+   "id": "G09",
+   "records": [
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 51459,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G10",
+   "records": [
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 51459,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G11",
+   "records": [
+    "std:IS-2062-2011",
+    "item:SO-3716E-2024:17",
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 52488,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G12",
+   "records": [
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 51459,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G13",
+   "records": [
+    "std:IS-432-1-2026",
+    "std:IS-1786-2008",
+    "std:IS-2062-1-2025"
+   ],
+   "missing": [],
+   "chars": 100674,
+   "complete": true,
+   "graph_nodes": 8
+  },
+  {
+   "id": "G14",
+   "records": [
+    "item:SO-3716E-2024:17",
+    "item:SO-3716E-2024:95",
+    "item:SO-3716E-2024:96"
+   ],
+   "missing": [],
+   "chars": 1772,
+   "complete": true,
+   "graph_nodes": 6
+  },
+  {
+   "id": "G15",
+   "records": [
+    "item:SO-3716E-2024:51",
+    "item:SO-3716E-2024:53",
+    "item:SO-3716E-2024:52"
+   ],
+   "missing": [],
+   "chars": 1481,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G16",
+   "records": [
+    "reg:SO-574E-2024",
+    "item:SO-3716E-2024:99",
+    "reg:SO-5134E-2025"
+   ],
+   "missing": [
+    "151 products"
+   ],
+   "chars": 1117,
+   "complete": false,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G17",
+   "records": [
+    "reg:SO-5134E-2025",
+    "reg:SO-3300E-2026",
+    "reg:SO-574E-2024"
+   ],
+   "missing": [],
+   "chars": 1118,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G18",
+   "records": [
+    "std:IS-269-2015",
+    "std:IS-455-2015",
+    "std:IS-8042-2015"
+   ],
+   "missing": [],
+   "chars": 30832,
+   "complete": true,
+   "graph_nodes": 9
+  },
+  {
+   "id": "G19",
+   "records": [
+    "std:IS-269-2015",
+    "std:IS-16415-2015",
+    "std:IS-455-2015"
+   ],
+   "missing": [],
+   "chars": 31691,
+   "complete": true,
+   "graph_nodes": 8
+  },
+  {
+   "id": "G20",
+   "records": [
+    "std:IS-269-2015",
+    "std:IS-12330-1988",
+    "std:IS-8042-2015"
+   ],
+   "missing": [],
+   "chars": 29308,
+   "complete": true,
+   "graph_nodes": 8
+  },
+  {
+   "id": "G21",
+   "records": [
+    "std:IS-1489-1-2015",
+    "std:IS-1489-2-2015",
+    "std:IS-16415-2015"
+   ],
+   "missing": [],
+   "chars": 22464,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G22",
+   "records": [
+    "std:IS-455-2015",
+    "std:IS-16415-2015",
+    "std:IS-269-2015"
+   ],
+   "missing": [],
+   "chars": 31691,
+   "complete": true,
+   "graph_nodes": 8
+  },
+  {
+   "id": "G23",
+   "records": [
+    "std:IS-16415-2015",
+    "std:IS-18189-2023",
+    "std:IS-1489-2-2015"
+   ],
+   "missing": [],
+   "chars": 22866,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G24",
+   "records": [
+    "std:IS-16415-2015",
+    "std:IS-455-2015",
+    "std:IS-8042-2015"
+   ],
+   "missing": [],
+   "chars": 21863,
+   "complete": true,
+   "graph_nodes": 6
+  },
+  {
+   "id": "G25",
+   "records": [
+    "std:IS-1489-2-2015",
+    "std:IS-1489-1-2015",
+    "std:IS-455-2015"
+   ],
+   "missing": [],
+   "chars": 21668,
+   "complete": true,
+   "graph_nodes": 6
+  },
+  {
+   "id": "G26",
+   "records": [
+    "std:IS-8042-2015",
+    "item:SO-191E-2003:4",
+    "std:IS-269-2015"
+   ],
+   "missing": [],
+   "chars": 24065,
+   "complete": true,
+   "graph_nodes": 7
+  },
+  {
+   "id": "G27",
+   "records": [
+    "std:IS-12330-1988",
+    "prov:SO-191E-2003:scope",
+    "std:IS-1489-2-2015"
+   ],
+   "missing": [],
+   "chars": 14061,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G28",
+   "records": [
+    "std:IS-18189-2023",
+    "std:IS-12330-1988",
+    "std:IS-16415-2015"
+   ],
+   "missing": [],
+   "chars": 21317,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G29",
+   "records": [
+    "std:IS-18189-2023",
+    "std:IS-16415-2015",
+    "std:IS-1489-2-2015"
+   ],
+   "missing": [],
+   "chars": 22866,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G30",
+   "records": [
+    "std:IS-8042-2015",
+    "std:IS-455-2015",
+    "std:IS-269-2015"
+   ],
+   "missing": [],
+   "chars": 30832,
+   "complete": true,
+   "graph_nodes": 9
+  },
+  {
+   "id": "G31",
+   "records": [
+    "std:IS-4031-3-1988",
+    "std:IS-18189-2023",
+    "std:IS-8042-2015"
+   ],
+   "missing": [],
+   "chars": 17223,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G32",
+   "records": [
+    "std:IS-4031-6-1988",
+    "std:IS-18189-2023",
+    "std:IS-1489-1-2015"
+   ],
+   "missing": [],
+   "chars": 17995,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G33",
+   "records": [
+    "reg:SO-191E-2003",
+    "item:SO-191E-2003:4",
+    "item:SO-191E-2003:2"
+   ],
+   "missing": [],
+   "chars": 2843,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G34",
+   "records": [
+    "prov:SO-191E-2003:temporary_permit",
+    "reg:SO-191E-2003",
+    "prov:SO-191E-2003:scope"
+   ],
+   "missing": [],
+   "chars": 4927,
+   "complete": true,
+   "graph_nodes": 3
+  },
+  {
+   "id": "G35",
+   "records": [
+    "std:IS-1417-2016",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams"
+   ],
+   "missing": [],
+   "chars": 8879,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G36",
+   "records": [
+    "std:IS-1417-2016",
+    "reg:SO-205E-2020",
+    "prov:SO-205E-2020:registered_jewellers_only"
+   ],
+   "missing": [],
+   "chars": 11452,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G37",
+   "records": [
+    "std:IS-1417-2016",
+    "prov:SO-205E-2020:exemption_in_transit_to_ahc",
+    "reg:SO-205E-2020"
+   ],
+   "missing": [],
+   "chars": 11759,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G38",
+   "records": [
+    "std:IS-1417-2016",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "reg:SO-205E-2020"
+   ],
+   "missing": [],
+   "chars": 10805,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G39",
+   "records": [
+    "std:IS-1417-2016",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams"
+   ],
+   "missing": [],
+   "chars": 9130,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G40",
+   "records": [
+    "std:IS-1417-2016",
+    "prov:BIS-HUID-Circular-2021:huid_marking",
+    "prov:SO-205E-2020:exemption_bullion"
+   ],
+   "missing": [],
+   "chars": 9713,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G41",
+   "records": [
+    "prov:SO-205E-2020:exemption_under_2g",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "std:IS-1417-2016"
+   ],
+   "missing": [],
+   "chars": 10319,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G42",
+   "records": [
+    "prov:BIS-Rules-2018:compensation_gold",
+    "std:IS-1417-2016",
+    "prov:BIS-Rules-2018:compensation_amount"
+   ],
+   "missing": [],
+   "chars": 10877,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G43",
+   "records": [
+    "law:BIS-HM-Regs-2018:A2026",
+    "law:BIS-HM-Regs-2018:A2022",
+    "prov:BIS-HM-Regs-2018:A2026:fee_gold_per_article"
+   ],
+   "missing": [],
+   "chars": 3152,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G44",
+   "records": [
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_share",
+    "prov:BIS-HM-Regs-2018:A2021:alteration_limit_grams",
+    "prov:BIS-HM-Regs-2018:A2021:registration_lifetime"
+   ],
+   "missing": [],
+   "chars": 2197,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G45",
+   "records": [
+    "prov:BIS-Hallmarking-Brief-2026:verify_huid",
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:BIS-Hallmarking-Brief-2026:invoice"
+   ],
+   "missing": [],
+   "chars": 2923,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G46",
+   "records": [
+    "prov:BIS-Old-Gold-Testing:old_gold_testing",
+    "prov:BIS-Old-Gold-Testing:old_gold_sample",
+    "prov:BIS-Hallmarking-Brief-2026:invoice"
+   ],
+   "missing": [],
+   "chars": 3325,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G47",
+   "records": [
+    "prov:BIS-Hallmarking-Brief-2026:exemption_kundan_polki_jadau",
+    "prov:SO-205E-2020:exemption_in_transit_to_ahc",
+    "prov:SO-205E-2020:exemption_gold_thread"
+   ],
+   "missing": [],
+   "chars": 3421,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G48",
+   "records": [
+    "prov:BIS-Hallmarking-Brief-2026:invoice",
+    "prov:BIS-Hallmarking-Brief-2026:shop_display",
+    "std:IS-1417-2016"
+   ],
+   "missing": [],
+   "chars": 9812,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G49",
+   "records": [
+    "prov:SO-5997E-2026:district_list",
+    "prov:SO-205E-2020:registered_jewellers_only",
+    "prov:SO-205E-2020:in_force"
+   ],
+   "missing": [],
+   "chars": 2636,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G50",
+   "records": [
+    "prov:BIS-Act-2016:penalty_isi_prison",
+    "prov:BIS-Act-2016:no_sale_without_isi",
+    "reg:SO-3716E-2024"
+   ],
+   "missing": [],
+   "chars": 3086,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G51",
+   "records": [
+    "prov:BIS-Act-2016:recall_and_remedies",
+    "prov:BIS-Act-2016:no_false_claims",
+    "prov:BIS-Rules-2018:compensation_amount"
+   ],
+   "missing": [],
+   "chars": 2751,
+   "complete": true,
+   "graph_nodes": 5
+  },
+  {
+   "id": "G52",
+   "records": [
+    "prov:BIS-Rules-2018:standards_voluntary_unless_mandated",
+    "law:BIS-Act-2016",
+    "prov:BIS-Act-2016:compulsory_certification_power"
+   ],
+   "missing": [],
+   "chars": 7573,
+   "complete": true,
+   "graph_nodes": 4
+  },
+  {
+   "id": "G57",
+   "records": [
+    "std:IS-1786-2008"
+   ],
+   "missing": [],
+   "chars": 43660,
+   "complete": true,
+   "graph_nodes": 3
+  }
+ ]
+}

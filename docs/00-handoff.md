@@ -44,7 +44,7 @@ Status as of 2026-12-11 (session 2):
 Done: skeleton, config, trace, Neo4j Docker; dataset steps 1–9 (cement, steel, gold, law; districts pending); parts (step 7); loader (step 8, loaded and verified); golden set draft-2; search (D-67–D-70: bge-base, best-part scoring, 92.5% hit@1); Gemini + intent layers (D-71–D-73: 3.5-flash-lite → 3.5-flash; Flash-Lite 100% valid JSON, 84.2% intent, 98.2% category).
 
 Traversal decided (D-74/D-75: MiniLM re-ranker). Answer graph decided (D-76–D-78). Next, in order (owner to confirm):
-0. **Record assembler + answer subgraph** (D-11 whole record, D-76): per record type, fetch the complete record (rows, grades, amendments with history, QCO entries and deferral dates, supersession, related provisions) and the query-related subgraph; golden completeness check (every key fact present) and size check.
+0. ~~**Record assembler + answer subgraph**~~ done 2026-12-11 (`friday.retrieval.assemble`; `python -m friday.eval assembly`: key facts complete 100% from the expected records, 98.1% end-to-end; median context ~17k chars, max ~101k). Was: per record type, fetch the complete record (rows, grades, amendments with history, QCO entries and deferral dates, supersession, related provisions) and the query-related subgraph; golden completeness check (every key fact present) and size check.
 1. **Retrieval combine step** per the chosen traversal method + D-73 (vector search + intent templates, merged and traced).
 2. **Guards** (D-23, D-24, D-27): regex PII redaction, prompt-injection classifier, local topic classifier.
 3. **Answer + fact check** (D-25, D-26): claims with node ids, checked against stored values.
