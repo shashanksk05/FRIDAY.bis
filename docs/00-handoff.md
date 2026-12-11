@@ -30,21 +30,24 @@ The trigger for the rebuild: in v2, query output "is not user readable and the r
 
 ## 3. Open items (blocking or pending)
 
-1. **First upload received** (session 2). The owner will add the missing PDFs and print the BIS web pages to PDF: `docs/07-dataset-plan.md` §3.
-2. **Repo visibility:** `FRIDAY.bis` is **public**. Confirm with the owner that this is intended before adding anything beyond public BIS material.
+Status as of 2026-12-11 (session 2):
+1. **"run gemini" (owner's trigger word).** When the owner says it, resume the Gemini work paused for free-tier quota:
+   - finish `python -m friday.retrieval embed gemini` (900 of 1,824 parts cached; the cache resumes) and score it with `python -m friday.eval retrieval` (D-70: replaces bge-base only above 94.5% hit@1);
+   - re-score 3.5 Flash with `python -m friday.eval intent --models gemini-3.5-flash` on a small sample, after first making the scorer save after every question and report quota errors separately (the full run stalled on the free-tier limit).
+2. **Graph traversal / retrieval method:** options presented to the owner on 2026-12-11; owner decides.
+3. **Hallmarking districts:** waiting for the owner's download of the earlier amendment orders (D-61).
+4. **Owner reviews:** `data/review/*.md` (flagged rows), `eval/golden-review.md` (draft-2 keys and intent labels; Flash-Lite disagreed with 9 labels, several defensibly).
+5. **Repo is public**; secrets only in `~/dev/FRIDAY.bis/.env`. A stale clone at `~/Desktop/mini project/FRIDAY.bis` pushes to the same repo: never work there.
 
 ## 4. Next steps (in order; ask the owner before starting each)
 
-The owner is downloading the documents in `docs/06-download-list.md` and will say when they're ready. Until then, build only layers that don't depend on the data. The owner offered these and picked the skeleton first; the rest are still to start:
-1. ~~Skeleton + config + trace + Neo4j Docker~~ (done in session 2; see §6).
-2. **Guards** (D-23, D-24, D-27): regex PII redaction, LLM Guard prompt injection, local topic classifier with in-scope and out-of-scope example questions.
-3. **Gemini layer** (D-25): small Pydantic schemas, validate, retry, escalate, and treat MAX_TOKENS as a failure. Pass `api_key` from `friday.config` explicitly; never let the SDK read the environment.
-4. **Frontend shell** (D-16, D-17, D-34): verdict card, reasoning steps and a React Flow graph using mock data.
+Done: skeleton, config, trace, Neo4j Docker; dataset steps 1–9 (cement, steel, gold, law; districts pending); parts (step 7); loader (step 8, loaded and verified); golden set draft-2; search (D-67–D-70: bge-base, best-part scoring, 92.5% hit@1); Gemini + intent layers (D-71–D-73: 3.5-flash-lite → 3.5-flash; Flash-Lite 100% valid JSON, 84.2% intent, 98.2% category).
 
-Dataset (data arrived in session 2):
-5. **Dataset steps 1–9** in `docs/07-dataset-plan.md` §4. Start with intake and text extraction; the schema (O-3) is proposed with IS 1786 as the worked example.
-6. **Golden question set** (D-21): about 50 questions with expected standard, intent and key facts. `experiments/data/eval_questions.json` (31 v2 questions) is a start but has **no gold questions**.
-7. Preprocess → loader → retrieval → intent → fact check → pipeline → API, checking each against the golden set.
+Next, after the owner's traversal decision:
+1. **Retrieval combine step** per the chosen traversal method + D-73 (vector search + intent templates, merged and traced).
+2. **Guards** (D-23, D-24, D-27): regex PII redaction, prompt-injection classifier, local topic classifier.
+3. **Answer + fact check** (D-25, D-26): claims with node ids, checked against stored values.
+4. **Pipeline + API** (D-15, D-40), then the **frontend** (D-16–D-18, D-34).
 
 ## 5. Things the owner explicitly does NOT want
 

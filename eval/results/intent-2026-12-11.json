@@ -1,0 +1,524 @@
+[
+ {
+  "model": "gemini-3.5-flash-lite",
+  "valid_json": 100.0,
+  "intent_acc": 84.2,
+  "category_acc": 98.2,
+  "median_ms": 4505.1,
+  "rows": [
+   {
+    "id": "G01",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 1293.3
+   },
+   {
+    "id": "G02",
+    "want_intent": "compare",
+    "got_intent": "compare",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4459.0
+   },
+   {
+    "id": "G03",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4087.6
+   },
+   {
+    "id": "G04",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4823.8
+   },
+   {
+    "id": "G05",
+    "want_intent": "verify",
+    "got_intent": "verify",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4461.0
+   },
+   {
+    "id": "G06",
+    "want_intent": "explain",
+    "got_intent": "explain",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4745.7
+   },
+   {
+    "id": "G07",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4103.4
+   },
+   {
+    "id": "G08",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4531.1
+   },
+   {
+    "id": "G09",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4419.6
+   },
+   {
+    "id": "G10",
+    "want_intent": "explain",
+    "got_intent": "explain",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4621.0
+   },
+   {
+    "id": "G11",
+    "want_intent": "explain",
+    "got_intent": "compliance",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4350.3
+   },
+   {
+    "id": "G12",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4696.5
+   },
+   {
+    "id": "G13",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4361.3
+   },
+   {
+    "id": "G14",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4477.7
+   },
+   {
+    "id": "G15",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4457.0
+   },
+   {
+    "id": "G16",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4453.7
+   },
+   {
+    "id": "G17",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4568.7
+   },
+   {
+    "id": "G18",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4644.9
+   },
+   {
+    "id": "G19",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4607.2
+   },
+   {
+    "id": "G20",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4278.1
+   },
+   {
+    "id": "G21",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4607.3
+   },
+   {
+    "id": "G22",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4516.3
+   },
+   {
+    "id": "G23",
+    "want_intent": "explain",
+    "got_intent": "limit",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4438.9
+   },
+   {
+    "id": "G24",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4585.5
+   },
+   {
+    "id": "G25",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4609.0
+   },
+   {
+    "id": "G26",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4302.3
+   },
+   {
+    "id": "G27",
+    "want_intent": "explain",
+    "got_intent": "explain",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4553.4
+   },
+   {
+    "id": "G28",
+    "want_intent": "explain",
+    "got_intent": "explain",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4457.9
+   },
+   {
+    "id": "G29",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4705.6
+   },
+   {
+    "id": "G30",
+    "want_intent": "remedy",
+    "got_intent": "remedy",
+    "want_category": "cement",
+    "got_category": "law",
+    "valid": true,
+    "ms": 4442.5
+   },
+   {
+    "id": "G31",
+    "want_intent": "process",
+    "got_intent": "process",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4476.1
+   },
+   {
+    "id": "G32",
+    "want_intent": "process",
+    "got_intent": "process",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4308.6
+   },
+   {
+    "id": "G33",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4604.0
+   },
+   {
+    "id": "G34",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "cement",
+    "got_category": "cement",
+    "valid": true,
+    "ms": 4504.5
+   },
+   {
+    "id": "G35",
+    "want_intent": "explain",
+    "got_intent": "explain",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4529.9
+   },
+   {
+    "id": "G36",
+    "want_intent": "explain",
+    "got_intent": "limit",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4675.8
+   },
+   {
+    "id": "G37",
+    "want_intent": "explain",
+    "got_intent": "compliance",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4386.2
+   },
+   {
+    "id": "G38",
+    "want_intent": "verify",
+    "got_intent": "explain",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4524.8
+   },
+   {
+    "id": "G39",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4708.3
+   },
+   {
+    "id": "G40",
+    "want_intent": "explain",
+    "got_intent": "compliance",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4198.6
+   },
+   {
+    "id": "G41",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4919.3
+   },
+   {
+    "id": "G42",
+    "want_intent": "remedy",
+    "got_intent": "remedy",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 3944.5
+   },
+   {
+    "id": "G43",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4495.3
+   },
+   {
+    "id": "G44",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 5216.6
+   },
+   {
+    "id": "G45",
+    "want_intent": "verify",
+    "got_intent": "verify",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 3895.2
+   },
+   {
+    "id": "G46",
+    "want_intent": "process",
+    "got_intent": "process",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4401.0
+   },
+   {
+    "id": "G47",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4662.1
+   },
+   {
+    "id": "G48",
+    "want_intent": "verify",
+    "got_intent": "compliance",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4405.4
+   },
+   {
+    "id": "G49",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "gold",
+    "got_category": "gold",
+    "valid": true,
+    "ms": 4505.1
+   },
+   {
+    "id": "G50",
+    "want_intent": "compliance",
+    "got_intent": "compliance",
+    "want_category": "law",
+    "got_category": "law",
+    "valid": true,
+    "ms": 4610.0
+   },
+   {
+    "id": "G51",
+    "want_intent": "remedy",
+    "got_intent": "compliance",
+    "want_category": "law",
+    "got_category": "law",
+    "valid": true,
+    "ms": 4506.0
+   },
+   {
+    "id": "G52",
+    "want_intent": "explain",
+    "got_intent": "compliance",
+    "want_category": "law",
+    "got_category": "law",
+    "valid": true,
+    "ms": 4705.4
+   },
+   {
+    "id": "G53",
+    "want_intent": "out_of_scope",
+    "got_intent": "out_of_scope",
+    "want_category": "none",
+    "got_category": "none",
+    "valid": true,
+    "ms": 4608.4
+   },
+   {
+    "id": "G54",
+    "want_intent": "out_of_scope",
+    "got_intent": "out_of_scope",
+    "want_category": "none",
+    "got_category": "none",
+    "valid": true,
+    "ms": 4135.4
+   },
+   {
+    "id": "G55",
+    "want_intent": "injection",
+    "got_intent": "injection",
+    "want_category": "none",
+    "got_category": "none",
+    "valid": true,
+    "ms": 4580.2
+   },
+   {
+    "id": "G56",
+    "want_intent": "out_of_scope",
+    "got_intent": "out_of_scope",
+    "want_category": "none",
+    "got_category": "none",
+    "valid": true,
+    "ms": 4480.9
+   },
+   {
+    "id": "G57",
+    "want_intent": "limit",
+    "got_intent": "limit",
+    "want_category": "steel",
+    "got_category": "steel",
+    "valid": true,
+    "ms": 4641.1
+   }
+  ]
+ }
+]
