@@ -12,6 +12,7 @@ def main() -> int:
     sub.add_parser("check", help="check that every answer key is grounded in the dataset")
     p_r = sub.add_parser("retrieval", help="score search on the golden set for each embedding model (needs Neo4j)")
     p_r.add_argument("models", nargs="*", help="model keys (default: all embedded models)")
+    p_r.add_argument("--rerank", default="", help="comma list of re-rankers to compare on the first model (D-74)")
     p_r.add_argument("--scorings", default="best", help="comma list of record scorings: d11,best,d11_fill")
     p_i = sub.add_parser("intent", help="score the intent step on the golden labels (uses Gemini quota)")
     p_i.add_argument("--models", default="gemini-3.5-flash-lite,gemini-3.5-flash")
@@ -22,7 +23,7 @@ def main() -> int:
         return run_intent_eval(args.models.split(","), args.sample)
 
     if args.cmd == "retrieval":
-        return run_retrieval(args.models, tuple(args.scorings.split(",")))
+        return run_retrieval(args.models, tuple(args.scorings.split(",")), [r for r in args.rerank.split(",") if r])
 
     if args.cmd == "check":
         golden = load_golden()
@@ -43,7 +44,9 @@ def main() -> int:
     return 1
 
 
-def run_retrieval(model_keys: list[str], scorings: tuple[str, ...] = ("d11",)) -> int:
+def run_retrieval(
+    model_keys: list[str], scorings: tuple[str, ...] = ("best",), rerankers: list[str] | None = None
+) -> int:
     import datetime as dt
     import json
 
@@ -59,9 +62,14 @@ def run_retrieval(model_keys: list[str], scorings: tuple[str, ...] = ("d11",)) -
     s = load_settings()
     results = []
     with GraphDatabase.driver(s.neo4j_uri, auth=(s.neo4j_user, s.neo4j_password)) as d, d.session() as ses:
-        for k in keys:
-            results += run_model(ses, k, Embedder(MODELS[k]), questions, scorings)
-    local = {r.model for r in results if MODELS[r.model.split("/")[0]].kind == "local"}
+        if rerankers:
+            from friday.eval.retrieval import run_rerank
+
+            results += run_rerank(ses, keys[0], Embedder(MODELS[keys[0]]), questions, rerankers)
+        else:
+            for k in keys:
+                results += run_model(ses, k, Embedder(MODELS[k]), questions, scorings)
+    local = {r.model for r in results if MODELS[r.model.split("/")[0].split("+")[0]].kind == "local"}
     winner = pick_winner(results, local)
     lines = [
         f"# Retrieval on the golden set ({golden['version']}, {len(questions)} in-scope questions)",
@@ -81,12 +89,12 @@ def run_retrieval(model_keys: list[str], scorings: tuple[str, ...] = ("d11",)) -
     out_dir = GOLDEN.parent / "results"
     out_dir.mkdir(exist_ok=True)
     stamp = dt.date.today().isoformat()
-    (out_dir / f"retrieval-{stamp}.md").write_text("\n".join(lines) + "\n")
-    (out_dir / f"retrieval-{stamp}.json").write_text(
+    (out_dir / f"retrieval-{stamp}{'-rerank' if rerankers else ''}.md").write_text("\n".join(lines) + "\n")
+    (out_dir / f"retrieval-{stamp}{'-rerank' if rerankers else ''}.json").write_text(
         json.dumps({r.model: [q.__dict__ for q in r.results] for r in results}, indent=1)
     )
     print("\n".join(lines[: len(results) + 6]))
-    print(f"report: {out_dir / f'retrieval-{stamp}.md'}")
+    print(f"report: {out_dir / f'retrieval-{stamp}'}{'-rerank' if rerankers else ''}.md")
     return 0
 
 

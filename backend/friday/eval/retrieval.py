@@ -78,3 +78,29 @@ def pick_winner(results: list[ModelResult], local: set[str], margin: float = 2.0
     if best_local and best.metric("hit1") - best_local.metric("hit1") <= margin:
         return best_local.model
     return best.model
+
+
+def run_rerank(session, model_key: str, embedder: Embedder, questions: list[dict], rerankers: list[str]) -> list:
+    """Vector search (best-part scoring) once per question; then each re-ranker re-orders the same candidates.
+    Returns ModelResults named '<model>' (no re-rank) and '<model>+<reranker>'."""
+    from friday.retrieval.rerank import CANDIDATES, Reranker, part_texts
+
+    names = [model_key] + [f"{model_key}+{r}" for r in rerankers]
+    out = {n: ModelResult(n) for n in names}
+    models = {r: Reranker(r) for r in rerankers}
+    timing = {n: 0.0 for n in names}
+    for q in questions:
+        text = query_text(q)
+        t0 = time.perf_counter()
+        hits = group(search_parts(session, model_key, embedder.query(text)), "best")[:CANDIDATES]
+        timing[model_key] += time.perf_counter() - t0
+        out[model_key].results.append(score_question(q, [h.record_id for h in hits[:TOP]]))
+        texts = part_texts(session, hits)
+        for r, rr in models.items():
+            t1 = time.perf_counter()
+            ranked = rr.rerank(text, [type(h)(h.record_id, h.record_type, h.score, list(h.parts)) for h in hits], texts)
+            timing[f"{model_key}+{r}"] += time.perf_counter() - t1
+            out[f"{model_key}+{r}"].results.append(score_question(q, [h.record_id for h in ranked[:TOP]]))
+    for n in names:
+        out[n].seconds_per_query = round(timing[n] / max(1, len(questions)), 3)
+    return list(out.values())

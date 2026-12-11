@@ -1,0 +1,15 @@
+# Retrieval on the golden set (draft-2, 53 in-scope questions)
+
+| Model | hit@1 | hit@3 | MRR | s/query |
+|---|---|---|---|---|
+| bge_base | 92.5 | 86.8 | 93.2 | 0.025 |
+| bge_base+minilm_l6 ✅ | 94.3 | 84.9 | 95.0 | 3.77 |
+| bge_base+bge_reranker_base | 83.0 | 79.2 | 88.2 | 2.131 |
+
+Winner by D-68: **bge_base+minilm_l6**
+
+## Misses (hit@3 failed)
+
+- **bge_base**: G11 → ['std:IS-2062-2011', 'item:SO-3716E-2024:17', 'item:SO-3716E-2024:47'], G14 → ['reg:SO-3716E-2024', 'item:SO-3716E-2024:88', 'item:SO-3716E-2024:105'], G16 → ['reg:SO-574E-2024', 'item:SO-3716E-2024:85', 'item:SO-3716E-2024:81'], G46 → ['prov:BIS-Old-Gold-Testing:old_gold_testing', 'ref:BIS-Old-Gold-Testing', 'prov:BIS-Hallmarking-Brief-2026:invoice'], G49 → ['prov:SO-5997E-2026:district_list', 'std:IS-1417-2016', 'prov:SO-205E-2020:in_force'], G50 → ['prov:BIS-Act-2016:no_sale_without_isi', 'reg:SO-3716E-2024', 'prov:BIS-Act-2016:compulsory_certification_power'], G51 → ['prov:BIS-Act-2016:no_false_claims', 'prov:BIS-Act-2016:compensation_for_injury', 'prov:BIS-Act-2016:recall_and_remedies']
+- **bge_base+minilm_l6**: G07 → ['item:SO-3716E-2024:11', 'item:SO-3716E-2024:50', 'item:SO-3716E-2024:105'], G14 → ['item:SO-3716E-2024:17', 'item:SO-3716E-2024:95', 'item:SO-3716E-2024:96'], G16 → ['reg:SO-574E-2024', 'item:SO-3716E-2024:99', 'reg:SO-5134E-2025'], G42 → ['prov:BIS-Rules-2018:compensation_gold', 'std:IS-1417-2016', 'prov:BIS-Rules-2018:compensation_amount'], G43 → ['law:BIS-HM-Regs-2018:A2026', 'law:BIS-HM-Regs-2018:A2022', 'prov:BIS-HM-Regs-2018:A2026:fee_gold_per_article'], G46 → ['prov:BIS-Old-Gold-Testing:old_gold_testing', 'prov:BIS-Old-Gold-Testing:old_gold_sample', 'prov:BIS-Hallmarking-Brief-2026:invoice'], G50 → ['prov:BIS-Act-2016:penalty_isi_prison', 'prov:BIS-Act-2016:no_sale_without_isi', 'reg:SO-3716E-2024'], G51 → ['prov:BIS-Act-2016:recall_and_remedies', 'prov:BIS-Act-2016:no_false_claims', 'prov:BIS-Rules-2018:compensation_amount']
+- **bge_base+bge_reranker_base**: G07 → ['item:SO-3716E-2024:11', 'item:SO-3716E-2024:91', 'item:SO-3716E-2024:27'], G14 → ['item:SO-3716E-2024:17', 'item:SO-3716E-2024:80', 'item:SO-3716E-2024:88'], G16 → ['item:SO-3716E-2024:128', 'reg:SO-3300E-2026', 'item:SO-3716E-2024:105'], G33 → ['item:SO-191E-2003:6', 'item:SO-191E-2003:8', 'item:SO-191E-2003:10'], G38 → ['prov:SO-205E-2020:registered_jewellers_only', 'prov:BIS-HUID-Circular-2021:huid_marking', 'prov:SO-205E-2020:in_force'], G41 → ['std:IS-1417-2016', 'prov:SO-205E-2020:registered_jewellers_only', 'reg:SO-205E-2020'], G43 → ['law:BIS-HM-Regs-2018:A2026', 'law:BIS-HM-Regs-2018:A2022', 'prov:BIS-Act-2016:penalty_hallmark_fine'], G46 → ['prov:BIS-Old-Gold-Testing:old_gold_testing', 'std:IS-1417-2016', 'prov:BIS-Old-Gold-Testing:old_gold_sample'], G49 → ['prov:SO-5997E-2026:district_list', 'prov:SO-205E-2020:in_force', 'prov:SO-205E-2020:enforcement'], G50 → ['prov:BIS-Act-2016:penalty_isi_prison', 'prov:BIS-Act-2016:no_sale_without_isi', 'reg:SO-3716E-2024'], G51 → ['prov:BIS-Act-2016:no_false_claims', 'prov:BIS-Act-2016:recall_and_remedies', 'prov:BIS-Act-2016:compensation_for_injury']

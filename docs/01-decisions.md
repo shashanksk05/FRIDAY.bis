@@ -347,6 +347,10 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-73 Intent + search — Decided: **both always, merged** ★
 - Vector search (D-11/D-69) finds records; when intent names a standard, grade or product, its Cypher template adds the exact rows. Both sources are traced (D-28). Options: ★ Both merged · Intent first, search as fallback · Search only.
 
+### D-74 Graph traversal / retrieval method — Decided: **E only: a local cross-encoder re-ranker on top of vector search** (for now)
+- Options presented: A vector only (current) · B hybrid keyword + vector (RRF) · C typed neighbourhood expansion · D Personalized PageRank · E cross-encoder re-ranker · F GraphRAG community summaries · G LLM-driven traversal (conflicts with D-14). Recommendation was B + C (+ E optional); the owner chose **E only for now**; B and C stay open for later.
+- Vector search (D-69/D-70) returns the top ~20 records; the re-ranker scores each record's best matching text against the question and re-orders them. Model chosen by golden-set results (bge-reranker-base vs ms-marco-MiniLM-L-6-v2).
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 
