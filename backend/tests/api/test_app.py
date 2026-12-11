@@ -1,56 +1,169 @@
 import json
+import time
 
 from fastapi.testclient import TestClient
 
 from friday.api.app import RateLimiter, Runtime, create_app
 
+NODE = {
+    "id": "grade:x",
+    "label": "Grade",
+    "title": "Fe 500D",
+    "why": ["named"],
+    "data": {},
+    "source": {},
+    "role": "named",
+}
+
 
 class FakeChain:
+    def __init__(self, fail=False, delay=0.0):
+        self.fail, self.delay, self.seen = fail, delay, []
+
     def stream(self, question, history):
+        self.seen.append(list(history))
         yield {"type": "step", "node": "guards", "label": "Checking your question", "line": "Checked the question"}
-        yield {"type": "card", "card": {"status": "answered", "verdict": f"echo: {question}", "history": history}}
+        time.sleep(self.delay)
+        if self.fail:
+            raise RuntimeError("boom")
+        card = {
+            "status": "answered",
+            "question": question,
+            "verdict": f"echo: {question}",
+            "graph": {"nodes": [dict(NODE)], "edges": []},
+            "trace_id": "t1",
+        }
+        yield {"type": "card", "card": card}
 
 
-def _client(limit=4):
+class FakeGraph:
+    def overview(self):
+        return {"nodes": [NODE], "edges": [], "counts": {"Grade": 1}}
+
+    def node(self, i):
+        return NODE if i == "grade:x" else None
+
+    def expand(self, i):
+        return {"node_id": i, "nodes": [], "edges": []} if i == "grade:x" else None
+
+    def enrich(self, card):
+        for n in card["graph"]["nodes"]:
+            n["source"] = {"file": "IS-1786.pdf"}
+        return card
+
+
+def _client(limit=4, chain=None):
     rt = Runtime()
-    rt.chain, rt.driver = FakeChain(), object()
+    rt.chain, rt.driver, rt.graph = chain or FakeChain(), object(), FakeGraph()
     rt.stop = lambda: None
-    return TestClient(create_app(rt, RateLimiter(limit=limit)))
+    return TestClient(create_app(rt, RateLimiter(limit=limit))), rt
 
 
 def _events(body: str):
-    return [json.loads(block.split("data: ", 1)[1]) for block in body.strip().split("\n\n")]
+    out = []
+    for block in body.strip().split("\n\n"):
+        if block.startswith(":"):
+            continue
+        out.append(json.loads(block.split("data: ", 1)[1]))
+    return out
 
 
 def test_health_never_shows_secrets():
-    with _client() as c:
+    c, _ = _client()
+    with c:
         body = c.get("/api/health").json()
-    assert body["ok"] and "key" not in json.dumps(body).lower()
+    assert body["ok"] and body["graph"] and "key" not in json.dumps(body).lower()
 
 
-def test_ask_streams_steps_then_card():
-    with _client() as c:
-        r = c.post("/api/ask", json={"question": "Fe 500D yield?", "history": ["earlier"]})
-    assert r.status_code == 200 and r.headers["content-type"].startswith("text/event-stream")
-    events = _events(r.text)
-    assert [e["type"] for e in events] == ["step", "card"]
-    assert events[1]["card"]["verdict"] == "echo: Fe 500D yield?" and events[1]["card"]["history"] == ["earlier"]
+def test_ask_streams_session_steps_card_and_records_the_session():
+    c, _ = _client()
+    with c:
+        r = c.post("/api/ask", json={"question": "Fe 500D yield?"})
+        assert r.status_code == 200 and r.headers["content-type"].startswith("text/event-stream")
+        events = _events(r.text)
+        assert [e["type"] for e in events] == ["session", "step", "card"]
+        sid = events[0]["session_id"]
+        card = events[-1]["card"]
+        assert events[0]["new"] and card["question_n"] == 1 and card["graph"]["nodes"][0]["source"]["file"]
+        view = c.get(f"/api/sessions/{sid}").json()
+        assert view["questions"][0]["question"] == "Fe 500D yield?"
+        assert view["graph"]["nodes"][0]["questions"] == [1]
 
 
-def test_rate_limit():
-    with _client(limit=2) as c:
-        codes = [c.post("/api/ask", json={"question": "q"}).status_code for _ in range(3)]
-    assert codes == [200, 200, 429]
+def test_follow_up_gets_history_from_the_session_only():
+    chain = FakeChain()
+    c, _ = _client(chain=chain)
+    with c:
+        sid = _events(c.post("/api/ask", json={"question": "What is IS 1786?"}).text)[0]["session_id"]
+        events = _events(c.post("/api/ask", json={"question": "what grades?", "session_id": sid}).text)
+        assert events[0] == {"type": "session", "session_id": sid, "new": False}
+        assert chain.seen == [[], ["What is IS 1786?"]]
+        view = c.get(f"/api/sessions/{sid}").json()
+        assert [q["n"] for q in view["questions"]] == [1, 2]
+        assert view["graph"]["nodes"][0]["questions"] == [1, 2]
+        # the page cannot inject history any more
+        assert c.post("/api/ask", json={"question": "q", "history": ["x"]}).status_code == 422
 
 
-def test_not_ready_and_validation():
+def test_unknown_session_starts_a_new_one():
+    c, _ = _client()
+    with c:
+        ev = _events(c.post("/api/ask", json={"question": "q", "session_id": "0" * 32}).text)[0]
+    assert ev["new"] and ev["session_id"] != "0" * 32
+
+
+def test_error_releases_the_lock():
+    c, rt = _client(chain=FakeChain(fail=True))
+    with c:
+        events = _events(c.post("/api/ask", json={"question": "q"}).text)
+        assert events[-1]["type"] == "error" and "boom" not in json.dumps(events[-1])
+        for _ in range(50):
+            if not rt.lock.locked():
+                break
+            time.sleep(0.01)
+        assert not rt.lock.locked()
+
+
+def test_rate_limit_has_retry_after():
+    c, _ = _client(limit=2)
+    with c:
+        rs = [c.post("/api/ask", json={"question": "q"}) for _ in range(3)]
+    assert [r.status_code for r in rs] == [200, 200, 429] and int(rs[2].headers["retry-after"]) >= 1
+
+
+def test_not_ready_validation_and_no_echo():
     rt = Runtime()
     rt.error, rt.stop = "Neo4j down", lambda: None
     with TestClient(create_app(rt)) as c:
         assert c.post("/api/ask", json={"question": "q"}).status_code == 503
-        assert c.post("/api/ask", json={"question": ""}).status_code == 422
+        r = c.post("/api/ask", json={"question": "", "secret": "call 9876543210"})
+        assert r.status_code == 422 and "9876543210" not in r.text
+        assert c.get("/api/graph").status_code == 503
+        assert c.post("/api/ask", content="x" * 20000, headers={"content-type": "application/json"}).status_code == 413
 
 
-def test_unknown_trace_is_404():
-    with _client() as c:
-        assert c.get("/api/traces/nonexistent-id").status_code == 404
+def test_graph_endpoints():
+    c, _ = _client()
+    with c:
+        assert c.get("/api/graph").json()["counts"] == {"Grade": 1}
+        assert c.get("/api/graph/node", params={"id": "grade:x"}).json()["title"] == "Fe 500D"
+        assert c.get("/api/graph/node", params={"id": "nope"}).status_code == 404
+        assert c.get("/api/graph/expand", params={"id": "grade:x"}).status_code == 200
+        assert c.get("/api/graph/expand", params={"id": "nope"}).status_code == 404
+
+
+def test_sessions_create_get_delete():
+    c, _ = _client()
+    with c:
+        sid = c.post("/api/sessions").json()["session_id"]
+        assert c.get(f"/api/sessions/{sid}").json()["questions"] == []
+        assert c.delete(f"/api/sessions/{sid}").status_code == 200
+        assert c.get(f"/api/sessions/{sid}").status_code == 404
+
+
+def test_traces_bounds_and_unknown_trace():
+    c, _ = _client()
+    with c:
+        assert c.get("/api/traces", params={"n": 1000}).status_code == 422
+        r = c.get("/api/traces/nonexistent-id")
+        assert r.status_code == 404 and "/" not in r.json()["detail"]

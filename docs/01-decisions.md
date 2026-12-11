@@ -392,6 +392,27 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 
 ### D-85 Rate limit — Decided: **4 questions per minute** ★ (D-29)
 - Keeps a laptop demo under the free Gemini per-minute limit even with retries. Options: ★ 4/min · No limit · 10/min.
+- Amended 2026-12-11: counted per client (the page's IP), and a refusal carries `Retry-After`.
+
+### D-86 Whole-graph view — Decided: **overview + expand** ★ (extends D-77)
+- Before any question the Knowledge Graph tab shows an overview: standards, grades, orders, order entries, rules, amendments and test methods (~340 nodes). The 919 requirement lines load when the user opens a standard or grade. Options: ★ Overview + expand · Everything at once (1,325 nodes) · Standards and orders only (~33).
+- Endpoints: `GET /api/graph`, `/api/graph/node?id=`, `/api/graph/expand?id=`.
+
+### D-87 Sessions — Decided: **on the server, in memory** ★ (implements D-19)
+- The server gives each conversation a session id and keeps its redacted questions and graph until 24 h without use or a restart; nothing is written to disk. The page no longer sends history: follow-ups get the session's earlier answered questions, already redacted. Options: ★ Server, in memory · Server, saved to disk · Browser only.
+
+### D-88 Session graph — Decided: **merged, tagged by question** ★
+- One graph with every node any answer in the session used; each node and edge lists the question numbers it came from, so the page can show all or one question's path. Options: ★ Merged and tagged · Latest question only · Separate graph per question.
+
+### D-89 Docker — Decided: **one container per layer on a private network** ★ (extends D-09)
+- Containers: neo4j, loader (runs once: loads the graph if Neo4j is empty, adds the vectors, verifies, exits), backend (the API), and later frontend. Network `friday-bis`; every port binds to 127.0.0.1 so each layer can be debugged alone (Neo4j 7474/7687, API 8000, frontend 5173). The frontend's web server will proxy `/api` to `http://backend:8000`.
+- Owner's choices: models download once into a named volume (★, not baked into the image); proxy + debug ports (★); traces in the repo's `traces/` folder (★); auto-load on first start (instead of ★ one-off container).
+- Only the Neo4j address comes from the container environment (`FRIDAY_NEO4J_URI`); the key and password are still read only from `.env`, mounted read-only. `data/raw` (watermarked PDFs) is never mounted.
+
+### D-90 Audit fixes (2026-12-11) — Decided: **fix the safety gap and the endpoint problems** ★
+- Earlier questions now pass redaction and the injection check (D-27); phone numbers are redacted with spaces, hyphens, +91 or 0. A closed browser tab no longer locks `/api/ask` (each question runs in its own worker thread); keep-alive comments every 10 s; errors never echo the request body; trace ids that do not exist give a plain 404.
+- Card: keeps every claim with its node ids; "Why we're sure" maps each line to its first record and carries the source; refusals send an empty graph, not `{}`. Graph: nodes keep their data when met twice, carry a `role` (cited / named / link / context) and a `flagged` mark for data the owner has not confirmed; cited nodes are highlighted; edges get an id and a plain label; reasons no longer show raw scores.
+- Live questions' vectors are no longer written to disk.
 
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.

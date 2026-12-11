@@ -89,9 +89,10 @@ def build_graph(deps: Deps):
     def guards(state: State) -> dict:
         with t.step("guards") as out:
             g = deps.guards.run(state["question"])
-            out.update(verdict=g.verdict, details=g.details)
+            history = deps.guards.clean_history(state["history"]) if g.allowed else []
+            out.update(verdict=g.verdict, details=g.details, history_kept=len(history))
         t.question = g.text or "(blocked before redaction)"  # only the redacted text reaches the trace (D-27)
-        upd = {"guard": g, "text": g.text}
+        upd = {"guard": g, "text": g.text, "history": history}
         if not g.allowed:
             upd["card"] = Card("refused", g.message)
             return upd | _step(deps, state, "guards", "Stopped: the question is outside what FRIDAY can answer")

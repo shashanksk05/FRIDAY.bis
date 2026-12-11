@@ -1,8 +1,33 @@
-# Neo4j for FRIDAY (D-09). Run from the repo root:
-#   docker compose --env-file .env -f infra/docker-compose.yml up -d
-# Ports bind to 127.0.0.1 only; v2 exposed them on all interfaces with a default password.
+# FRIDAY in Docker (D-09, D-89). Run from the repo root:
+#   docker compose --env-file .env -f infra/docker-compose.yml up -d --build
+#
+# Layers, one container each, on the private network "friday":
+#   neo4j     the graph                       127.0.0.1:7474 (Browser), 127.0.0.1:7687 (bolt)
+#   loader    runs once: loads the graph if Neo4j is empty, adds search vectors, verifies, exits
+#   backend   the FastAPI app (friday.api)    127.0.0.1:8000
+#   frontend  (to come) serves the page on 127.0.0.1:5173 and proxies /api to http://backend:8000
+# Every port binds to 127.0.0.1 only, so each layer can be debugged alone from the Mac and nothing is exposed to
+# the network. Inside the network the services reach each other by name (neo4j, backend).
+#
 # Not "friday": v2 used that project name, and its leftover volume friday_neo4j_data still holds v2 data.
 name: friday-bis
+
+x-backend: &backend
+  build:
+    context: ../backend
+  image: friday-bis-backend
+  environment:
+    FRIDAY_NEO4J_URI: bolt://neo4j:7687 # the only setting taken from the environment; secrets stay in .env
+  # Only what the loader reads, read-only. data/raw is NOT mounted: the BIS PDFs there carry the owner's
+  # watermark (AGENTS.md); only its manifest.csv is needed.
+  volumes:
+    - ../.env:/app/.env:ro
+    - ../data/csv:/app/data/csv:ro
+    - ../data/build:/app/data/build:ro
+    - ../data/extracted:/app/data/extracted:ro
+    - ../data/raw/manifest.csv:/app/data/raw/manifest.csv:ro
+    - models:/models
+  networks: [friday]
 
 services:
   neo4j:
@@ -19,6 +44,7 @@ services:
       NEO4J_server_memory_pagecache_size: 256m
     volumes:
       - neo4j_data:/data
+    networks: [friday]
     healthcheck:
       test: ["CMD-SHELL", "cypher-shell -u neo4j -p \"$${NEO4J_AUTH#neo4j/}\" 'RETURN 1' >/dev/null 2>&1"]
       interval: 10s
@@ -26,5 +52,41 @@ services:
       retries: 12
       start_period: 20s
 
+  loader:
+    <<: *backend
+    command: ["python", "-m", "friday.loader.boot"]
+    restart: "no"
+    depends_on:
+      neo4j:
+        condition: service_healthy
+
+  backend:
+    <<: *backend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes: # the API needs no data files: everything comes from Neo4j (build/ only warms the vector cache)
+      - ../.env:/app/.env:ro
+      - ../data/build:/app/data/build:ro
+      - ../traces:/app/traces
+      - models:/models
+    depends_on:
+      neo4j:
+        condition: service_healthy
+      loader:
+        condition: service_completed_successfully
+
+  # frontend: added with the frontend step. Sketch:
+  #   build: ../frontend
+  #   ports: ["127.0.0.1:5173:80"]
+  #   networks: [friday]
+  #   depends_on: { backend: { condition: service_healthy } }
+  #   (its web server proxies /api/ to http://backend:8000; SSE needs proxy buffering off)
+
+networks:
+  friday:
+    name: friday-bis
+
 volumes:
   neo4j_data:
+  models:

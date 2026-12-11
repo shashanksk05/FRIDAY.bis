@@ -82,13 +82,20 @@ class Embedder:
         chunk = len(todo) if self.spec.kind == "local" else GEMINI_PER_MINUTE
         for i in range(0, len(todo), max(1, chunk)):
             part = todo[i : i + chunk]
-            vecs = self._compute([t for _, t in part], mode)
-            self.cache_path.parent.mkdir(parents=True, exist_ok=True)
-            with self.cache_path.open("a") as f:
-                for (k, _), v in zip(part, vecs, strict=True):
-                    v = [round(float(x), 6) for x in v]
-                    self._cache[k] = v
-                    f.write(json.dumps({"h": k, "v": v}) + "\n")
+            vecs = [[round(float(x), 6) for x in v] for v in self._compute([t for _, t in part], mode)]
+            for (k, _), v in zip(part, vecs, strict=True):
+                self._cache[k] = v
+            if mode == "query" and self.spec.kind == "local":
+                # live questions are never written to disk (D-27); local vectors are cheap to recompute. The
+                # Gemini model is used only by the eval (golden questions), where the cache saves quota.
+                continue
+            try:
+                self.cache_path.parent.mkdir(parents=True, exist_ok=True)
+                with self.cache_path.open("a") as f:
+                    for (k, _), v in zip(part, vecs, strict=True):
+                        f.write(json.dumps({"h": k, "v": v}) + "\n")
+            except OSError:  # read-only data folder (the API container): keep the vectors in memory only
+                pass
             if self.spec.kind != "local" and i + chunk < len(todo):
                 time.sleep(61)  # free tier: 100 texts per minute
         out = np.array([self._cache[k] for k in keys], dtype=np.float32)

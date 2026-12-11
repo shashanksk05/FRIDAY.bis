@@ -13,6 +13,9 @@ DEFAULTS = {
     "NEO4J_URI": "bolt://127.0.0.1:7687",
     "NEO4J_USER": "neo4j",
 }
+# The one setting the environment may override: the Neo4j address, which differs inside Docker
+# (bolt://neo4j:7687 on the compose network). Not a secret; the key and password come from .env only.
+URI_OVERRIDE = "FRIDAY_NEO4J_URI"
 # v2 silently fell back to a GOOGLE_API_KEY set in the OS environment; v3 never reads these.
 IGNORED_ENV_VARS = ("GOOGLE_API_KEY", "GEMINI_API_KEY")
 
@@ -35,7 +38,7 @@ class Settings:
         return {
             "env_file": str(self.env_file),
             "GEMINI_API_KEY": f"set from .env (fingerprint {fingerprint(self.gemini_api_key)})",
-            "NEO4J_URI": self.neo4j_uri,
+            "NEO4J_URI": self.neo4j_uri + (f" (from {URI_OVERRIDE})" if os.environ.get(URI_OVERRIDE) else ""),
             "NEO4J_USER": self.neo4j_user,
             "NEO4J_PASSWORD": "set from .env",
             "ignored_os_env_vars": ", ".join(self.ignored_env_vars) or "none",
@@ -58,7 +61,7 @@ def load_settings(env_file: Path = DEFAULT_ENV_FILE) -> Settings:
     return Settings(
         env_file=env_file,
         gemini_api_key=values["GEMINI_API_KEY"],
-        neo4j_uri=values.get("NEO4J_URI") or DEFAULTS["NEO4J_URI"],
+        neo4j_uri=os.environ.get(URI_OVERRIDE) or values.get("NEO4J_URI") or DEFAULTS["NEO4J_URI"],
         neo4j_user=values.get("NEO4J_USER") or DEFAULTS["NEO4J_USER"],
         neo4j_password=values["NEO4J_PASSWORD"],
         ignored_env_vars=tuple(v for v in IGNORED_ENV_VARS if os.environ.get(v)),

@@ -64,6 +64,20 @@ class Guards:
             return GuardResult(False, "off_topic", text, REFUSALS["off_topic"], details)
         return GuardResult(True, "borderline" if top.verdict == "borderline" else "ok", text, "", details)
 
+    def clean_history(self, items: list[str]) -> list[str]:
+        """Earlier questions get the same treatment as a new one before any model sees them (D-27): normalised,
+        length-capped, redacted, and dropped if the injection check blocks them. No topic check: a follow-up
+        such as "and Fe 550D?" is off-topic on its own and only makes sense with its history."""
+        out = []
+        for item in items:
+            text = normalise(item)
+            if not text or len(text) > MAX_CHARS:
+                continue
+            text, _ = redact(text)
+            if not self.injection.check(strip_redactions(text)).blocked:
+                out.append(text)
+        return out
+
 
 def final_topic_decision(guard: GuardResult, intent_value) -> bool:
     """Second line of D-24. The intent step can always refuse (brands and prices look in-domain to the local

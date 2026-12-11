@@ -43,16 +43,18 @@ class Subgraph:
     def add(
         self, node_id: str, label: str, title: str, why: str, data: dict | None = None, highlight: bool = False
     ) -> None:
-        if node_id in self.nodes:
-            n = self.nodes[node_id]
-            if why not in n["why"]:
-                n["why"].append(why)
-            n["highlight"] = n["highlight"] or highlight
-            return
         data = dict(data or {})
         source = {k: data.pop(k) for k in ("source_id", "page", "clause", "table") if k in data}
         for k in [k for k in data if k.startswith("emb_")]:
             data.pop(k)
+        if node_id in self.nodes:  # a node met again keeps every reason and fills in data it lacked
+            n = self.nodes[node_id]
+            if why not in n["why"]:
+                n["why"].append(why)
+            n["highlight"] = n["highlight"] or highlight
+            n["data"] = data | n["data"]
+            n["source"] = source | n["source"]
+            return
         self.nodes[node_id] = {
             "id": node_id,
             "label": label,
@@ -76,12 +78,54 @@ class Subgraph:
         keep = core | bridges
         for x in expand or set():
             keep |= nbrs.get(x, set())
-        out = Subgraph({k: v for k, v in self.nodes.items() if k in keep})
-        out.edges = [e for e in self.edges if e["from"] in out.nodes and e["to"] in out.nodes]
+
+        def role(k: str) -> str:  # why the node is drawn: what the answer used, what you asked about, a link
+            return "cited" if k in cited else "named" if k in named else "link" if k in bridges else "context"
+
+        out = Subgraph(
+            {
+                k: v | {"role": role(k), "highlight": v["highlight"] or k in cited}
+                for k, v in self.nodes.items()
+                if k in keep
+            }
+        )
+        seen: set[tuple] = set()
+        for e in self.edges:
+            key = (e["from"], e["rel"], e["to"])
+            if e["from"] in out.nodes and e["to"] in out.nodes and key not in seen:
+                seen.add(key)
+                out.edges.append(e)
         return out
 
     def to_dict(self) -> dict:
-        return {"nodes": list(self.nodes.values()), "edges": self.edges}
+        return {"nodes": list(self.nodes.values()), "edges": [edge_view(e) for e in self.edges]}
+
+
+EDGE_LABELS = {  # plain words for each link, for the graph view (D-78)
+    "HAS_GRADE": "has grade",
+    "HAS_REQUIREMENT": "requires",
+    "BELONGS_TO": "part of",
+    "TESTED_BY": "tested by",
+    "HAS_TEST_METHOD": "uses test",
+    "AMENDED_BY": "changed by",
+    "AMENDS": "amends",
+    "ADDS_GRADE": "adds grade",
+    "SUPERSEDED_BY": "replaced by",
+    "EDITION_OF": "other edition",
+    "COVERED_BY": "made compulsory by",
+    "ITEM_OF": "entry of",
+    "DEFERS": "postpones",
+    "HAS_PROVISION": "contains rule",
+    "REQUIRES_STANDARD": "requires standard",
+}
+
+
+def edge_view(e: dict) -> dict:
+    """One edge as the page draws it: stable id, raw relation and a plain label."""
+    return e | {
+        "id": f"{e['from']}|{e['rel']}|{e['to']}",
+        "label": EDGE_LABELS.get(e["rel"], e["rel"].lower().replace("_", " ")),
+    }
 
 
 @dataclass
@@ -384,11 +428,7 @@ def assemble(
             if rid in named
             else f"replaces {replaced_by[rid]}, which is superseded"
             if rid in replaced_by
-            else (
-                f"best match for your question (score {scores[rid]:.2f})"
-                if scores and rid in scores
-                else "found by search"
-            )
+            else ("one of the best matches for your question" if scores and rid in scores else "found by search")
         )
         title = props.get("plain_name") or props.get("plain_rule") or props.get("product") or props.get("title") or rid
         sg.add(rid, lab, title[:80], why, props, highlight=True)

@@ -59,6 +59,7 @@ class Chain:
                 trace.save()
         card: Card = final.get("card") or Card("couldnt_confirm", "Something went wrong.")
         card.steps = list(final.get("steps", []))
+        card.question = final.get("text") or ""
         card.trace_id = trace.id
         yield {"type": "card", "card": card.to_dict()}
 

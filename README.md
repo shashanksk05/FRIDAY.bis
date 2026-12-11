@@ -34,7 +34,28 @@ uv run python -m friday.pipeline "Can cement be sold without the ISI mark?"   # 
 uv run uvicorn friday.api.app:app --host 127.0.0.1 --port 8000                # the API
 ```
 
-API: `POST /api/ask` with `{"question": "..."}` streams the steps and then the answer card as server-sent events; `GET /api/health`; `GET /api/traces` and `/api/traces/{id}`. Limit: 4 questions a minute per client.
+API (full list and event format at the top of `backend/friday/api/app.py`):
+
+| Endpoint | What it does |
+|---|---|
+| `POST /api/ask` `{question, session_id?}` | server-sent events: `session`, `step`…, then `card` (or `error`); 4 a minute per client |
+| `POST /api/sessions`, `GET`/`DELETE /api/sessions/{id}` | a conversation: its redacted questions and merged graph, tagged by question (in memory, 24 h) |
+| `GET /api/graph` | the whole-graph overview (~340 nodes) |
+| `GET /api/graph/node?id=` / `/api/graph/expand?id=` | one node's data and source / its neighbours, requirement lines included |
+| `GET /api/health`, `/api/traces`, `/api/traces/{id}` | readiness and debug traces |
+
+### Docker
+
+Each layer runs in its own container on the private network `friday-bis` (D-89). From the repo root:
+
+```sh
+docker compose --env-file .env -f infra/docker-compose.yml up -d --build   # neo4j, loader (runs once), backend
+docker compose -f infra/docker-compose.yml logs loader                     # what the first-start load did
+docker compose -f infra/docker-compose.yml logs -f backend
+curl http://127.0.0.1:8000/api/health
+```
+
+The first start downloads the local models (~1 GB) into the `models` volume, so the backend takes a few minutes to report healthy. The loader loads the graph only when Neo4j is empty; `docker compose -f infra/docker-compose.yml run --rm loader python -m friday.loader.boot --force` reloads it. Ports: Neo4j 127.0.0.1:7474/7687, API 127.0.0.1:8000, frontend (to come) 127.0.0.1:5173.
 
 ### Evaluation
 

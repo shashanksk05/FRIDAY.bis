@@ -15,7 +15,7 @@ def _deps(guard, tmp_path):
     return g.Deps(
         session=None,
         client=None,
-        guards=SimpleNamespace(run=lambda q: guard),
+        guards=SimpleNamespace(run=lambda q: guard, clean_history=lambda h: list(h)),
         retriever=SimpleNamespace(retrieve=lambda s, q, top: ([], {})),
         index=SimpleNamespace(standards={}),
         trace=Trace(None, tmp_path),
