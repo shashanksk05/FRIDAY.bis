@@ -37,7 +37,11 @@ Rules:
 - Answer with the specific values that settle the question: state the numbers with their conditions, exclusions
   and dates. For a comparison, give each side's value and say what the difference means.
 - Never say the data lacks something if the context has values that answer it.
-- Start the verdict with a direct answer ("Yes", "No", "It depends", or the value asked for).
+- Start the verdict with a direct answer ("Yes", "No", or the value asked for). Use "It depends" only when the
+  context gives different rules for cases the question does not settle.
+- Before answering, check the context for exemptions, exceptions and deferrals that cover the exact case asked
+  about (a weight, size, product type or date): a specific exemption or exception overrides the general rule.
+- Put side details (amendment history, clauses about other cases) in the explanation, not the verdict.
 - If a line is marked "BIS guidance, not law", say it is BIS guidance.
 - If something is deferred or not enforced today, say so with the date.
 - If a name is listed under "Not in the data", say it does not exist in FRIDAY's data.

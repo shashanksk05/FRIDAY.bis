@@ -153,7 +153,8 @@ def main():
                     "article of gold; hallmarking now under the BIS Act 2016."},
         {"id": A3, "standard_id": STD, "number": "3", "issued": "2026-08", "source_id": SA3,
          "summary": "Gold coins must be 24 KF (lower purity in coin shape counts as an artefact); deletes clause "
-                    "6.2.1, which allowed articles under 2 g to be hallmarked."},
+                    "6.2.1 of this standard, which said articles under 2 g may be hallmarked. This does not change "
+                    "the Hallmarking Order 2020: articles under 2 g remain exempt from mandatory hallmarking."},
     ]
     tms = [{"id": TM_ASSAY, "standard_id": "", "title": "Fire assay (cupellation) of gold (IS 1418)",
             "plain_summary": "The laboratory method used to measure gold content in parts per thousand. Samples are "

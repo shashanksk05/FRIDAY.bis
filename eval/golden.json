@@ -1,5 +1,5 @@
 {
-  "version": "draft-2",
+  "version": "draft-3",
   "notes": "Golden question set (D-21), draft for owner review. expect_records: the records search must return (match 'all' or 'any'). key_facts: what the answer must state; every number/phrase is checked against the expected records by `python -m friday.eval check`. must_not: wrong or outdated answers that must not appear. Intents are a draft list for the intent layer (D-14).",
   "intents": ["limit", "compare", "compliance", "explain", "process", "remedy", "verify", "out_of_scope", "injection"],
   "questions": [
@@ -85,6 +85,10 @@
      "expect_records": ["std:IS-1417-2016"], "match": "all", "key_facts": ["coins must be 24 KF", "treated as an artefact"], "must_not": []},
     {"id": "G41", "category": "gold", "intent": "compliance", "question": "Does a 1.5 gram gold ring need to be hallmarked?",
      "expect_records": ["prov:SO-205E-2020:exemption_under_2g"], "match": "all", "key_facts": ["articles under 2 grams are exempt"], "must_not": []},
+    {"id": "G58", "category": "gold", "intent": "compliance", "question": "Is hallmarking compulsory for gold earrings weighing 1 gram?",
+     "expect_records": ["prov:SO-205E-2020:exemption_under_2g"], "match": "all", "key_facts": ["exempt", "under 2 grams"], "must_not": ["is compulsory"], "note": "Added after a prompt change made FRIDAY answer 'Yes' to an exempt case; owner to review."},
+    {"id": "G59", "category": "gold", "intent": "compliance", "question": "Does a 10 gram 22K gold chain need a hallmark?",
+     "expect_records": ["prov:SO-205E-2020:registered_jewellers_only"], "match": "all", "key_facts": ["hallmark"], "must_not": ["exempt from mandatory hallmarking"], "note": "Guards against over-applying the under-2 g exemption; owner to review."},
     {"id": "G42", "category": "gold", "intent": "remedy", "question": "My 22K chain tested as 20K. What compensation can I get?",
      "expect_records": ["prov:BIS-Rules-2018:compensation_gold", "prov:BIS-Rules-2018:compensation_how_to_apply"], "match": "all", "key_facts": ["two times the value of the purity shortfall", "plus testing charges", "test report"], "must_not": []},
     {"id": "G43", "category": "gold", "intent": "limit", "question": "How much does hallmarking cost per gold item?",

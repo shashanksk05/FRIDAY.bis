@@ -25,6 +25,21 @@ uv run pytest
 
 Neo4j Browser is at <http://127.0.0.1:7474>. Every layer runs alone with `uv run python -m friday.<layer>`.
 
+### Ask FRIDAY
+
+From `backend/`, with Neo4j up and the graph loaded (`uv run python -m friday.loader load`):
+
+```sh
+uv run python -m friday.pipeline "Can cement be sold without the ISI mark?"   # one question, steps + answer card
+uv run uvicorn friday.api.app:app --host 127.0.0.1 --port 8000                # the API
+```
+
+API: `POST /api/ask` with `{"question": "..."}` streams the steps and then the answer card as server-sent events; `GET /api/health`; `GET /api/traces` and `/api/traces/{id}`. Limit: 4 questions a minute per client.
+
+### Evaluation
+
+`uv run python -m friday.eval <check|retrieval|intent|assembly|guards|answers>`. Results go to `eval/results/`.
+
 ## Start here
 
 | If you are... | Read |

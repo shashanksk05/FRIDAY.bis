@@ -382,6 +382,17 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-82 Failed claims — Decided: **remove them; retry once if the verdict depends on one** ★ (implements D-26)
 - A claim whose cited nodes do not exist in the assembled records, or whose numbers, units or IS/S.O. codes do not match them, is removed and never shown. If the verdict itself fails, Gemini gets one retry with the errors listed; then the safe "couldn't confirm" card. Numbers the user typed are allowed without a citation. Options: ★ Remove + retry on verdict · Show as "unconfirmed" · Reject the whole answer.
 
+## P. Pipeline and API (2026-12-11)
+
+### D-83 Retriever — Decided: **keep the custom retriever; drop neo4j-graphrag** ★ (amends D-15)
+- D-15 named LangGraph + `neo4j-graphrag` (VectorCypherRetriever). Retrieval was built custom instead (bge-base vectors in Neo4j's own index, best-part scoring, MiniLM re-ranker, whole-record assembler) and measured (94.3% hit@1; 100% key facts in assembled records). Claude flagged the deviation late. D-15 now reads: LangGraph + the Neo4j Python driver. Options: ★ Keep custom · Switch to neo4j-graphrag · Wrap custom in its interface.
+
+### D-84 API response — Decided: **stream the steps (server-sent events), then the card** ★
+- The page shows each step as it finishes (D-17), then the card and the answer graph. Options: ★ Stream · One JSON response · Both endpoints.
+
+### D-85 Rate limit — Decided: **4 questions per minute** ★ (D-29)
+- Keeps a laptop demo under the free Gemini per-minute limit even with retries. Options: ★ 4/min · No limit · 10/min.
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 

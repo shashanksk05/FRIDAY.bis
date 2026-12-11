@@ -18,6 +18,10 @@ def main() -> int:
     with GraphDatabase.driver(s.neo4j_uri, auth=(s.neo4j_user, s.neo4j_password)) as d, d.session() as ses:
         card = Chain(ses).ask(args.question, args.history)
     print(f"[{card.status}] trace {card.trace_id}")
+    if card.steps:
+        print("HOW FRIDAY FOUND THIS:")
+        for i, line in enumerate(card.steps, 1):
+            print(f"  {i}. {line}")
     if card.message:
         print(card.message)
         return 0

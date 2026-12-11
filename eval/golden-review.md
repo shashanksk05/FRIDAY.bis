@@ -1,4 +1,4 @@
-# Golden question set — draft-2
+# Golden question set — draft-3
 
 Generated from `eval/golden.json` by `python -m friday.eval check`. Edit the JSON, not this file.
 For each question: is it worded like a real user? Is the answer key right and complete?
@@ -142,6 +142,16 @@ For each question: is it worded like a real user? Is the answer key right and co
 - [ ] **G41** “Does a 1.5 gram gold ring need to be hallmarked?”
   - Intent: compliance · Records (all): `prov:SO-205E-2020:exemption_under_2g`
   - Must say: articles under 2 grams are exempt
+- [ ] **G58** “Is hallmarking compulsory for gold earrings weighing 1 gram?”
+  - Intent: compliance · Records (all): `prov:SO-205E-2020:exemption_under_2g`
+  - Must say: exempt; under 2 grams
+  - Must not say: is compulsory
+  - Note: Added after a prompt change made FRIDAY answer 'Yes' to an exempt case; owner to review.
+- [ ] **G59** “Does a 10 gram 22K gold chain need a hallmark?”
+  - Intent: compliance · Records (all): `prov:SO-205E-2020:registered_jewellers_only`
+  - Must say: hallmark
+  - Must not say: exempt from mandatory hallmarking
+  - Note: Guards against over-applying the under-2 g exemption; owner to review.
 - [ ] **G42** “My 22K chain tested as 20K. What compensation can I get?”
   - Intent: remedy · Records (all): `prov:BIS-Rules-2018:compensation_gold`, `prov:BIS-Rules-2018:compensation_how_to_apply`
   - Must say: two times the value of the purity shortfall; plus testing charges; test report

@@ -45,10 +45,11 @@ Done: skeleton, config, trace, Neo4j Docker; dataset steps 1–9 (cement, steel,
 
 Traversal decided (D-74/D-75: MiniLM re-ranker). Answer graph decided (D-76–D-78). Next, in order (owner to confirm):
 0. ~~**Record assembler + answer subgraph**~~ done 2026-12-11 (`friday.retrieval.assemble`; `python -m friday.eval assembly`: key facts complete 100% from the expected records and, after D-79, 100% end-to-end; median context ~17k chars, max ~101k). Was: per record type, fetch the complete record (rows, grades, amendments with history, QCO entries and deferral dates, supersession, related provisions) and the query-related subgraph; golden completeness check (every key fact present) and size check.
-1. **Retrieval combine step** per the chosen traversal method + D-73 (vector search + intent templates, merged and traced).
+1. ~~**Retrieval combine step**~~ done (`friday.retrieval.retrieve`: vector search + MiniLM re-ranker + intent templates, merged and traced).
 2. ~~**Guards**~~ done 2026-12-11 (`friday.guards`, D-80): normalise → PII redaction → injection (regex + ProtectAI DeBERTa, local) → topic (bge-base vs `topic_examples.json`), with the intent step as second line (fail closed). `python -m friday.eval guards`: 0 of 60 legitimate questions refused; of 15 that must be blocked, 9 blocked locally and the other 6 returned out_of_scope from the intent step.
-3. **Answer + fact check** (D-25, D-26): claims with node ids, checked against stored values.
-4. **Pipeline + API** (D-15, D-40), then the **frontend** (D-16–D-18, D-34).
+3. ~~**Answer + fact check**~~ done 2026-12-11 (`friday.llm.answer`, `friday.factcheck`, D-81/D-82): claims cite node ids; ids, numbers, units, dates and codes are checked against stored values; failed claims removed, retry on the verdict, then Flash, then "couldn't confirm". `python -m friday.eval answers`: 53/53 answered, 4/4 guard questions refused, key facts 90.6% after review, 0 must-not breaches.
+4. ~~**Pipeline + API**~~ done 2026-12-11 (`friday.pipeline`, `friday.api`, D-83–D-85): LangGraph, one node per step with a plain reasoning line; FastAPI with SSE `POST /api/ask`, `/api/health`, `/api/traces`; 4 questions/min per client; the trace keeps only the redacted question. Golden set now draft-3 (59 questions, G58/G59 for owner review).
+5. **Frontend** (D-16–D-18, D-34, D-76–D-78): ask the owner first.
 
 ## 5. Things the owner explicitly does NOT want
 
@@ -65,6 +66,9 @@ Traversal decided (D-74/D-75: MiniLM re-ranker). Answer graph decided (D-76–D-
 | `config` | Built and tested. Reads `.env` only; reports any `GOOGLE_API_KEY`/`GEMINI_API_KEY` in the shell as ignored; prints a key fingerprint, never the key | `uv run python -m friday.config --ping-neo4j` |
 | `trace` | Built and tested. One JSON file per request under `traces/<date>/`, one step per layer, errors recorded | `uv run python -m friday.trace list` / `show <id>` |
 | Neo4j | `infra/docker-compose.yml`, project `friday-bis`, ports on 127.0.0.1, 512 MB heap | see README |
-| All other layers | Empty packages with a one-line purpose | — |
+| `preprocess`, `loader` | Built and tested; graph loaded and verified | `uv run python -m friday.loader verify` |
+| `retrieval`, `intent`, `guards`, `llm`, `factcheck` | Built and tested | `uv run python -m friday.eval <step>` |
+| `pipeline` | Built and tested | `uv run python -m friday.pipeline "question"` |
+| `api` | Built and tested | `uv run uvicorn friday.api.app:app --host 127.0.0.1 --port 8000` |
 
 Docker gotcha found in session 2: this Mac has leftover v2 containers and a v2 volume `friday_neo4j_data` from Compose project `friday`. v3 uses project `friday-bis` so the two never share data. Leave the v2 volume alone unless the owner says to delete it.
