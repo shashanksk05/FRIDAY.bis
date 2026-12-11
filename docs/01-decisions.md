@@ -351,6 +351,9 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 - Options presented: A vector only (current) · B hybrid keyword + vector (RRF) · C typed neighbourhood expansion · D Personalized PageRank · E cross-encoder re-ranker · F GraphRAG community summaries · G LLM-driven traversal (conflicts with D-14). Recommendation was B + C (+ E optional); the owner chose **E only for now**; B and C stay open for later.
 - Vector search (D-69/D-70) returns the top ~20 records; the re-ranker scores each record's best matching text against the question and re-orders them. Model chosen by golden-set results (bge-reranker-base vs ms-marco-MiniLM-L-6-v2).
 
+### D-75 Re-ranker model — Decided: **cross-encoder/ms-marco-MiniLM-L-6-v2, on by default** ★
+- Golden draft-2 (hit@1 / hit@3 / MRR): bge-base alone 92.5 / 86.8 / 93.2 · + MiniLM-L6 94.3 / 84.9 / 95.0 (~0.2 s per question) · + bge-reranker-base 83.0 / 79.2 / 88.2 (~1.2 s). MiniLM gains G14 and G50 at #1 and loses G43 (it ranks the 2026 fee regulation, which holds the same fees, above the fee provision). Options: ★ Use MiniLM-L6 · Build it, keep it off · Try bge-reranker-v2-m3. One setting turns it off; re-measure whenever the golden set grows. Results: `eval/results/retrieval-2026-12-11-rerank.md`.
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 

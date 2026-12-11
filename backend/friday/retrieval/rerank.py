@@ -14,6 +14,7 @@ RERANKERS = {
     "bge_reranker_base": "BAAI/bge-reranker-base",
     "minilm_l6": "cross-encoder/ms-marco-MiniLM-L-6-v2",
 }
+DEFAULT_RERANKER = "minilm_l6"  # D-75; None turns re-ranking off
 CANDIDATES = 20  # records from vector search to re-rank
 PARTS_PER_RECORD = 2  # best-matching parts joined as the record's text
 MAX_CHARS = 1500

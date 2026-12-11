@@ -45,3 +45,20 @@ def test_defaults_follow_d69_d70():
     assert inspect.signature(search).parameters["scoring"].default == "best"
     assert inspect.signature(group).parameters["scoring"].default == "best"
     assert DEFAULT_MODEL == "bge_base"
+
+
+def test_reranker_reorders_by_cross_encoder_score():
+    from types import SimpleNamespace
+
+    from friday.retrieval.rerank import Reranker
+    from friday.retrieval.search import RecordHit
+
+    hits = [
+        RecordHit("A", "standard", 0.9, [(0.9, "pA", "clause")]),
+        RecordHit("B", "provision", 0.8, [(0.8, "pB", "provision")]),
+    ]
+    rr = Reranker(
+        "minilm_l6", SimpleNamespace(predict=lambda pairs, **kw: [0.1 if "about A" in t else 2.0 for _, t in pairs])
+    )
+    ranked = rr.rerank("q", hits, {"pA": "about A", "pB": "about B"})
+    assert [h.record_id for h in ranked] == ["B", "A"] and ranked[0].score == 2.0

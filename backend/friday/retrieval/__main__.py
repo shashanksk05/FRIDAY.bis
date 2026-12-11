@@ -13,6 +13,7 @@ def main() -> int:
     p_s.add_argument("question")
     p_s.add_argument("--model", default="bge_base", choices=sorted(MODELS))
     p_s.add_argument("--top", type=int, default=5)
+    p_s.add_argument("--no-rerank", action="store_true", help="vector search only (D-75 switch)")
     args = parser.parse_args()
 
     from neo4j import GraphDatabase
@@ -28,9 +29,11 @@ def main() -> int:
                 n = embed_parts(ses, Embedder(MODELS[key]))
                 print(f"{key}: {n} parts embedded and indexed")
             return 0
-        from friday.retrieval.search import search
+        from friday.retrieval.retrieve import Retriever
 
-        hits = search(ses, args.model, Embedder(MODELS[args.model]).query(args.question), top=args.top)
+        retriever = Retriever(args.model, None if args.no_rerank else "minilm_l6")
+        hits, trace = retriever.retrieve(ses, args.question, top=args.top)
+        print(f"vector {trace['vector_ms']} ms" + (f", re-rank {trace['rerank_ms']} ms" if trace["reranker"] else ""))
         for i, h in enumerate(hits, 1):
             print(f"{i}. {h.record_id}  ({h.record_type})  score {h.score:.3f}")
             for cos, pid, kind in h.parts[:3]:
