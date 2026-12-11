@@ -19,6 +19,7 @@ export interface SheetData extends Record<string, unknown> {
   isNumber: string | null;
   questions?: number[];
   showQuestions?: boolean;
+  farLabel?: boolean; // keep a readable name when zoomed out (few records on screen)
 }
 
 export interface GroupRow {
@@ -134,6 +135,7 @@ function groupCard(id: string, title: string, subtitle: string, family: Family, 
 
 const REGION_PAD = 28;
 const REGION_HEAD = 56;
+const OVERVIEW_HEAD = 140; // room for the family title, which counter-scales when zoomed out
 
 /** "All standards": four family regions, entries and rules folded into cards per order. */
 export async function buildOverview(ov: OverviewGraph): Promise<Built> {
@@ -157,7 +159,7 @@ export async function buildOverview(ov: OverviewGraph): Promise<Built> {
 
   const singles = ov.nodes.filter((n) => !remap.has(n.id));
   const groupNodes = [...groups.entries()].map(([gid, g]) =>
-    groupCard(gid, g.kind === "entries" ? `${g.members.length} products in this order` : `${g.members.length} rules`, g.reg.title, "law", g.members),
+    groupCard(gid, g.kind === "entries" ? `${g.members.length} ${g.members.length === 1 ? "product" : "products"}` : `${g.members.length} ${g.members.length === 1 ? "rule" : "rules"}`, g.reg.title, "law", g.members),
   );
   const keepIds = new Set([...singles.map((n) => n.id), ...groupNodes.map((n) => n.id)]);
   const edges = toEdges(ov.edges, remap, keepIds);
@@ -173,7 +175,16 @@ export async function buildOverview(ov: OverviewGraph): Promise<Built> {
     if (!lnodes.length) continue;
     const ids = new Set(lnodes.map((n) => n.id));
     const regionEdges = edges.filter((e) => ids.has(e.source) && ids.has(e.target)).map((e) => ({ id: e.id, from: e.source, to: e.target }));
-    const pos = await layout(lnodes, regionEdges);
+    // records with no links between them (shared test methods): a compact grid, not a tall column
+    let pos: Map<string, Placed>;
+    if (!regionEdges.length) {
+      pos = new Map();
+      const cols = Math.ceil(Math.sqrt(lnodes.length * 1.5));
+      lnodes.forEach((n, i) => pos.set(n.id, { x: (i % cols) * (n.w + 60), y: Math.floor(i / cols) * (n.h + 40) }));
+    } else {
+      // wider gaps than answer graphs: zoomed-out labels need room (semantic zoom)
+      pos = await layout(lnodes, regionEdges, { layers: 250, nodes: 34, components: 110 });
+    }
     regions.push({ family: f, lnodes, pos, box: bounds(lnodes, pos) });
   }
 
@@ -183,7 +194,7 @@ export async function buildOverview(ov: OverviewGraph): Promise<Built> {
   const products = regions.filter((r) => r.family !== "law");
   const place = (r: (typeof regions)[number], ox: number, oy: number) => {
     const w = r.box.w + REGION_PAD * 2;
-    const h = r.box.h + REGION_PAD * 2 + REGION_HEAD;
+    const h = r.box.h + REGION_PAD * 2 + OVERVIEW_HEAD;
     nodes.push({
       id: `region:${r.family}`,
       type: "region",
@@ -197,9 +208,9 @@ export async function buildOverview(ov: OverviewGraph): Promise<Built> {
     });
     for (const ln of r.lnodes) {
       const p = r.pos.get(ln.id)!;
-      const position = { x: ox + REGION_PAD + p.x - r.box.x, y: oy + REGION_HEAD + REGION_PAD + p.y - r.box.y };
+      const position = { x: ox + REGION_PAD + p.x - r.box.x, y: oy + OVERVIEW_HEAD + REGION_PAD + p.y - r.box.y };
       const g = groupNodes.find((x) => x.id === ln.id);
-      if (g) nodes.push({ ...g, position });
+      if (g) nodes.push({ ...g, position, zIndex: 2 });
       else {
         const n = byId.get(ln.id)!;
         nodes.push({
@@ -209,6 +220,7 @@ export async function buildOverview(ov: OverviewGraph): Promise<Built> {
           width: ln.w,
           height: ln.h,
           data: { node: n, family: r.family, isNumber: isNumberOf(n) },
+          zIndex: n.label === "Standard" || n.label === "Regulation" ? 3 : 1, // names above the dots
         });
       }
     }
@@ -217,7 +229,7 @@ export async function buildOverview(ov: OverviewGraph): Promise<Built> {
   // pack regions into rows (in order: laws, cement, steel, gold, shared) so the whole fits a landscape screen
   const GAP = 64;
   const ordered = [...(law ? [law] : []), ...products];
-  const dims = ordered.map((r) => ({ w: r.box.w + REGION_PAD * 2, h: r.box.h + REGION_PAD * 2 + REGION_HEAD }));
+  const dims = ordered.map((r) => ({ w: r.box.w + REGION_PAD * 2, h: r.box.h + REGION_PAD * 2 + OVERVIEW_HEAD }));
   const TARGET = 1.75;
   let best: number[][] = [ordered.map((_, i) => i)];
   let bestScore = Infinity;
@@ -326,7 +338,7 @@ export async function buildStandard(std: GraphNode, ex: ExpandResult, known: Map
         position: pos.get(n.id) ?? { x: 0, y: 0 },
         width: SIZE[n.label].w,
         height: SIZE[n.label].h,
-        data: { node: n, family: fam.get(n.id) ?? family, isNumber: isNumberOf(n) },
+        data: { node: n, family: fam.get(n.id) ?? family, isNumber: isNumberOf(n), farLabel: true },
       }),
     ),
     ...placedCards,

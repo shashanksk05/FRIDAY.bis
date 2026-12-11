@@ -1,6 +1,6 @@
 // React Flow canvas shared by all graph views. Read-only: nodes can't be dragged or connected (D-78);
 // every action has a button, so nothing needs dragging (WCAG 2.5.7).
-import { useCallback, useEffect, useMemo } from "react";
+import { useCallback, useEffect, useMemo, useRef } from "react";
 import { MiniMap, ReactFlow, useReactFlow, type NodeMouseHandler } from "@xyflow/react";
 import { Crosshair, Maximize, Minus, Plus } from "lucide-react";
 import type { FEdge, FNode } from "./build";
@@ -35,14 +35,17 @@ export function GraphCanvas({
   ariaLabel: string;
 }) {
   const rf = useReactFlow();
+  // the zoom level as a CSS variable (--z): far-away labels counter-scale to stay readable (semantic zoom)
+  const wrap = useRef<HTMLDivElement>(null);
+  const setZoomVar = useCallback((z: number) => wrap.current?.style.setProperty("--z", String(z)), []);
   const setEdges = useFocus((s) => s.setEdges);
   const hover = useFocus((s) => s.hover);
 
   useEffect(() => setEdges(edges), [edges, setEdges]);
   useEffect(() => {
-    const t = requestAnimationFrame(() => void rf.fitView(FIT));
+    const t = requestAnimationFrame(() => void rf.fitView(FIT).then(() => setZoomVar(rf.getZoom())));
     return () => cancelAnimationFrame(t);
-  }, [nodes, rf]);
+  }, [nodes, rf, setZoomVar]);
 
   const click: NodeMouseHandler<FNode> = useCallback((_, n) => n.type !== "region" && n.type !== "group" && onSelect(n), [onSelect]);
   const dbl: NodeMouseHandler<FNode> = useCallback((_, n) => onOpen?.(n), [onOpen]);
@@ -61,7 +64,7 @@ export function GraphCanvas({
 
   const btn = "grid size-8 place-items-center rounded-[4px] border border-rule bg-surface text-ink hover:border-control";
   return (
-    <div className="relative h-full w-full" onKeyDown={onKeyDown}>
+    <div ref={wrap} className="relative h-full w-full" onKeyDown={onKeyDown}>
       <ReactFlow<FNode, FEdge>
         nodes={nodes}
         edges={edges}
@@ -72,6 +75,8 @@ export function GraphCanvas({
         onNodeMouseEnter={enter}
         onNodeMouseLeave={leave}
         onPaneClick={leave}
+        onMove={(_, vp) => setZoomVar(vp.zoom)}
+        onInit={(inst) => setZoomVar(inst.getZoom())}
         nodesDraggable={false}
         nodesConnectable={false}
         elementsSelectable

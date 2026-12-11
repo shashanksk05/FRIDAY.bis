@@ -39,7 +39,7 @@ const OPTIONS: Record<string, string> = {
 };
 
 /** Place nodes. Edges are oriented from the lower to the higher column for layout only. */
-export async function layout(nodes: LayoutNode[], edges: LayoutEdge[]): Promise<Map<string, Placed>> {
+export async function layout(nodes: LayoutNode[], edges: LayoutEdge[], spacing?: { layers?: number; nodes?: number; components?: number }): Promise<Map<string, Placed>> {
   const ids = new Set(nodes.map((n) => n.id));
   const col = new Map(nodes.map((n) => [n.id, n.column]));
   const sorted = [...nodes].sort((a, b) => a.column - b.column || a.order - b.order);
@@ -56,7 +56,12 @@ export async function layout(nodes: LayoutNode[], edges: LayoutEdge[]): Promise<
   }
   const graph: ElkNode = {
     id: "root",
-    layoutOptions: OPTIONS,
+    layoutOptions: {
+      ...OPTIONS,
+      ...(spacing?.layers ? { "elk.layered.spacing.nodeNodeBetweenLayers": String(spacing.layers) } : {}),
+      ...(spacing?.nodes ? { "elk.spacing.nodeNode": String(spacing.nodes) } : {}),
+      ...(spacing?.components ? { "elk.spacing.componentComponent": String(spacing.components) } : {}),
+    },
     children: sorted.map((n) => ({
       id: n.id,
       width: n.w,

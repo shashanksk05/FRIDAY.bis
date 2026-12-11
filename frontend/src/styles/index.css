@@ -172,6 +172,23 @@
   font-family: var(--font-sans);
 }
 .react-flow__node { cursor: pointer; }
+/* semantic zoom (owner: readable "All standards"): when zoomed out, these keep a readable screen size */
+.far-label {
+  transform: scale(max(1, calc(1 / var(--z, 1))));
+  transform-origin: left center;
+}
+.far-label-center {
+  transform: scale(max(1, calc(1 / var(--z, 1))));
+  transform-origin: center center;
+}
+.region-title {
+  transform: scale(max(1, calc(0.6 / var(--z, 1))));
+  transform-origin: left top;
+}
+.far-dot {
+  width: calc(9px * max(1, calc(1 / var(--z, 1))));
+  height: calc(9px * max(1, calc(1 / var(--z, 1))));
+}
 .react-flow__node:focus-visible { outline: none; }
 .react-flow__node:focus-visible > div { outline: 2px solid var(--color-brand-700); outline-offset: 3px; }
 .react-flow__handle { opacity: 0; pointer-events: none; width: 1px; height: 1px; min-width: 0; min-height: 0; border: 0; }

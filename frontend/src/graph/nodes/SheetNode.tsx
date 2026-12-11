@@ -26,7 +26,8 @@ function SheetNodeImpl({ id, data }: NodeProps<Node<SheetData, "sheet">>) {
   const { node, family, isNumber } = data;
   const f = FAM[family];
   const dim = useDimmed(id);
-  const far = useViewportStore((s) => s.transform[2] < 0.42);
+  const far = useViewportStore((s) => s.transform[2] < 0.6);
+  const hub = node.label === "Standard" || node.label === "Regulation" || !!data.farLabel;
   const role = node.role;
   const Icon = ICON[node.label];
   const superseded = (node.data as { status?: string }).status === "superseded";
@@ -65,16 +66,35 @@ function SheetNodeImpl({ id, data }: NodeProps<Node<SheetData, "sheet">>) {
     </span>
   );
 
-  let body: React.ReactNode;
-  if (far && node.label !== "Standard" && node.label !== "Regulation") {
-    // semantic zoom: far out, only hubs keep their words; others show "greeked" bars in their family colour
-    body = (
-      <div aria-hidden className="flex min-w-0 flex-1 flex-col gap-1.5">
-        <span className={cn("h-[5px] w-2/3 rounded-full opacity-70", f.solidBg)} />
-        <span className={cn("h-[5px] w-11/12 rounded-full opacity-35", f.solidBg)} />
+  // far out: small records are dots, hubs a solid block with a readable name beside it
+  if (far && !hub) {
+    return (
+      <div className={cn("grid h-full w-full place-items-center transition-opacity", dim && "opacity-[0.18]")} title={`${TYPE_NAME[node.label]}: ${node.title}`}>
+        <Handle type="target" position={Position.Left} isConnectable={false} />
+        <span aria-hidden className={cn("far-dot rounded-full", f.solidBg, node.flagged && "outline-2 outline-dashed outline-ink")} />
+        <span className="sr-only">{node.title}</span>
+        <Handle type="source" position={Position.Right} isConnectable={false} />
       </div>
     );
-  } else if (node.label === "Standard") {
+  }
+  if (far && hub) {
+    const name = node.label === "Standard" ? (isNumber ?? node.title).replace(/:\d{4}$/, "") : node.title.replace(/\s*\(IS [^)]*\)$/, "").replace(/^IS [\d ()Part]+\s+(?=Amendment)/, "");
+    return (
+      <div className={cn("relative h-full w-full transition-opacity", dim && "opacity-[0.18]")} title={`${TYPE_NAME[node.label]}: ${node.title}`}>
+        <Handle type="target" position={Position.Left} isConnectable={false} />
+        <div className={cn("h-full w-full rounded-[6px] border-2", f.solidBorder, f.fill)} />
+        <div className="far-label pointer-events-none absolute inset-y-0 left-2 flex items-center">
+          <span className={cn("ident block max-w-[140px] truncate rounded-[4px] border bg-surface px-1.5 py-0.5 text-[12px] font-semibold whitespace-nowrap shadow-[0_1px_2px_rgb(0_0_0/0.08)]", f.border, f.text, superseded && "line-through")}>
+            {name}
+          </span>
+        </div>
+        <Handle type="source" position={Position.Right} isConnectable={false} />
+      </div>
+    );
+  }
+
+  let body: React.ReactNode;
+  if (node.label === "Standard") {
     body = (
       <div className="min-w-0 flex-1">
         <div className="flex items-baseline justify-between gap-2">
@@ -85,7 +105,7 @@ function SheetNodeImpl({ id, data }: NodeProps<Node<SheetData, "sheet">>) {
             </span>
           )}
         </div>
-        {!far && <div className="mt-0.5 line-clamp-2 text-[12px] leading-[15px] text-ink">{node.title}</div>}
+        <div className="mt-0.5 line-clamp-2 text-[12px] leading-[15px] text-ink">{node.title}</div>
       </div>
     );
   } else if (node.label === "Grade") {

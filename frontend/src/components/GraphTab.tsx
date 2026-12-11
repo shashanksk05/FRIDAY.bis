@@ -310,7 +310,7 @@ function GraphTabInner() {
             type="button"
             onClick={() => setLegendOpen(true)}
             aria-expanded={false}
-            className="absolute top-4 left-4 flex h-8 animate-fade-in items-center gap-2 rounded-full border border-rule bg-surface px-3 text-ui text-ink shadow-float hover:border-control"
+            className="absolute bottom-16 left-4 z-10 flex h-8 animate-fade-in items-center gap-2 rounded-full border border-rule bg-surface px-3 text-ui text-ink shadow-float hover:border-control"
           >
             <span aria-hidden className="flex gap-0.5">
               {FAMILIES.map((f) => (

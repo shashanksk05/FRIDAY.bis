@@ -1,7 +1,7 @@
 // A folded list of many similar records (order entries, rules, requirement lines): one card instead of a
 // starburst of hundreds of nodes. Each row opens that record in the node panel.
 import { memo } from "react";
-import { Handle, Position, type Node, type NodeProps } from "@xyflow/react";
+import { Handle, Position, useViewportStore, type Node, type NodeProps } from "@xyflow/react";
 import { cn } from "@/lib/cn";
 import { useApp } from "@/state/store";
 import type { GroupData } from "../build";
@@ -14,7 +14,21 @@ function GroupNodeImpl({ id, data }: NodeProps<Node<GroupData, "group">>) {
   const dim = useDimmed(id);
   const select = useApp((s) => s.selectGraphNode);
   const selectedId = useApp((s) => s.graphSel?.id);
+  // cards fold to a label only when far out (overview); an opened standard keeps its rows clickable
+  const far = useViewportStore((s) => s.transform[2] < 0.42);
   let lastSection: string | undefined;
+  if (far)
+    return (
+      <div className={cn("relative h-full w-full rounded-[6px] border-2 transition-opacity", f.border, f.fill, dim && "opacity-[0.18]")} title={`${data.title} · ${data.subtitle}`}>
+        <Handle type="target" position={Position.Left} isConnectable={false} />
+        <div className="far-label-center pointer-events-none absolute inset-0 grid place-items-center">
+          <span className={cn("block max-w-[140px] truncate rounded-[4px] border bg-surface px-1.5 py-0.5 text-center text-[12px] leading-[15px] font-semibold whitespace-nowrap", f.border, f.text)}>
+            {data.title}
+          </span>
+        </div>
+        <Handle type="source" position={Position.Right} isConnectable={false} />
+      </div>
+    );
   return (
     <div className={cn("flex h-full w-full flex-col overflow-hidden rounded-[4px] border bg-surface transition-opacity", f.border, dim && "opacity-[0.18]")}>
       <Handle type="target" position={Position.Left} isConnectable={false} />
