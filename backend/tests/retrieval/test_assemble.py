@@ -61,3 +61,12 @@ def test_live_deferral_is_assembled(session):
     a = assemble(session, ["item:SO-3716E-2024:51"], today="2026-12-11")
     assert "until 2027-03-31" in a.context and "IN FORCE TODAY" in a.context
     assert any(e["rel"] == "DEFERS" for e in a.subgraph.edges)
+
+
+def test_live_superseded_record_brings_its_replacement(session):
+    from friday.retrieval.assemble import assemble
+
+    a = assemble(session, ["reg:SO-574E-2024"], today="2026-12-11")
+    assert [r.id for r in a.records] == ["reg:SO-574E-2024", "reg:SO-3716E-2024"]
+    assert "151 steel products" in a.context
+    assert any("which is superseded" in w for w in a.subgraph.nodes["reg:SO-3716E-2024"]["why"])

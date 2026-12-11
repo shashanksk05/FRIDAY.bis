@@ -340,6 +340,20 @@ def regulation_record(ses, rid: str, today: str, sg: Subgraph) -> Record:
     return rec
 
 
+def replacements(ses, ids: list[str]) -> dict[str, str]:
+    """Superseded record -> the record that replaces it (follows a chain of supersessions to the end)."""
+    out = {}
+    for rid in ids:
+        row = ses.run(
+            "MATCH (a {id:$id})-[:SUPERSEDED_BY*1..3]->(b) WHERE NOT (b)-[:SUPERSEDED_BY]->() "
+            "RETURN b.id AS id LIMIT 1",
+            id=rid,
+        ).single()
+        if row:
+            out[rid] = row["id"]
+    return out
+
+
 # ----------------------------------------------------------------------------------------------- entry point
 def assemble(
     ses,
@@ -354,6 +368,11 @@ def assemble(
     today = today or dt.date.today().isoformat()
     named, focus = list(named or []), set(focus_grades or [])
     ids = list(dict.fromkeys([*record_ids[:TOP_RECORDS], *[n for n in named if n.startswith("std:")]]))
+    replaces = replacements(ses, ids)  # D-79: a superseded record brings its replacement
+    for old, new in replaces.items():
+        if new not in ids:
+            ids.insert(ids.index(old) + 1, new)
+    replaced_by = {new: old for old, new in replaces.items()}
     sg = Subgraph()
     records = []
     for rid in ids:
@@ -364,6 +383,8 @@ def assemble(
         why = (
             "named in your question"
             if rid in named
+            else f"replaces {replaced_by[rid]}, which is superseded"
+            if rid in replaced_by
             else (
                 f"best match for your question (score {scores[rid]:.2f})"
                 if scores and rid in scores

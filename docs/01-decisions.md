@@ -366,6 +366,9 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-78 Clicking a node — Decided: **show its data and source** ★
 - A read-only side panel: the node's stored values, the PDF and page/clause it came from, and why it is in this answer. Options: ★ data and source · expand neighbours · both.
 
+### D-79 Superseded records — Decided: **a superseded record brings its replacement** (narrow slice of option C, D-74)
+- When search returns a superseded order, regulation or standard edition, the assembler also assembles the record that replaces it (following SUPERSEDED_BY to the end of the chain), marked "replaces X, which is superseded". Fixed G16; golden key facts now complete 100% end-to-end (`eval/results/assembly-2026-12-11.md`). Asked as a yes/no after the assembly results; the owner said yes.
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 

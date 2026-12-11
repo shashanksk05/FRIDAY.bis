@@ -711,14 +711,13 @@
    "id": "G16",
    "records": [
     "reg:SO-574E-2024",
+    "reg:SO-3716E-2024",
     "item:SO-3716E-2024:99",
     "reg:SO-5134E-2025"
    ],
-   "missing": [
-    "151 products"
-   ],
-   "chars": 1117,
-   "complete": false,
+   "missing": [],
+   "chars": 1642,
+   "complete": true,
    "graph_nodes": 4
   },
   {
@@ -726,10 +725,11 @@
    "records": [
     "reg:SO-5134E-2025",
     "reg:SO-3300E-2026",
-    "reg:SO-574E-2024"
+    "reg:SO-574E-2024",
+    "reg:SO-3716E-2024"
    ],
    "missing": [],
-   "chars": 1118,
+   "chars": 1643,
    "complete": true,
    "graph_nodes": 4
   },
