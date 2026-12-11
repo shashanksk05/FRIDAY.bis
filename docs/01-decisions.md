@@ -456,6 +456,14 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 - Colours: teal `#0F3B3A` (hero, top bar, primary actions), amber `#E0A526` (send button, highlights), page `#F7F9F8`, text `#12201F`. Family colours in the graph stay as D-91. Options: Steel blue + gold · Cement + terracotta · ★ (chosen) Deep teal + amber.
 - Below the hero: how FRIDAY answers, what it covers, and once a question is asked, the steps, the verdict card and the source panel, centred.
 
+## R. Audience (2026-12-11)
+
+### D-102 Who FRIDAY is for — Decided: **all users, not only consumers** (owner's statement; amends the framing of D-02, D-03, D-16 and AGENTS.md rule 5)
+- Owner: "Friday is not only a consumer chatbot but its for all users so u dont have to specify."
+- READMEs and agent rules describe FRIDAY without naming a target audience. Answers stay plain-language verdict cards (D-16, D-17).
+- How far it goes was asked as multiple choice. Options: ★ READMEs + AGENTS.md + this decision entry (chosen) · READMEs + AGENTS.md · READMEs only. Earlier entries keep their original wording as a record of what was decided then.
+- This decision does not by itself change the data scope (D-02, D-03, D-60). Widening the dataset would be a separate decision.
+
 ---
 
 ## Still to decide (ask the owner)
