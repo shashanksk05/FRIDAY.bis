@@ -466,6 +466,15 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 - The pending bubble shows the typed words until the answer arrives, then the server's redacted question (owner's choice; relaxes the "never show the raw question" rule while a question is in flight).
 - Stop ends the wait in the page and gives the question back; the server still finishes it (backend cancel skipped for now).
 
+## R. Audience (2026-12-11)
+
+### D-103 Who FRIDAY is for — Decided: **all users, not only consumers** (owner's statement; amends the framing of D-02, D-03, D-16 and AGENTS.md rule 5)
+- Owner: "Friday is not only a consumer chatbot but its for all users so u dont have to specify."
+- READMEs and agent rules describe FRIDAY without naming a target audience. Answers stay plain-language verdict cards (D-16).
+- How far it goes was asked as multiple choice. Options: ★ READMEs + AGENTS.md + this decision entry (chosen) · READMEs + AGENTS.md · READMEs only. Earlier entries keep their original wording as a record of what was decided then.
+- This decision does not by itself change the data scope (D-02, D-03, D-60). Widening the dataset would be a separate decision.
+- Numbered D-103 because D-102 (Analyze as one chat thread) was decided the same day on another branch.
+
 ---
 
 ## Still to decide (ask the owner)

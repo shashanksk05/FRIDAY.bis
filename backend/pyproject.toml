@@ -1,7 +1,7 @@
 [project]
 name = "friday"
 version = "0.1.0"
-description = "FRIDAY v3: consumer Graph-RAG assistant for BIS cement, steel and gold topics"
+description = "FRIDAY v3: Graph-RAG assistant for BIS cement, steel and gold topics"
 requires-python = ">=3.12"
 dependencies = [
     "python-dotenv>=1.0",
