@@ -63,22 +63,19 @@ class Subgraph:
             "highlight": highlight,
         }
 
-    def prune(self, cited: set[str], named: set[str]) -> Subgraph:
-        """Keep cited nodes, the entities the question named, and nodes linking them (one step)."""
-        keep = set(cited) | set(named)
-        bridge = set()
+    def prune(self, cited: set[str], named: set[str], expand: set[str] | None = None) -> Subgraph:
+        """Keep cited nodes and the entities the question named, plus nodes that link two of those (one step);
+        then add the direct neighbours of the nodes in `expand` (cited small records: their order, deferral,
+        regulation). Bridges are only found between cited/named nodes, so expansions never pull in more."""
+        core = set(cited) | set(named)
+        nbrs: dict[str, set[str]] = {}
         for e in self.edges:
-            for a, b in ((e["from"], e["to"]), (e["to"], e["from"])):
-                if (
-                    a in keep
-                    and b not in keep
-                    and any(
-                        (x["from"] == b and x["to"] in keep - {a}) or (x["to"] == b and x["from"] in keep - {a})
-                        for x in self.edges
-                    )
-                ):
-                    bridge.add(b)
-        keep |= bridge
+            nbrs.setdefault(e["from"], set()).add(e["to"])
+            nbrs.setdefault(e["to"], set()).add(e["from"])
+        bridges = {b for b, ns in nbrs.items() if b not in core and len(ns & core) >= 2}
+        keep = core | bridges
+        for x in expand or set():
+            keep |= nbrs.get(x, set())
         out = Subgraph({k: v for k, v in self.nodes.items() if k in keep})
         out.edges = [e for e in self.edges if e["from"] in out.nodes and e["to"] in out.nodes]
         return out
@@ -100,9 +97,7 @@ class Assembly:
         if self.unmatched:
             parts.append(
                 "## Not in the data\n"
-                + "\n".join(
-                    f"- '{u}' does not exist in FRIDAY's data; say so instead of guessing." for u in self.unmatched
-                )
+                + "\n".join(f"- '{u}' is not a grade or product in FRIDAY's data." for u in self.unmatched)
             )
         return "\n\n".join(parts)
 
@@ -363,11 +358,15 @@ def assemble(
     unmatched: list[str] | None = None,
     today: str | None = None,
     scores: dict[str, float] | None = None,
+    extra_ids: list[str] | None = None,
 ) -> Assembly:
-    """record_ids: records to give the LLM (search results first; standards the question named are added)."""
+    """record_ids: records to give the LLM (search results first); the standards the question named and the
+    records the intent templates found (extra_ids, D-73) are added after them."""
     today = today or dt.date.today().isoformat()
     named, focus = list(named or []), set(focus_grades or [])
-    ids = list(dict.fromkeys([*record_ids[:TOP_RECORDS], *[n for n in named if n.startswith("std:")]]))
+    ids = list(
+        dict.fromkeys([*record_ids[:TOP_RECORDS], *[n for n in named if n.startswith("std:")], *(extra_ids or [])])
+    )
     replaces = replacements(ses, ids)  # D-79: a superseded record brings its replacement
     for old, new in replaces.items():
         if new not in ids:

@@ -45,3 +45,9 @@ def test_template_plan():
     assert queries_for("limit", "steel", False) == []  # nothing to look up without ids
     assert [n for n, _ in queries_for("remedy", "gold", False)] == ["PROVISIONS_BY_TOPIC"]
     assert queries_for("injection", "none", True) == []
+
+
+def test_is_numbers_count_only_if_typed():
+    guessed = _intent(is_numbers=["IS 2062"], product="stainless steel sheets")
+    assert resolve(guessed, INDEX, "Is ISI compulsory for stainless steel sheets?").standard_ids == []
+    assert resolve(guessed, INDEX, "Does IS 2062 cover stainless sheets?").standard_ids == ["std:IS-2062-1-2025"]

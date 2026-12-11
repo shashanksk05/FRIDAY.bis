@@ -88,9 +88,17 @@ class Resolved:
     unmatched_grades: list[str] = field(default_factory=list)
 
 
-def resolve(intent, index: GraphIndex) -> Resolved:
+def typed_by_user(is_number: str, question: str) -> bool:
+    """An IS number counts only if the user typed it ('IS 1786', 'is1786', '1786'): never Gemini's own guess."""
+    m = re.search(r"\d+", is_number)
+    return bool(m) and re.search(rf"(?<!\d){m.group(0)}(?!\d)", question) is not None
+
+
+def resolve(intent, index: GraphIndex, question: str | None = None) -> Resolved:
+    """question: the user's text; when given, IS numbers the user did not type are ignored (they come from the
+    model's memory). Products still map to standards through PRODUCT_ALIASES, which is data, not model memory."""
     out = Resolved()
-    is_numbers = list(intent.is_numbers)
+    is_numbers = [n for n in intent.is_numbers if question is None or typed_by_user(n, question)]
     words = f" {intent.product} {intent.topic} {' '.join(intent.grades)} ".lower()
     for isnum, aliases in PRODUCT_ALIASES.items():
         if any(re.search(rf"(?<![a-z0-9]){re.escape(a)}(?![a-z0-9])", words) for a in aliases):

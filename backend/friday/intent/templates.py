@@ -18,8 +18,8 @@ ORDER BY r.grade_id, r.metric LIMIT $limit
 STANDARD_INFO = """
 MATCH (s:Standard) WHERE s.id IN $standard_ids
 OPTIONAL MATCH (s)-[:HAS_GRADE]->(g:Grade)
-RETURN s.id AS record_id, s.id AS row_id, 'standard' AS kind,
-       properties(s) {.*, grades: collect(g.code)} AS data
+WITH s, collect(g.code) AS grades
+RETURN s.id AS record_id, s.id AS row_id, 'standard' AS kind, s {.*, grades: grades} AS data
 """
 
 TEST_METHODS = """
@@ -33,14 +33,14 @@ MATCH (s:Standard) WHERE s.id IN $standard_ids
 MATCH (s)-[:COVERED_BY]->(i:RegulationItem)-[:ITEM_OF]->(o:Regulation)
 OPTIONAL MATCH (d:Regulation)-[x:DEFERS]->(i) WHERE x.valid_from <= $today AND $today < x.valid_until
 RETURN i.id AS record_id, i.id AS row_id, 'qco_entry' AS kind,
-       properties(i) {.*, order: o.number, order_title: o.title, deferred_by: d.number,
+       i {.*, order: o.number, order_title: o.title, deferred_by: d.number,
                       deferred_until: x.valid_until} AS data
 """
 
 PROVISIONS_BY_TOPIC = """
 MATCH (r:Regulation)-[:HAS_PROVISION]->(p:Provision) WHERE p.topic IN $topics
 RETURN p.id AS record_id, p.id AS row_id, 'provision' AS kind,
-       properties(p) {.*, regulation: r.title} AS data
+       p {.*, regulation: r.title} AS data
 """
 
 GOLD_LAW_TOPICS = ["Mandatory hallmarking", "Hallmarking exemptions", "What a hallmark shows", "Checking a hallmark"]

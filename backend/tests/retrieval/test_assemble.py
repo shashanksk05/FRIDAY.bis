@@ -36,7 +36,7 @@ def test_prune_keeps_cited_named_and_bridges():
 
 def test_unmatched_names_reach_the_context():
     a = Assembly([Record("std:x", "standard", "X", ["- line"])], Subgraph(), [], ["Fe 600S"])
-    assert "'Fe 600S' does not exist" in a.context
+    assert "'Fe 600S' is not a grade or product in FRIDAY's data" in a.context and "guess" not in a.context
 
 
 @pytest.fixture
@@ -70,3 +70,21 @@ def test_live_superseded_record_brings_its_replacement(session):
     assert [r.id for r in a.records] == ["reg:SO-574E-2024", "reg:SO-3716E-2024"]
     assert "151 steel products" in a.context
     assert any("which is superseded" in w for w in a.subgraph.nodes["reg:SO-3716E-2024"]["why"])
+
+
+def test_prune_expands_cited_small_records():
+    pruned = _graph().prune(cited={"item"}, named=set(), expand={"item"})
+    assert {"item", "order", "std"} <= set(pruned.nodes)
+
+
+def test_expansion_does_not_bridge_in_siblings():
+    sg = Subgraph()
+    for nid in ("item51", "item52", "order", "deferral"):
+        sg.add(nid, "X", nid, "test")
+    sg.edges = [
+        {"from": "item51", "to": "order", "rel": "ITEM_OF"},
+        {"from": "deferral", "to": "item51", "rel": "D"},
+        {"from": "item52", "to": "order", "rel": "ITEM_OF"},
+        {"from": "deferral", "to": "item52", "rel": "D"},
+    ]
+    assert set(sg.prune({"item51"}, set(), {"item51"}).nodes) == {"item51", "order", "deferral"}

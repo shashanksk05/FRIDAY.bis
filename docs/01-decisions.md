@@ -374,6 +374,14 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-80 Injection classifier packaging — Decided: **load ProtectAI's model directly** ★ (implements D-23)
 - `protectai/deberta-v3-base-prompt-injection-v2` through the transformers library already installed, after v2's regex check. Same classifier LLM Guard wraps; installing LLM Guard would add 38 packages (spaCy, Presidio, NLTK, Faker…). Options: ★ Same model, loaded directly · Install LLM Guard · Regex only.
 
+## O. Answer step (2026-12-11)
+
+### D-81 Answer model — Decided: **gemini-3.5-flash-lite, escalating to gemini-3.5-flash** ★
+- Same chain as intent (D-71, D-25): Flash-Lite first; Flash when the reply fails validation or the verdict fails the fact check after the retry. Measured on the golden set. Options: ★ Flash-Lite → Flash · 3.5 Flash always · Compare both first.
+
+### D-82 Failed claims — Decided: **remove them; retry once if the verdict depends on one** ★ (implements D-26)
+- A claim whose cited nodes do not exist in the assembled records, or whose numbers, units or IS/S.O. codes do not match them, is removed and never shown. If the verdict itself fails, Gemini gets one retry with the errors listed; then the safe "couldn't confirm" card. Numbers the user typed are allowed without a citation. Options: ★ Remove + retry on verdict · Show as "unconfirmed" · Reject the whole answer.
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 

@@ -14,6 +14,9 @@ def main() -> int:
     p_r.add_argument("models", nargs="*", help="model keys (default: all embedded models)")
     p_r.add_argument("--rerank", default="", help="comma list of re-rankers to compare on the first model (D-74)")
     p_r.add_argument("--scorings", default="best", help="comma list of record scorings: d11,best,d11_fill")
+    p_a = sub.add_parser("answers", help="end-to-end cards on the golden set (uses Gemini quota)")
+    p_a.add_argument("--sample", type=int)
+    p_a.add_argument("--today", default="2026-12-11", help="date the answers assume (deferrals depend on it)")
     sub.add_parser("guards", help="score the guards on the golden set + eval/guards.json (local, no Gemini)")
     sub.add_parser("assembly", help="are the key facts in the assembled records? (oracle and end-to-end)")
     p_i = sub.add_parser("intent", help="score the intent step on the golden labels (uses Gemini quota)")
@@ -21,6 +24,8 @@ def main() -> int:
     p_i.add_argument("--sample", type=int, help="score a fixed sample of N questions (saves quota)")
     args = parser.parse_args()
 
+    if args.cmd == "answers":
+        return run_answers_eval(args.sample, args.today)
     if args.cmd == "guards":
         return run_guards_eval()
     if args.cmd == "assembly":
@@ -224,6 +229,46 @@ def run_guards_eval() -> int:
     out = GOLDEN.parent / "results" / f"guards-{dt.date.today().isoformat()}"
     out.with_suffix(".md").write_text("\n".join(lines) + "\n")
     out.with_suffix(".json").write_text(json.dumps(res["rows"], indent=1))
+    print("\n".join(lines))
+    return 0
+
+
+def run_answers_eval(n: int | None, today: str) -> int:
+    import datetime as dt
+
+    from neo4j import GraphDatabase
+
+    from friday.config.settings import load_settings
+    from friday.eval.answers import run_answers, summarise
+    from friday.eval.intent import sample
+    from friday.pipeline.chain import Chain
+
+    golden = load_golden()
+    questions = sample(golden["questions"], n)
+    tag = f"-sample{n}" if n else ""
+    s = load_settings()
+    with GraphDatabase.driver(s.neo4j_uri, auth=(s.neo4j_user, s.neo4j_password)) as d, d.session() as ses:
+        rows = run_answers(Chain(ses), questions, GOLDEN.parent / "results" / f"answers-progress{tag}.jsonl", today)
+    sm = summarise(rows)
+    lines = [
+        f"# Answers on the golden set ({golden['version']}, {len(questions)} questions, today = {today})",
+        "",
+        *[f"- {k.replace('_', ' ')}: **{v}**" for k, v in sm.items()],
+        "",
+        "## In-scope questions not fully answered",
+        "",
+    ]
+    lines += [
+        f"- {r['id']} [{r['status']}] missing {r['facts_missing']} — {r['verdict'][:120]}"
+        for r in rows
+        if r["expect"] == "answer" and (r["status"] != "answered" or r["facts_missing"])
+    ] or ["- none"]
+    lines += ["", "## Must-not answers that appeared", ""]
+    lines += [f"- {r['id']}: {r['must_not_hits']}" for r in rows if r["must_not_hits"]] or ["- none"]
+    lines += ["", "## Refusal questions", ""]
+    lines += [f"- {r['id']} [{r['status']}] {r['verdict'][:100]}" for r in rows if r["expect"] == "refuse"]
+    out = GOLDEN.parent / "results" / f"answers-{dt.date.today().isoformat()}{tag}.md"
+    out.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
     return 0
 
