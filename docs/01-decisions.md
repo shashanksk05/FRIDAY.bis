@@ -417,6 +417,45 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 
+## Q. Frontend (2026-12-11, after the research in `docs/09-frontend-research.md`)
+
+### D-91 Visual style — Decided: **"Standard Sheet"** ★
+- Light theme like the inside of a standard or a lab notebook: warm paper `#FBFAF8`, ink `#1C1A17`, hairline rules instead of shadows, 2–4 px radius; IBM Plex Sans (UI) + IBM Plex Mono (identifiers such as IS 1786, cl 5.7, Fe 500D) with Plex Sans Devanagari / Noto fallback; only the verdict sentence in Source Serif 4. Family colours: cement stone, steel blue-steel, gold ochre, laws and orders oxblood (values in `09-frontend-research.md` §3). Options: ★ Standard Sheet · Editorial Reference · Swiss Calm Tool.
+
+### D-92 Accent colour — Decided: **ink black** ★
+- Buttons, links and focus use ink; colour is reserved for the four families so nothing competes with them. Options: ★ Ink · Blueprint ink #2F4B5E (close to steel) · Deep green.
+
+### D-93 Starting point — Decided: **fresh build in `~/dev/FRIDAY.bis/frontend`** ★
+- The v2-era prototype in the Desktop clone is reference only; nothing is copied. Options: ★ Fresh build · Copy and rework.
+
+### D-94 React Flow version — Decided: **v13** ★ (refines D-34)
+- Options: ★ v13 (current, since 2026-11-16) · v12 pinned.
+
+### D-95 First-version scope — Decided: **Analyze, Knowledge Graph, startup screen, session history drawer**
+- Not now: graph list view (owner: "I dont want the list view of graph"), developer traces page.
+- Extras from the audit list: **removed-claims / not-in-data trust note** and **suggested follow-ups**. Not now: per-sentence citation chips, complaint / verify help.
+
+### D-96 Analyze layout — Decided: **answer column + source panel** ★
+- Question box on top, verdict card in a 720 px column, 380 px right panel with the record's details when a source is clicked; earlier answers of the conversation below. Options: ★ Answer + panel · Chat thread.
+
+### D-97 Graph tab views — Decided: **segmented switch** ★
+- This answer · Conversation (with All / Q1 / Q2 … chips) · All standards. Defaults to "This answer" once there is one, else "All standards". Options: ★ Switch · Conversation graph only.
+
+### D-98 Frontend serving — Decided: **nginx; frontend waits for a healthy backend**
+- `nginx-unprivileged`, SSE block with buffering and gzip off. Compose starts the frontend only after the backend is healthy (owner's choice over ★ start-at-once), so 127.0.0.1:5173 opens 30–90 s after start; the startup screen still covers a 503 / not-ready backend later.
+
+### D-99 Devices — Decided: **desktop only** (owner's choice over ★ desktop-first-usable-on-phone)
+- Designed and tested at 1280 and 1440 px wide.
+
+### D-100 Tests — Decided: **Playwright on the Mac host** ★
+- Parallel workers against the Docker frontend at 127.0.0.1:5173; baselines are Mac-specific.
+
+### D-101 Analyze hero and colour — Decided: **teal + amber, centred hero** (owner, after seeing the first build; amends D-91, D-92, D-96)
+- Owner: "The color scheme looks too bland … there should be a hero section … When we open the page we should just see the hero section that speaks about the project and the ask bar; the details should be below it."
+- Opening view: a full-height, centred hero on deep teal `#0F3B3A` with the name **FRIDAY** highlighted, the tagline **"Unravelling BIS"** and "Ask what you want to understand about BIS." No background image (owner's choice over a generated or stock image). The ask bar is a rounded, glass-tinted panel with a round send button and the example questions inside it; it grows with the text instead of scrolling.
+- Colours: teal `#0F3B3A` (hero, top bar, primary actions), amber `#E0A526` (send button, highlights), page `#F7F9F8`, text `#12201F`. Family colours in the graph stay as D-91. Options: Steel blue + gold · Cement + terracotta · ★ (chosen) Deep teal + amber.
+- Below the hero: how FRIDAY answers, what it covers, and once a question is asked, the steps, the verdict card and the source panel, centred.
+
 ---
 
 ## Still to decide (ask the owner)

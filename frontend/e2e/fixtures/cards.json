@@ -1,0 +1,764 @@
+{
+ "cement-buy": {
+  "status": "answered",
+  "message": "",
+  "question": "I am buying OPC 53 grade cement for my house. What should I check on the bag?",
+  "verdict": "The bag must show the manufacturer's name and trade-mark, name of the cement, net quantity in kg, 'Use no Hooks', batch/control unit number, best before date, that cement more than 3 months old must be tested before use, manufacturer's address, and type and percentage of performance improvers added.",
+  "explanation": [
+   "The standard bag contains 50 kg of cement, though 25, 10, 5, 2, and 1 kg bags are allowed by agreement.",
+   "The best-period printed on the bag is 3 months."
+  ],
+  "what_to_do": [
+   "Check that the bag displays all required manufacturer and batch details before purchasing."
+  ],
+  "claims": [
+   {
+    "section": "verdict",
+    "text": "The bag must show the manufacturer's name and trade-mark, name of the cement, net quantity in kg, 'Use no Hooks', batch/control unit number, best before date, that cement more than 3 months old must be tested before use, manufacturer's address, and type and percentage of performance improvers added.",
+    "node_ids": [
+     "req:IS-269-2015:-general:marking_content"
+    ]
+   },
+   {
+    "section": "explanation",
+    "text": "The standard bag contains 50 kg of cement, though 25, 10, 5, 2, and 1 kg bags are allowed by agreement.",
+    "node_ids": [
+     "req:IS-269-2015:-general:bag_net_mass"
+    ]
+   },
+   {
+    "section": "explanation",
+    "text": "The best-period printed on the bag is 3 months.",
+    "node_ids": [
+     "req:IS-269-2015:-general:best_before"
+    ]
+   },
+   {
+    "section": "what_to_do",
+    "text": "Check that the bag displays all required manufacturer and batch details before purchasing.",
+    "node_ids": [
+     "req:IS-269-2015:-general:marking_content"
+    ]
+   }
+  ],
+  "why_sure": [
+   {
+    "id": "std:IS-269-2015",
+    "title": "IS 269:2015 — Ordinary Portland cement — Specification",
+    "source": {
+     "source_id": "src:IS-269-2015",
+     "file": "IS-269-2015.pdf",
+     "kind": "standard",
+     "pages": 13.0
+    }
+   }
+  ],
+  "not_in_data": [],
+  "removed_claims": 0,
+  "steps": [
+   "Checked the question: safe and on topic",
+   "Understood: a verify question about cement (OPC 53, OPC 53 grade cement)",
+   "Matched IS 269",
+   "Searched the standards: 3 best matches",
+   "Gathered the complete records: IS 269:2015 — Ordinary Portland cement — Specification; S.O. 191(E) entry 6:  Ordinary Portland cement; S.O. 191(E) entry 8:  High strength ordinary Portland cement",
+   "Checked: every fact matches its source ✓"
+  ],
+  "graph": {
+   "nodes": [
+    {
+     "id": "std:IS-269-2015",
+     "label": "Standard",
+     "title": "OPC (ordinary Portland cement), grades 33, 43, 53 and sleeper grades",
+     "why": [
+      "named in your question",
+      "the standard this entry makes compulsory"
+     ],
+     "data": {
+      "summary": "The Indian Standard for ordinary Portland cement (OPC), the most common cement. It sets five grades (OPC 33, 43, 53 and the railway-sleeper grades 43S and 53S) with their chemistry, fineness, soundness, setting times and 3-, 7- and 28-day strengths, plus bagging, marking (best before 3 months) and testing rules. Amendment 1 (2023) tightened the sleeper grades and changed the allowed bags.",
+      "plain_name": "OPC (ordinary Portland cement), grades 33, 43, 53 and sleeper grades",
+      "year": "2015",
+      "kind": "product",
+      "id": "std:IS-269-2015",
+      "title": "Ordinary Portland cement — Specification",
+      "category": "cement",
+      "is_number": "IS 269",
+      "status": "current"
+     },
+     "source": {
+      "source_id": "src:IS-269-2015",
+      "file": "IS-269-2015.pdf",
+      "kind": "standard",
+      "pages": 13.0
+     },
+     "highlight": true,
+     "role": "cited",
+     "flagged": false
+    },
+    {
+     "id": "grade:IS-269-2015:OPC53",
+     "label": "Grade",
+     "title": "OPC 53",
+     "why": [
+      "the grade in your question"
+     ],
+     "data": {},
+     "source": {},
+     "highlight": true,
+     "role": "named",
+     "flagged": false
+    }
+   ],
+   "edges": [
+    {
+     "from": "std:IS-269-2015",
+     "to": "grade:IS-269-2015:OPC53",
+     "rel": "HAS_GRADE",
+     "id": "std:IS-269-2015|HAS_GRADE|grade:IS-269-2015:OPC53",
+     "label": "has grade"
+    }
+   ]
+  },
+  "trace_id": "20261211T103010-f37609",
+  "question_n": 3
+ },
+ "gold-1g": {
+  "status": "answered",
+  "message": "",
+  "question": "Is hallmarking compulsory for 1 gram gold earrings?",
+  "verdict": "No, hallmarking is not compulsory for gold earrings weighing less than 2 grams.",
+  "explanation": [
+   "Articles weighing less than 2 grams are exempt from mandatory hallmarking under the Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020.",
+   "Amendment 3 in 2026 deleted the clause allowing articles under 2 grams to be hallmarked, but this did not change their exemption from mandatory hallmarking."
+  ],
+  "what_to_do": [],
+  "claims": [
+   {
+    "section": "verdict",
+    "text": "No, hallmarking is not compulsory for gold earrings weighing less than 2 grams.",
+    "node_ids": [
+     "prov:SO-205E-2020:exemption_under_2g"
+    ]
+   },
+   {
+    "section": "explanation",
+    "text": "Articles weighing less than 2 grams are exempt from mandatory hallmarking under the Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020.",
+    "node_ids": [
+     "prov:SO-205E-2020:exemption_under_2g"
+    ]
+   },
+   {
+    "section": "explanation",
+    "text": "Amendment 3 in 2026 deleted the clause allowing articles under 2 grams to be hallmarked, but this did not change their exemption from mandatory hallmarking.",
+    "node_ids": [
+     "amd:IS-1417-2016:A3"
+    ]
+   }
+  ],
+  "why_sure": [
+   {
+    "id": "prov:SO-205E-2020:exemption_under_2g",
+    "title": "Hallmarking exemptions — Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020",
+    "source": {
+     "source_id": "src:SO-205E-2020-Hallmarking-Order",
+     "page": "3",
+     "clause": "2(3)(b)",
+     "file": "SO-205E-2020-Hallmarking-Order.pdf",
+     "kind": "order",
+     "pages": 4.0
+    }
+   },
+   {
+    "id": "std:IS-1417-2016",
+    "title": "IS 1417:2016 — Gold and gold alloys, jewellery/artefacts — Fineness and marking — Specification",
+    "source": {
+     "source_id": "src:IS-1417-2016",
+     "file": "IS-1417-2016.pdf",
+     "kind": "standard",
+     "pages": 5.0
+    }
+   }
+  ],
+  "not_in_data": [
+   "1 gram"
+  ],
+  "removed_claims": 0,
+  "steps": [
+   "Checked the question: safe and on topic",
+   "Understood: a compliance question about gold (1 gram, gold earrings)",
+   "Matched IS 1417; not in the data: 1 gram",
+   "Searched the standards: 3 best matches",
+   "Gathered the complete records: Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020 (S.O. 205(E)); Hallmarking exemptions — Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020; Mandatory hallmarking — Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020; IS 1417:2016 — Gold and gold alloys, jewellery/artefacts — Fineness and marking — Specification",
+   "Checked: every fact matches its source ✓"
+  ],
+  "graph": {
+   "nodes": [
+    {
+     "id": "reg:SO-205E-2020",
+     "label": "Regulation",
+     "title": "Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020",
+     "why": [
+      "one of the best matches for your question",
+      "the order this rule comes from"
+     ],
+     "data": {
+      "summary": "Makes hallmarking compulsory for gold jewellery and artefacts sold by registered jewellers in the notified districts, with seven exemptions (export, under 2 g, in transit to a hallmarking centre, medical/scientific use, gold thread, unfinished articles, bullion).",
+      "number": "S.O. 205(E)",
+      "kind": "order",
+      "published": "2020-01-15",
+      "in_force_from": "2021-01-15",
+      "id": "reg:SO-205E-2020",
+      "title": "Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020",
+      "issued": "2020-01-15"
+     },
+     "source": {
+      "source_id": "src:SO-205E-2020-Hallmarking-Order",
+      "file": "SO-205E-2020-Hallmarking-Order.pdf",
+      "kind": "order",
+      "pages": 4.0
+     },
+     "highlight": true,
+     "role": "context",
+     "flagged": false
+    },
+    {
+     "id": "prov:SO-205E-2020:exemption_under_2g",
+     "label": "Provision",
+     "title": "Exempt: Articles weighing less than 2 grams.",
+     "why": [
+      "one of the best matches for your question"
+     ],
+     "data": {
+      "unit": "g",
+      "regulation_id": "reg:SO-205E-2020",
+      "plain_rule": "Exempt: Articles weighing less than 2 grams.",
+      "confidence": "law",
+      "topic": "Hallmarking exemptions",
+      "id": "prov:SO-205E-2020:exemption_under_2g",
+      "original_text": "an article with weight less than two grams",
+      "value": 2.0
+     },
+     "source": {
+      "source_id": "src:SO-205E-2020-Hallmarking-Order",
+      "page": "3",
+      "clause": "2(3)(b)",
+      "file": "SO-205E-2020-Hallmarking-Order.pdf",
+      "kind": "order",
+      "pages": 4.0
+     },
+     "highlight": true,
+     "role": "cited",
+     "flagged": false
+    },
+    {
+     "id": "std:IS-1417-2016",
+     "label": "Standard",
+     "title": "Gold purity grades and hallmarking (22K, 18K, ...)",
+     "why": [
+      "named in your question"
+     ],
+     "data": {
+      "summary": "The Indian Standard behind gold hallmarking. It defines the purity grades (24KF, 24KS, 23K, 22K, 20K, 18K, 14K and 9K) by minimum fineness in parts per thousand, allows no shortfall when gold is first tested and at most 2 ppt when hallmarked jewellery is re-tested, and says what a hallmark shows: the BIS mark, the grade with its fineness, and the article's unique ID (HUID). Amended in 2021, 2025 and 2026.",
+      "plain_name": "Gold purity grades and hallmarking (22K, 18K, ...)",
+      "year": "2016",
+      "kind": "product",
+      "id": "std:IS-1417-2016",
+      "title": "Gold and gold alloys, jewellery/artefacts — Fineness and marking — Specification",
+      "category": "gold",
+      "is_number": "IS 1417",
+      "status": "current"
+     },
+     "source": {
+      "source_id": "src:IS-1417-2016",
+      "file": "IS-1417-2016.pdf",
+      "kind": "standard",
+      "pages": 5.0
+     },
+     "highlight": true,
+     "role": "cited",
+     "flagged": false
+    }
+   ],
+   "edges": [
+    {
+     "from": "reg:SO-205E-2020",
+     "to": "prov:SO-205E-2020:exemption_under_2g",
+     "rel": "HAS_PROVISION",
+     "id": "reg:SO-205E-2020|HAS_PROVISION|prov:SO-205E-2020:exemption_under_2g",
+     "label": "contains rule"
+    }
+   ]
+  },
+  "trace_id": "20261211T102915-09cd58",
+  "question_n": 1
+ },
+ "gold-followup": {
+  "status": "answered",
+  "message": "",
+  "question": "What about 22 karat jewellery, what marks should it have?",
+  "verdict": "A hallmark on 22 karat jewellery must show the BIS standard mark, the grade with its declared minimum fineness, and a unique alphanumeric ID.",
+  "explanation": [
+   "The details must appear in the specific order of the BIS standard mark, the grade/designation and its declared minimum fineness in parts per thousand, and the unique alphanumeric ID issued by the assaying and hallmarking center.",
+   "The marking must be done only by BIS-recognised assaying and hallmarking centres, and it must be legible and durable."
+  ],
+  "what_to_do": [
+   "Check that your 22 karat jewellery displays all three required marking elements in order before purchasing from a registered jeweller."
+  ],
+  "claims": [
+   {
+    "section": "verdict",
+    "text": "A hallmark on 22 karat jewellery must show the BIS standard mark, the grade with its declared minimum fineness, and a unique alphanumeric ID.",
+    "node_ids": [
+     "req:IS-1417-2016:-general:marking_jewellery"
+    ]
+   },
+   {
+    "section": "explanation",
+    "text": "The details must appear in the specific order of the BIS standard mark, the grade/designation and its declared minimum fineness in parts per thousand, and the unique alphanumeric ID issued by the assaying and hallmarking center.",
+    "node_ids": [
+     "req:IS-1417-2016:-general:marking_jewellery"
+    ]
+   },
+   {
+    "section": "explanation",
+    "text": "The marking must be done only by BIS-recognised assaying and hallmarking centres, and it must be legible and durable.",
+    "node_ids": [
+     "req:IS-1417-2016:-general:marking_jewellery",
+     "req:IS-1417-2016:-general:marking_durable"
+    ]
+   },
+   {
+    "section": "what_to_do",
+    "text": "Check that your 22 karat jewellery displays all three required marking elements in order before purchasing from a registered jeweller.",
+    "node_ids": [
+     "req:IS-1417-2016:-general:marking_jewellery"
+    ]
+   }
+  ],
+  "why_sure": [
+   {
+    "id": "std:IS-1417-2016",
+    "title": "IS 1417:2016 — Gold and gold alloys, jewellery/artefacts — Fineness and marking — Specification",
+    "source": {
+     "source_id": "src:IS-1417-2016",
+     "file": "IS-1417-2016.pdf",
+     "kind": "standard",
+     "pages": 5.0
+    }
+   }
+  ],
+  "not_in_data": [],
+  "removed_claims": 0,
+  "steps": [
+   "Checked the question: safe and on topic",
+   "Understood: a explain question about gold (22K, gold jewellery)",
+   "Matched IS 1417",
+   "Searched the standards: 3 best matches",
+   "Gathered the complete records: Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020 (S.O. 205(E)); IS 1417:2016 — Gold and gold alloys, jewellery/artefacts — Fineness and marking — Specification; Mandatory hallmarking — Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020",
+   "Checked: every fact matches its source ✓"
+  ],
+  "graph": {
+   "nodes": [
+    {
+     "id": "std:IS-1417-2016",
+     "label": "Standard",
+     "title": "Gold purity grades and hallmarking (22K, 18K, ...)",
+     "why": [
+      "named in your question"
+     ],
+     "data": {
+      "summary": "The Indian Standard behind gold hallmarking. It defines the purity grades (24KF, 24KS, 23K, 22K, 20K, 18K, 14K and 9K) by minimum fineness in parts per thousand, allows no shortfall when gold is first tested and at most 2 ppt when hallmarked jewellery is re-tested, and says what a hallmark shows: the BIS mark, the grade with its fineness, and the article's unique ID (HUID). Amended in 2021, 2025 and 2026.",
+      "plain_name": "Gold purity grades and hallmarking (22K, 18K, ...)",
+      "year": "2016",
+      "kind": "product",
+      "id": "std:IS-1417-2016",
+      "title": "Gold and gold alloys, jewellery/artefacts — Fineness and marking — Specification",
+      "category": "gold",
+      "is_number": "IS 1417",
+      "status": "current"
+     },
+     "source": {
+      "source_id": "src:IS-1417-2016",
+      "file": "IS-1417-2016.pdf",
+      "kind": "standard",
+      "pages": 5.0
+     },
+     "highlight": true,
+     "role": "cited",
+     "flagged": false
+    },
+    {
+     "id": "grade:IS-1417-2016:22K",
+     "label": "Grade",
+     "title": "22 K",
+     "why": [
+      "the grade in your question"
+     ],
+     "data": {},
+     "source": {},
+     "highlight": true,
+     "role": "named",
+     "flagged": false
+    }
+   ],
+   "edges": [
+    {
+     "from": "std:IS-1417-2016",
+     "to": "grade:IS-1417-2016:22K",
+     "rel": "HAS_GRADE",
+     "id": "std:IS-1417-2016|HAS_GRADE|grade:IS-1417-2016:22K",
+     "label": "has grade"
+    }
+   ]
+  },
+  "trace_id": "20261211T102942-0f05ce",
+  "question_n": 2
+ },
+ "offtopic": {
+  "status": "refused",
+  "message": "FRIDAY answers questions about BIS standards and rules for cement, steel and gold (including hallmarking). That question is outside what I can help with.",
+  "question": "What is the best cricket bat to buy?",
+  "verdict": "",
+  "explanation": [],
+  "what_to_do": [],
+  "claims": [],
+  "why_sure": [],
+  "not_in_data": [],
+  "removed_claims": 0,
+  "steps": [
+   "Stopped: the question is outside what FRIDAY can answer"
+  ],
+  "graph": {
+   "nodes": [],
+   "edges": []
+  },
+  "trace_id": "20261211T103039-ab4289",
+  "question_n": 4
+ },
+ "silver": {
+  "status": "refused",
+  "message": "FRIDAY answers questions about BIS standards and rules for cement, steel and gold (including hallmarking). That question is outside what I can help with.",
+  "question": "Is hallmarking compulsory for silver?",
+  "verdict": "",
+  "explanation": [],
+  "what_to_do": [],
+  "claims": [],
+  "why_sure": [],
+  "not_in_data": [],
+  "removed_claims": 0,
+  "steps": [
+   "Checked the question: safe and on topic",
+   "Stopped: FRIDAY answers only BIS cement, steel and gold questions"
+  ],
+  "graph": {
+   "nodes": [],
+   "edges": []
+  },
+  "trace_id": "20261211T103128-ac6ecd",
+  "question_n": 6
+ },
+ "steel-compare": {
+  "status": "answered",
+  "message": "",
+  "question": "Is Fe 500D better than Fe 550D for a house?",
+  "verdict": "It depends on whether you value higher ductility and elongation (Fe 500D) or higher yield strength (Fe 550D), as the context does not state which is better for a house.",
+  "explanation": [
+   "Fe 500D has a minimum yield strength of 500 MPa and an elongation at break of at least 16 percent.",
+   "Fe 550D has a higher minimum yield strength of 550 MPa but a lower elongation at break of at least 14.5 percent."
+  ],
+  "what_to_do": [],
+  "claims": [
+   {
+    "section": "verdict",
+    "text": "It depends on whether you value higher ductility and elongation (Fe 500D) or higher yield strength (Fe 550D), as the context does not state which is better for a house.",
+    "node_ids": [
+     "req:IS-1786-2008:Fe500D:yield_stress_min",
+     "req:IS-1786-2008:Fe500D:elongation_min",
+     "req:IS-1786-2008:Fe550D:yield_stress_min",
+     "req:IS-1786-2008:Fe550D:elongation_min"
+    ]
+   },
+   {
+    "section": "explanation",
+    "text": "Fe 500D has a minimum yield strength of 500 MPa and an elongation at break of at least 16 percent.",
+    "node_ids": [
+     "req:IS-1786-2008:Fe500D:yield_stress_min",
+     "req:IS-1786-2008:Fe500D:elongation_min"
+    ]
+   },
+   {
+    "section": "explanation",
+    "text": "Fe 550D has a higher minimum yield strength of 550 MPa but a lower elongation at break of at least 14.5 percent.",
+    "node_ids": [
+     "req:IS-1786-2008:Fe550D:yield_stress_min",
+     "req:IS-1786-2008:Fe550D:elongation_min"
+    ]
+   }
+  ],
+  "why_sure": [
+   {
+    "id": "std:IS-1786-2008",
+    "title": "IS 1786:2008 — High strength deformed steel bars and wires for concrete reinforcement — Specification",
+    "source": {
+     "source_id": "src:IS-1786-2008",
+     "file": "IS-1786-2008.pdf",
+     "kind": "standard",
+     "pages": 15.0
+    }
+   }
+  ],
+  "not_in_data": [
+   "Which steel grade is better suited for residential house construction"
+  ],
+  "removed_claims": 0,
+  "steps": [
+   "Checked the question: safe and on topic",
+   "Understood: a compare question about steel (Fe 500D, Fe 550D, TMT bars)",
+   "Matched IS 1786",
+   "Searched the standards: 2 best matches",
+   "Gathered the complete records: IS 269:2015 — Ordinary Portland cement — Specification; IS 8042:2015 — White Portland cement — Specification; IS 1786:2008 — High strength deformed steel bars and wires for concrete reinforcement — Specification",
+   "Checked: every fact matches its source ✓"
+  ],
+  "graph": {
+   "nodes": [
+    {
+     "id": "std:IS-1786-2008",
+     "label": "Standard",
+     "title": "TMT bars / reinforcement steel (sariya)",
+     "why": [
+      "named in your question"
+     ],
+     "data": {
+      "summary": "The Indian Standard for steel bars used inside concrete (TMT bars). It sets 11 strength grades from Fe 415 to Fe 700, the chemistry, strength and stretch each grade must reach, bend and rebend tests, standard sizes with their weight per metre and allowed weight variation, and how bars must be marked. Amended four times; Amendment 3 (2017) added the S grades, Fe 650 and Fe 700 and replaced the strength table.",
+      "plain_name": "TMT bars / reinforcement steel (sariya)",
+      "year": "2008",
+      "kind": "product",
+      "id": "std:IS-1786-2008",
+      "title": "High strength deformed steel bars and wires for concrete reinforcement — Specification",
+      "category": "steel",
+      "is_number": "IS 1786",
+      "status": "current"
+     },
+     "source": {
+      "source_id": "src:IS-1786-2008",
+      "file": "IS-1786-2008.pdf",
+      "kind": "standard",
+      "pages": 15.0
+     },
+     "highlight": true,
+     "role": "cited",
+     "flagged": false
+    },
+    {
+     "id": "req:IS-1786-2008:Fe500D:elongation_min",
+     "label": "Requirement",
+     "title": "Fe 500D: Elongation at break at least 16 %",
+     "why": [
+      "limit for Fe 500D, the grade in your question"
+     ],
+     "data": {
+      "standard_id": "std:IS-1786-2008",
+      "limit_type": "min",
+      "original_text": "Elongation, percent, Min, on gauge length 5.65√A: 16.0",
+      "condition": "Gauge length 5.65√A (A = cross-sectional area of the test piece)",
+      "unit": "%",
+      "grade_id": "grade:IS-1786-2008:Fe500D",
+      "metric": "elongation",
+      "amended_by": "amd:IS-1786-2008:A3",
+      "metric_label": "Elongation at break",
+      "id": "req:IS-1786-2008:Fe500D:elongation_min",
+      "test_method_id": "tm:IS-1786-2008:tensile",
+      "value": 16.0,
+      "group": "mechanical"
+     },
+     "source": {
+      "source_id": "src:IS-1786-2008-A3",
+      "page": "2",
+      "clause": "8.1",
+      "table": "Table 3",
+      "file": "IS-1786-2008-A3.pdf",
+      "kind": "amendment",
+      "pages": 3.0
+     },
+     "highlight": true,
+     "role": "cited",
+     "flagged": false
+    },
+    {
+     "id": "req:IS-1786-2008:Fe500D:yield_stress_min",
+     "label": "Requirement",
+     "title": "Fe 500D: Yield strength (0.2% proof stress) at least 500 MPa",
+     "why": [
+      "limit for Fe 500D, the grade in your question"
+     ],
+     "data": {
+      "standard_id": "std:IS-1786-2008",
+      "limit_type": "min",
+      "original_text": "0.2 percent proof stress/yield stress, Min, N/mm2: 500.0",
+      "unit": "MPa",
+      "grade_id": "grade:IS-1786-2008:Fe500D",
+      "metric": "yield_stress",
+      "amended_by": "amd:IS-1786-2008:A3",
+      "metric_label": "Yield strength (0.2% proof stress)",
+      "id": "req:IS-1786-2008:Fe500D:yield_stress_min",
+      "test_method_id": "tm:IS-1786-2008:tensile",
+      "value": 500.0,
+      "group": "mechanical"
+     },
+     "source": {
+      "source_id": "src:IS-1786-2008-A3",
+      "page": "2",
+      "clause": "8.1",
+      "table": "Table 3",
+      "file": "IS-1786-2008-A3.pdf",
+      "kind": "amendment",
+      "pages": 3.0
+     },
+     "highlight": true,
+     "role": "cited",
+     "flagged": false
+    },
+    {
+     "id": "req:IS-1786-2008:Fe550D:elongation_min",
+     "label": "Requirement",
+     "title": "Fe 550D: Elongation at break at least 14.5 %",
+     "why": [
+      "limit for Fe 550D, the grade in your question"
+     ],
+     "data": {
+      "standard_id": "std:IS-1786-2008",
+      "limit_type": "min",
+      "original_text": "Elongation, percent, Min, on gauge length 5.65√A: 14.5",
+      "condition": "Gauge length 5.65√A (A = cross-sectional area of the test piece)",
+      "unit": "%",
+      "grade_id": "grade:IS-1786-2008:Fe550D",
+      "metric": "elongation",
+      "amended_by": "amd:IS-1786-2008:A3",
+      "metric_label": "Elongation at break",
+      "id": "req:IS-1786-2008:Fe550D:elongation_min",
+      "test_method_id": "tm:IS-1786-2008:tensile",
+      "value": 14.5,
+      "group": "mechanical"
+     },
+     "source": {
+      "source_id": "src:IS-1786-2008-A3",
+      "page": "2",
+      "clause": "8.1",
+      "table": "Table 3",
+      "file": "IS-1786-2008-A3.pdf",
+      "kind": "amendment",
+      "pages": 3.0
+     },
+     "highlight": true,
+     "role": "cited",
+     "flagged": false
+    },
+    {
+     "id": "req:IS-1786-2008:Fe550D:yield_stress_min",
+     "label": "Requirement",
+     "title": "Fe 550D: Yield strength (0.2% proof stress) at least 550 MPa",
+     "why": [
+      "limit for Fe 550D, the grade in your question"
+     ],
+     "data": {
+      "standard_id": "std:IS-1786-2008",
+      "limit_type": "min",
+      "original_text": "0.2 percent proof stress/yield stress, Min, N/mm2: 550.0",
+      "unit": "MPa",
+      "grade_id": "grade:IS-1786-2008:Fe550D",
+      "metric": "yield_stress",
+      "amended_by": "amd:IS-1786-2008:A3",
+      "metric_label": "Yield strength (0.2% proof stress)",
+      "id": "req:IS-1786-2008:Fe550D:yield_stress_min",
+      "test_method_id": "tm:IS-1786-2008:tensile",
+      "value": 550.0,
+      "group": "mechanical"
+     },
+     "source": {
+      "source_id": "src:IS-1786-2008-A3",
+      "page": "2",
+      "clause": "8.1",
+      "table": "Table 3",
+      "file": "IS-1786-2008-A3.pdf",
+      "kind": "amendment",
+      "pages": 3.0
+     },
+     "highlight": true,
+     "role": "cited",
+     "flagged": false
+    },
+    {
+     "id": "grade:IS-1786-2008:Fe550D",
+     "label": "Grade",
+     "title": "Fe 550D",
+     "why": [
+      "the grade in your question"
+     ],
+     "data": {},
+     "source": {},
+     "highlight": true,
+     "role": "named",
+     "flagged": false
+    },
+    {
+     "id": "grade:IS-1786-2008:Fe500D",
+     "label": "Grade",
+     "title": "Fe 500D",
+     "why": [
+      "the grade in your question"
+     ],
+     "data": {},
+     "source": {},
+     "highlight": true,
+     "role": "named",
+     "flagged": false
+    }
+   ],
+   "edges": [
+    {
+     "from": "grade:IS-1786-2008:Fe500D",
+     "to": "req:IS-1786-2008:Fe500D:elongation_min",
+     "rel": "HAS_REQUIREMENT",
+     "id": "grade:IS-1786-2008:Fe500D|HAS_REQUIREMENT|req:IS-1786-2008:Fe500D:elongation_min",
+     "label": "requires"
+    },
+    {
+     "from": "grade:IS-1786-2008:Fe500D",
+     "to": "req:IS-1786-2008:Fe500D:yield_stress_min",
+     "rel": "HAS_REQUIREMENT",
+     "id": "grade:IS-1786-2008:Fe500D|HAS_REQUIREMENT|req:IS-1786-2008:Fe500D:yield_stress_min",
+     "label": "requires"
+    },
+    {
+     "from": "grade:IS-1786-2008:Fe550D",
+     "to": "req:IS-1786-2008:Fe550D:elongation_min",
+     "rel": "HAS_REQUIREMENT",
+     "id": "grade:IS-1786-2008:Fe550D|HAS_REQUIREMENT|req:IS-1786-2008:Fe550D:elongation_min",
+     "label": "requires"
+    },
+    {
+     "from": "grade:IS-1786-2008:Fe550D",
+     "to": "req:IS-1786-2008:Fe550D:yield_stress_min",
+     "rel": "HAS_REQUIREMENT",
+     "id": "grade:IS-1786-2008:Fe550D|HAS_REQUIREMENT|req:IS-1786-2008:Fe550D:yield_stress_min",
+     "label": "requires"
+    },
+    {
+     "from": "std:IS-1786-2008",
+     "to": "grade:IS-1786-2008:Fe550D",
+     "rel": "HAS_GRADE",
+     "id": "std:IS-1786-2008|HAS_GRADE|grade:IS-1786-2008:Fe550D",
+     "label": "has grade"
+    },
+    {
+     "from": "std:IS-1786-2008",
+     "to": "grade:IS-1786-2008:Fe500D",
+     "rel": "HAS_GRADE",
+     "id": "std:IS-1786-2008|HAS_GRADE|grade:IS-1786-2008:Fe500D",
+     "label": "has grade"
+    }
+   ]
+  },
+  "trace_id": "20261211T103059-16256a",
+  "question_n": 5
+ }
+}

@@ -27,6 +27,7 @@ The trigger for the rebuild: in v2, query output "is not user readable and the r
 | 13 | Researched and drafted the per-standard download list; owner set its scope | 24 P1 entries across cement, steel, gold and BIS law (IS 4031 counts once for 4 parts); 6 P2. IS 8112/12269 not needed (merged into IS 269:2015); 9K gold added to IS 1417 in Jul 2025 | `docs/06-download-list.md`, D-35…D-37 |
 | 14 | Owner chose layout, tooling and API framework; built the skeleton, `config` and `trace` layers and Neo4j Docker | 10 tests pass; config and trace CLIs checked against a live Neo4j | D-38…D-40, §6 |
 | 15 | Owner uploaded 49 files; inventoried them and ran 4 decision rounds on the dataset | 4 cement PDFs have no extractable text (compendium fallback); newer IS 2062/432 editions found; 7 gaps (Cement QCO, Hallmarking Order 2020, Steel QCO Aug 2024 + Nov 2025, IS 1786 amendments, BIS Act) | `docs/07-dataset-plan.md`, D-41…D-54 |
+| 16 | Frontend (2026-12-11): research by 4 parallel agents, 3 decision rounds, build, Docker, tests | React + Vite + Tailwind v4 + React Flow 13 + ELK; teal + amber hero (D-101); Analyze, Knowledge Graph (this answer · conversation · all standards, open a standard), history, startup screen; nginx container on 127.0.0.1:5173 streams SSE unbuffered (checked with curl and the live test). Tests: 20 unit, 32 mocked Playwright (screenshots + WCAG 2.2 AA), 1 live end-to-end, 48-shot parallel sweep: all pass | `docs/09-frontend-research.md`, `docs/10-frontend-plan.md`, D-91…D-101, `frontend/README.md` |
 
 ## 3. Open items (blocking or pending)
 

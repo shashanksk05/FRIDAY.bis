@@ -1,0 +1,9 @@
+event: session
+data: {"type": "session", "session_id": "1e278e3878664d41a527988995a12d6c", "new": false}
+
+event: step
+data: {"type": "step", "node": "guards", "label": "Checking your question", "line": "Stopped: the question is outside what FRIDAY can answer"}
+
+event: card
+data: {"type": "card", "card": {"status": "refused", "message": "FRIDAY answers questions about BIS standards and rules for cement, steel and gold (including hallmarking). That question is outside what I can help with.", "question": "What is the best cricket bat to buy?", "verdict": "", "explanation": [], "what_to_do": [], "claims": [], "why_sure": [], "not_in_data": [], "removed_claims": 0, "steps": ["Stopped: the question is outside what FRIDAY can answer"], "graph": {"nodes": [], "edges": []}, "trace_id": "20261211T103039-ab4289", "question_n": 4}}
+

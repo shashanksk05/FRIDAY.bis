@@ -5,7 +5,7 @@
 #   neo4j     the graph                       127.0.0.1:7474 (Browser), 127.0.0.1:7687 (bolt)
 #   loader    runs once: loads the graph if Neo4j is empty, adds search vectors, verifies, exits
 #   backend   the FastAPI app (friday.api)    127.0.0.1:8000
-#   frontend  (to come) serves the page on 127.0.0.1:5173 and proxies /api to http://backend:8000
+#   frontend  nginx: serves the page on 127.0.0.1:5173 and proxies /api to http://backend:8000
 # Every port binds to 127.0.0.1 only, so each layer can be debugged alone from the Mac and nothing is exposed to
 # the network. Inside the network the services reach each other by name (neo4j, backend).
 #
@@ -76,12 +76,22 @@ services:
       loader:
         condition: service_completed_successfully
 
-  # frontend: added with the frontend step. Sketch:
-  #   build: ../frontend
-  #   ports: ["127.0.0.1:5173:80"]
-  #   networks: [friday]
-  #   depends_on: { backend: { condition: service_healthy } }
-  #   (its web server proxies /api/ to http://backend:8000; SSE needs proxy buffering off)
+  # The page (D-98): nginx serves the built frontend and proxies /api/ to http://backend:8000 (SSE unbuffered,
+  # see frontend/nginx.conf). Starts only once the backend is healthy, so 127.0.0.1:5173 opens 30–90 s after start.
+  frontend:
+    build:
+      context: ../frontend
+    image: friday-bis-frontend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5173:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    networks: [friday]
+    depends_on:
+      backend:
+        condition: service_healthy
 
 networks:
   friday:

@@ -1,0 +1,12 @@
+event: session
+data: {"type": "session", "session_id": "1e278e3878664d41a527988995a12d6c", "new": false}
+
+event: step
+data: {"type": "step", "node": "guards", "label": "Checking your question", "line": "Checked the question: safe and on topic"}
+
+event: step
+data: {"type": "step", "node": "intent", "label": "Understanding what you're asking", "line": "Stopped: FRIDAY answers only BIS cement, steel and gold questions"}
+
+event: card
+data: {"type": "card", "card": {"status": "refused", "message": "FRIDAY answers questions about BIS standards and rules for cement, steel and gold (including hallmarking). That question is outside what I can help with.", "question": "Is hallmarking compulsory for silver?", "verdict": "", "explanation": [], "what_to_do": [], "claims": [], "why_sure": [], "not_in_data": [], "removed_claims": 0, "steps": ["Checked the question: safe and on topic", "Stopped: FRIDAY answers only BIS cement, steel and gold questions"], "graph": {"nodes": [], "edges": []}, "trace_id": "20261211T103128-ac6ecd", "question_n": 6}}
+

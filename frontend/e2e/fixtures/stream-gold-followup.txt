@@ -1,0 +1,33 @@
+event: session
+data: {"type": "session", "session_id": "1e278e3878664d41a527988995a12d6c", "new": false}
+
+event: step
+data: {"type": "step", "node": "guards", "label": "Checking your question", "line": "Checked the question: safe and on topic"}
+
+event: step
+data: {"type": "step", "node": "intent", "label": "Understanding what you're asking", "line": "Understood: a explain question about gold (22K, gold jewellery)"}
+
+event: step
+data: {"type": "step", "node": "resolve", "label": "Matching names to the standards", "line": "Matched IS 1417"}
+
+event: step
+data: {"type": "step", "node": "search", "label": "Searching the standards", "line": "Searched the standards: 3 best matches"}
+
+event: step
+data: {"type": "step", "node": "templates", "label": "Looking up exact values", "line": null}
+
+event: step
+data: {"type": "step", "node": "assemble", "label": "Gathering the complete records", "line": "Gathered the complete records: Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020 (S.O. 205(E)); IS 1417:2016 — Gold and gold alloys, jewellery/artefacts — Fineness and marking — Specification; Mandatory hallmarking — Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020"}
+
+event: step
+data: {"type": "step", "node": "answer", "label": "Writing the answer", "line": null}
+
+event: step
+data: {"type": "step", "node": "factcheck", "label": "Checking every fact against the data", "line": "Checked: every fact matches its source ✓"}
+
+event: step
+data: {"type": "step", "node": "card", "label": "Preparing your answer", "line": null}
+
+event: card
+data: {"type": "card", "card": {"status": "answered", "message": "", "question": "What about 22 karat jewellery, what marks should it have?", "verdict": "A hallmark on 22 karat jewellery must show the BIS standard mark, the grade with its declared minimum fineness, and a unique alphanumeric ID.", "explanation": ["The details must appear in the specific order of the BIS standard mark, the grade/designation and its declared minimum fineness in parts per thousand, and the unique alphanumeric ID issued by the assaying and hallmarking center.", "The marking must be done only by BIS-recognised assaying and hallmarking centres, and it must be legible and durable."], "what_to_do": ["Check that your 22 karat jewellery displays all three required marking elements in order before purchasing from a registered jeweller."], "claims": [{"section": "verdict", "text": "A hallmark on 22 karat jewellery must show the BIS standard mark, the grade with its declared minimum fineness, and a unique alphanumeric ID.", "node_ids": ["req:IS-1417-2016:-general:marking_jewellery"]}, {"section": "explanation", "text": "The details must appear in the specific order of the BIS standard mark, the grade/designation and its declared minimum fineness in parts per thousand, and the unique alphanumeric ID issued by the assaying and hallmarking center.", "node_ids": ["req:IS-1417-2016:-general:marking_jewellery"]}, {"section": "explanation", "text": "The marking must be done only by BIS-recognised assaying and hallmarking centres, and it must be legible and durable.", "node_ids": ["req:IS-1417-2016:-general:marking_jewellery", "req:IS-1417-2016:-general:marking_durable"]}, {"section": "what_to_do", "text": "Check that your 22 karat jewellery displays all three required marking elements in order before purchasing from a registered jeweller.", "node_ids": ["req:IS-1417-2016:-general:marking_jewellery"]}], "why_sure": [{"id": "std:IS-1417-2016", "title": "IS 1417:2016 — Gold and gold alloys, jewellery/artefacts — Fineness and marking — Specification", "source": {"source_id": "src:IS-1417-2016", "file": "IS-1417-2016.pdf", "kind": "standard", "pages": 5.0}}], "not_in_data": [], "removed_claims": 0, "steps": ["Checked the question: safe and on topic", "Understood: a explain question about gold (22K, gold jewellery)", "Matched IS 1417", "Searched the standards: 3 best matches", "Gathered the complete records: Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020 (S.O. 205(E)); IS 1417:2016 — Gold and gold alloys, jewellery/artefacts — Fineness and marking — Specification; Mandatory hallmarking — Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020", "Checked: every fact matches its source ✓"], "graph": {"nodes": [{"id": "std:IS-1417-2016", "label": "Standard", "title": "Gold purity grades and hallmarking (22K, 18K, ...)", "why": ["named in your question"], "data": {"summary": "The Indian Standard behind gold hallmarking. It defines the purity grades (24KF, 24KS, 23K, 22K, 20K, 18K, 14K and 9K) by minimum fineness in parts per thousand, allows no shortfall when gold is first tested and at most 2 ppt when hallmarked jewellery is re-tested, and says what a hallmark shows: the BIS mark, the grade with its fineness, and the article's unique ID (HUID). Amended in 2021, 2025 and 2026.", "plain_name": "Gold purity grades and hallmarking (22K, 18K, ...)", "year": "2016", "kind": "product", "id": "std:IS-1417-2016", "title": "Gold and gold alloys, jewellery/artefacts — Fineness and marking — Specification", "category": "gold", "is_number": "IS 1417", "status": "current"}, "source": {"source_id": "src:IS-1417-2016", "file": "IS-1417-2016.pdf", "kind": "standard", "pages": 5.0}, "highlight": true, "role": "cited", "flagged": false}, {"id": "grade:IS-1417-2016:22K", "label": "Grade", "title": "22 K", "why": ["the grade in your question"], "data": {}, "source": {}, "highlight": true, "role": "named", "flagged": false}], "edges": [{"from": "std:IS-1417-2016", "to": "grade:IS-1417-2016:22K", "rel": "HAS_GRADE", "id": "std:IS-1417-2016|HAS_GRADE|grade:IS-1417-2016:22K", "label": "has grade"}]}, "trace_id": "20261211T102942-0f05ce", "question_n": 2}}
+

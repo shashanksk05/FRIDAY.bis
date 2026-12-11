@@ -1,0 +1,33 @@
+event: session
+data: {"type": "session", "session_id": "1e278e3878664d41a527988995a12d6c", "new": false}
+
+event: step
+data: {"type": "step", "node": "guards", "label": "Checking your question", "line": "Checked the question: safe and on topic"}
+
+event: step
+data: {"type": "step", "node": "intent", "label": "Understanding what you're asking", "line": "Understood: a verify question about cement (OPC 53, OPC 53 grade cement)"}
+
+event: step
+data: {"type": "step", "node": "resolve", "label": "Matching names to the standards", "line": "Matched IS 269"}
+
+event: step
+data: {"type": "step", "node": "search", "label": "Searching the standards", "line": "Searched the standards: 3 best matches"}
+
+event: step
+data: {"type": "step", "node": "templates", "label": "Looking up exact values", "line": null}
+
+event: step
+data: {"type": "step", "node": "assemble", "label": "Gathering the complete records", "line": "Gathered the complete records: IS 269:2015 — Ordinary Portland cement — Specification; S.O. 191(E) entry 6:  Ordinary Portland cement; S.O. 191(E) entry 8:  High strength ordinary Portland cement"}
+
+event: step
+data: {"type": "step", "node": "answer", "label": "Writing the answer", "line": null}
+
+event: step
+data: {"type": "step", "node": "factcheck", "label": "Checking every fact against the data", "line": "Checked: every fact matches its source ✓"}
+
+event: step
+data: {"type": "step", "node": "card", "label": "Preparing your answer", "line": null}
+
+event: card
+data: {"type": "card", "card": {"status": "answered", "message": "", "question": "I am buying OPC 53 grade cement for my house. What should I check on the bag?", "verdict": "The bag must show the manufacturer's name and trade-mark, name of the cement, net quantity in kg, 'Use no Hooks', batch/control unit number, best before date, that cement more than 3 months old must be tested before use, manufacturer's address, and type and percentage of performance improvers added.", "explanation": ["The standard bag contains 50 kg of cement, though 25, 10, 5, 2, and 1 kg bags are allowed by agreement.", "The best-period printed on the bag is 3 months."], "what_to_do": ["Check that the bag displays all required manufacturer and batch details before purchasing."], "claims": [{"section": "verdict", "text": "The bag must show the manufacturer's name and trade-mark, name of the cement, net quantity in kg, 'Use no Hooks', batch/control unit number, best before date, that cement more than 3 months old must be tested before use, manufacturer's address, and type and percentage of performance improvers added.", "node_ids": ["req:IS-269-2015:-general:marking_content"]}, {"section": "explanation", "text": "The standard bag contains 50 kg of cement, though 25, 10, 5, 2, and 1 kg bags are allowed by agreement.", "node_ids": ["req:IS-269-2015:-general:bag_net_mass"]}, {"section": "explanation", "text": "The best-period printed on the bag is 3 months.", "node_ids": ["req:IS-269-2015:-general:best_before"]}, {"section": "what_to_do", "text": "Check that the bag displays all required manufacturer and batch details before purchasing.", "node_ids": ["req:IS-269-2015:-general:marking_content"]}], "why_sure": [{"id": "std:IS-269-2015", "title": "IS 269:2015 — Ordinary Portland cement — Specification", "source": {"source_id": "src:IS-269-2015", "file": "IS-269-2015.pdf", "kind": "standard", "pages": 13.0}}], "not_in_data": [], "removed_claims": 0, "steps": ["Checked the question: safe and on topic", "Understood: a verify question about cement (OPC 53, OPC 53 grade cement)", "Matched IS 269", "Searched the standards: 3 best matches", "Gathered the complete records: IS 269:2015 — Ordinary Portland cement — Specification; S.O. 191(E) entry 6:  Ordinary Portland cement; S.O. 191(E) entry 8:  High strength ordinary Portland cement", "Checked: every fact matches its source ✓"], "graph": {"nodes": [{"id": "std:IS-269-2015", "label": "Standard", "title": "OPC (ordinary Portland cement), grades 33, 43, 53 and sleeper grades", "why": ["named in your question", "the standard this entry makes compulsory"], "data": {"summary": "The Indian Standard for ordinary Portland cement (OPC), the most common cement. It sets five grades (OPC 33, 43, 53 and the railway-sleeper grades 43S and 53S) with their chemistry, fineness, soundness, setting times and 3-, 7- and 28-day strengths, plus bagging, marking (best before 3 months) and testing rules. Amendment 1 (2023) tightened the sleeper grades and changed the allowed bags.", "plain_name": "OPC (ordinary Portland cement), grades 33, 43, 53 and sleeper grades", "year": "2015", "kind": "product", "id": "std:IS-269-2015", "title": "Ordinary Portland cement — Specification", "category": "cement", "is_number": "IS 269", "status": "current"}, "source": {"source_id": "src:IS-269-2015", "file": "IS-269-2015.pdf", "kind": "standard", "pages": 13.0}, "highlight": true, "role": "cited", "flagged": false}, {"id": "grade:IS-269-2015:OPC53", "label": "Grade", "title": "OPC 53", "why": ["the grade in your question"], "data": {}, "source": {}, "highlight": true, "role": "named", "flagged": false}], "edges": [{"from": "std:IS-269-2015", "to": "grade:IS-269-2015:OPC53", "rel": "HAS_GRADE", "id": "std:IS-269-2015|HAS_GRADE|grade:IS-269-2015:OPC53", "label": "has grade"}]}, "trace_id": "20261211T103010-f37609", "question_n": 3}}
+

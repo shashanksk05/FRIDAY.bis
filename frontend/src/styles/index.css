@@ -1,0 +1,171 @@
+/*
+  FRIDAY design tokens: "Standard Sheet" (D-91). Every colour, size and space used by the page lives here.
+  Research and contrast checks: docs/09-frontend-research.md §3. Plan: docs/10-frontend-plan.md §2–§5.
+
+  Rules of use
+  - Ink is the only accent (D-92): primary buttons, links, focus, active tab.
+  - Family colours (cement, steel, gold, law) are only for graph nodes, family dots and kind tags.
+  - No shadows except on floating layers (drawer, panel, tooltip): --shadow-float.
+*/
+@layer theme, base, xyflow, components, utilities;
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@theme {
+  /* surfaces and text (D-101: teal + amber) */
+  --color-paper: #f7f9f8;
+  --color-surface: #ffffff;
+  --color-sunk: #eef3f2;          /* inset areas, hover */
+  --color-rule: #dce4e2;          /* hairlines, decorative */
+  --color-rule-strong: #c3cfcc;
+  --color-control: #7b8c89;       /* interactive borders, 3.4:1 on paper */
+  --color-muted: #4d5d5a;         /* secondary text, 6.6:1 */
+  --color-ink: #12201f;           /* text */
+  --color-ink-hover: #2a3a38;
+
+  /* brand: deep teal for the hero, top bar and primary actions; amber for the send button and highlights */
+  --color-brand: #0f3b3a;
+  --color-brand-hover: #165250;
+  --color-brand-700: #1b6663;
+  --color-brand-300: #8fc2bc;
+  --color-brand-100: #e1efed;
+  --color-amber: #e0a526;
+  --color-amber-hover: #f0b938;
+  --color-amber-100: #fbf1d9;
+  --color-amber-text: #7a5200;
+
+  /* families: fill · border · solid · text (WCAG checked) */
+  --color-cement-fill: #f1eee9;
+  --color-cement-border: #8a8178;
+  --color-cement-solid: #78716a;
+  --color-cement-text: #4e4842;
+  --color-steel-fill: #e7eef5;
+  --color-steel-border: #5a7fa6;
+  --color-steel-solid: #3c6590;
+  --color-steel-text: #264b70;
+  --color-gold-fill: #faf0d7;
+  --color-gold-border: #b07d12;
+  --color-gold-solid: #9a6b00;
+  --color-gold-text: #704c00;
+  --color-law-fill: #f7e7e8;
+  --color-law-border: #a4434f;
+  --color-law-solid: #8e2a37;
+  --color-law-text: #7a1f2c;
+  --color-other-fill: #f4f2ee;
+  --color-other-border: #8a8178;
+  --color-other-solid: #5f5a53;
+  --color-other-text: #3a3631;
+
+  /* type */
+  --font-sans: "IBM Plex Sans", "IBM Plex Sans Devanagari", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-serif: "Source Serif 4 Variable", "Source Serif 4", Georgia, serif;
+
+  --text-label: 0.75rem;     --text-label--line-height: 1rem;      /* 12/16 */
+  --text-meta: 0.8125rem;    --text-meta--line-height: 1.125rem;   /* 13/18 */
+  --text-ui: 0.875rem;       --text-ui--line-height: 1.25rem;      /* 14/20 */
+  --text-prose: 1rem;        --text-prose--line-height: 1.5rem;    /* 16/24 */
+  --text-title: 1.25rem;     --text-title--line-height: 1.75rem;   /* 20/28 */
+  --text-verdict: 1.5rem;    --text-verdict--line-height: 2rem;    /* 24/32 */
+  --text-display: 2rem;      --text-display--line-height: 2.5rem;  /* 32/40 */
+
+  --tracking-label: 0.04em;
+
+  /* shape */
+  --radius-tag: 2px;
+  --radius-control: 4px;
+  --radius-card: 6px;
+
+  --shadow-float: 0 1px 2px rgb(28 26 23 / 0.06), 0 6px 16px rgb(28 26 23 / 0.1);
+
+  --animate-fade-in: fade-in 160ms ease-out both;
+  --animate-pulse-dot: pulse-dot 1.2s ease-in-out infinite;
+  @keyframes fade-in { from { opacity: 0; transform: translateY(2px); } to { opacity: 1; transform: none; } }
+  @keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+}
+
+@layer base {
+  html { color-scheme: light; }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-ui);
+    line-height: var(--text-ui--line-height);
+    font-variant-numeric: lining-nums tabular-nums;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: #cfe5e1; }
+  :focus-visible { outline: 2px solid var(--color-brand-700); outline-offset: 2px; border-radius: 2px; }
+  .on-dark :focus-visible { outline-color: var(--color-amber); }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+}
+
+@layer components {
+  /* small uppercase kicker used for section labels */
+  .kicker {
+    font-size: var(--text-label);
+    line-height: var(--text-label--line-height);
+    font-weight: 500;
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+  /* identifiers: IS numbers, clauses, grades, values with units */
+  .ident { font-family: var(--font-mono); font-weight: 500; font-size: 0.92em; letter-spacing: -0.01em; }
+  /* "unconfirmed" pattern: no hue, dashed border + hatch */
+  .hatch {
+    background-image: repeating-linear-gradient(135deg, rgb(28 26 23 / 0.08) 0 1px, transparent 1px 6px);
+  }
+  .link {
+    text-decoration: underline;
+    text-decoration-color: var(--color-control);
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+  .link:hover { text-decoration-color: var(--color-brand-700); }
+  /* hero background: deep teal with a soft light and a faint drawing grid */
+  .hero-bg {
+    background-color: var(--color-brand);
+    background-image:
+      radial-gradient(1100px 520px at 50% -10%, rgb(143 194 188 / 0.28), transparent 70%),
+      radial-gradient(700px 400px at 85% 110%, rgb(224 165 38 / 0.14), transparent 70%),
+      linear-gradient(rgb(255 255 255 / 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+    background-size: auto, auto, 32px 32px, 32px 32px;
+    background-position: center, center, -1px -1px, -1px -1px;
+  }
+  /* the glass-tinted ask panel */
+  .glass {
+    background: rgb(255 255 255 / 0.09);
+    border: 1px solid rgb(255 255 255 / 0.18);
+    box-shadow: 0 1px 0 rgb(255 255 255 / 0.08) inset, 0 20px 50px rgb(4 20 19 / 0.35);
+    backdrop-filter: blur(14px) saturate(130%);
+    -webkit-backdrop-filter: blur(14px) saturate(130%);
+  }
+}
+
+/* React Flow: blend into the sheet */
+.react-flow {
+  --xy-background-color: var(--color-paper);
+  --xy-edge-stroke-default: #b9b2a8;
+  --xy-edge-stroke-width-default: 1;
+  --xy-minimap-background-color: var(--color-surface);
+  --xy-controls-button-background-color: var(--color-surface);
+  --xy-controls-button-border-color: var(--color-rule);
+  font-family: var(--font-sans);
+}
+.react-flow__node { cursor: pointer; }
+.react-flow__node:focus-visible { outline: none; }
+.react-flow__node:focus-visible > div { outline: 2px solid var(--color-brand-700); outline-offset: 3px; }
+.react-flow__handle { opacity: 0; pointer-events: none; width: 1px; height: 1px; min-width: 0; min-height: 0; border: 0; }
+.react-flow__attribution { display: none; }
+.react-flow__minimap { border: 1px solid var(--color-rule); border-radius: var(--radius-card); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
