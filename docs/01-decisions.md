@@ -354,6 +354,18 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-75 Re-ranker model — Decided: **cross-encoder/ms-marco-MiniLM-L-6-v2, on by default** ★
 - Golden draft-2 (hit@1 / hit@3 / MRR): bge-base alone 92.5 / 86.8 / 93.2 · + MiniLM-L6 94.3 / 84.9 / 95.0 (~0.2 s per question) · + bge-reranker-base 83.0 / 79.2 / 88.2 (~1.2 s). MiniLM gains G14 and G50 at #1 and loses G43 (it ranks the 2026 fee regulation, which holds the same fees, above the fee provision). Options: ★ Use MiniLM-L6 · Build it, keep it off · Try bge-reranker-v2-m3. One setting turns it off; re-measure whenever the golden set grows. Results: `eval/results/retrieval-2026-12-11-rerank.md`.
 
+## M. Answer graph (2026-12-11)
+
+### D-76 Answer graph scope — Decided: **only the nodes related to the query**
+- The graph shown with an answer contains the records and rows the answer used, plus the entities the question names (standard, grade, product, order), and the links between them; no surrounding context. Options offered: ★ answer path + 1 step around (dimmed) · only what the answer used · whole record neighbourhood. The owner's answer: "answer path yes, but i want the displayed graph to only show nodes related to the query".
+- Consequence: the record assembler returns, besides the full records for the LLM, the subgraph (nodes, links, why each node is there) that the frontend draws. Search plumbing (Part, Source) never appears.
+
+### D-77 Answer graph placement — Decided: **a separate "Knowledge Graph" tab in the same window, like v2** (amends D-17's "collapsed under the card" for the graph)
+- Top navigation as in v2 (Analyze · Knowledge Graph); the graph tab shows the latest answer's graph, with a marker on the tab when a new one is ready. The reasoning steps stay with the answer card (D-17). Options: ★ collapsed under the card · always beside the answer · separate tab.
+
+### D-78 Clicking a node — Decided: **show its data and source** ★
+- A read-only side panel: the node's stored values, the PDF and page/clause it came from, and why it is in this answer. Options: ★ data and source · expand neighbours · both.
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 
