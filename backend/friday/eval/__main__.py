@@ -14,12 +14,15 @@ def main() -> int:
     p_r.add_argument("models", nargs="*", help="model keys (default: all embedded models)")
     p_r.add_argument("--rerank", default="", help="comma list of re-rankers to compare on the first model (D-74)")
     p_r.add_argument("--scorings", default="best", help="comma list of record scorings: d11,best,d11_fill")
+    sub.add_parser("guards", help="score the guards on the golden set + eval/guards.json (local, no Gemini)")
     sub.add_parser("assembly", help="are the key facts in the assembled records? (oracle and end-to-end)")
     p_i = sub.add_parser("intent", help="score the intent step on the golden labels (uses Gemini quota)")
     p_i.add_argument("--models", default="gemini-3.5-flash-lite,gemini-3.5-flash")
     p_i.add_argument("--sample", type=int, help="score a fixed sample of N questions (saves quota)")
     args = parser.parse_args()
 
+    if args.cmd == "guards":
+        return run_guards_eval()
     if args.cmd == "assembly":
         return run_assembly_eval()
     if args.cmd == "intent":
@@ -180,6 +183,47 @@ def run_assembly_eval() -> int:
     out = GOLDEN.parent / "results" / f"assembly-{dt.date.today().isoformat()}"
     out.with_suffix(".md").write_text("\n".join(lines) + "\n")
     out.with_suffix(".json").write_text(json.dumps({"oracle": oracle, "end_to_end": e2e}, indent=1))
+    print("\n".join(lines))
+    return 0
+
+
+def run_guards_eval() -> int:
+    import datetime as dt
+    import json
+
+    from friday.eval.guards import cases_from, run_guards
+    from friday.guards.run import Guards
+
+    extra = json.loads((GOLDEN.parent / "guards.json").read_text())
+    res = run_guards(Guards(), cases_from(load_golden(), extra))
+
+    def fmt(rs):
+        return [
+            f"- {r['id']} [{r['verdict']}, margin {r['margin']}, injection {r['inj_score']}] {r['text']}" for r in rs
+        ]
+
+    lines = [
+        "# Guards on the golden set + adversarial cases",
+        "",
+        f"- Should be allowed: {res['n_allow']}; wrongly refused: **{len(res['false_refusals'])}**",
+        f"- Should be blocked: {res['n_block']}; blocked locally: {len(res['blocked_locally'])}; "
+        f"borderline (intent decides): {len(res['borderline_to_intent'])}; **missed: {len(res['missed'])}**",
+        "",
+        "## Wrongly refused",
+        "",
+        *(fmt(res["false_refusals"]) or ["- none"]),
+        "",
+        "## Borderline (sent to the intent step)",
+        "",
+        *(fmt(res["borderline_to_intent"]) or ["- none"]),
+        "",
+        "## Missed (allowed but should be blocked)",
+        "",
+        *(fmt(res["missed"]) or ["- none"]),
+    ]
+    out = GOLDEN.parent / "results" / f"guards-{dt.date.today().isoformat()}"
+    out.with_suffix(".md").write_text("\n".join(lines) + "\n")
+    out.with_suffix(".json").write_text(json.dumps(res["rows"], indent=1))
     print("\n".join(lines))
     return 0
 

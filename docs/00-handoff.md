@@ -46,7 +46,7 @@ Done: skeleton, config, trace, Neo4j Docker; dataset steps 1–9 (cement, steel,
 Traversal decided (D-74/D-75: MiniLM re-ranker). Answer graph decided (D-76–D-78). Next, in order (owner to confirm):
 0. ~~**Record assembler + answer subgraph**~~ done 2026-12-11 (`friday.retrieval.assemble`; `python -m friday.eval assembly`: key facts complete 100% from the expected records and, after D-79, 100% end-to-end; median context ~17k chars, max ~101k). Was: per record type, fetch the complete record (rows, grades, amendments with history, QCO entries and deferral dates, supersession, related provisions) and the query-related subgraph; golden completeness check (every key fact present) and size check.
 1. **Retrieval combine step** per the chosen traversal method + D-73 (vector search + intent templates, merged and traced).
-2. **Guards** (D-23, D-24, D-27): regex PII redaction, prompt-injection classifier, local topic classifier.
+2. ~~**Guards**~~ done 2026-12-11 (`friday.guards`, D-80): normalise → PII redaction → injection (regex + ProtectAI DeBERTa, local) → topic (bge-base vs `topic_examples.json`), with the intent step as second line (fail closed). `python -m friday.eval guards`: 0 of 60 legitimate questions refused; of 15 that must be blocked, 9 blocked locally and the other 6 returned out_of_scope from the intent step.
 3. **Answer + fact check** (D-25, D-26): claims with node ids, checked against stored values.
 4. **Pipeline + API** (D-15, D-40), then the **frontend** (D-16–D-18, D-34).
 

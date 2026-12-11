@@ -369,6 +369,11 @@ Schema shape (O-3): `docs/08-schema.md`, worked on IS 1786.
 ### D-79 Superseded records — Decided: **a superseded record brings its replacement** (narrow slice of option C, D-74)
 - When search returns a superseded order, regulation or standard edition, the assembler also assembles the record that replaces it (following SUPERSEDED_BY to the end of the chain), marked "replaces X, which is superseded". Fixed G16; golden key facts now complete 100% end-to-end (`eval/results/assembly-2026-12-11.md`). Asked as a yes/no after the assembly results; the owner said yes.
 
+## N. Guards (2026-12-11)
+
+### D-80 Injection classifier packaging — Decided: **load ProtectAI's model directly** ★ (implements D-23)
+- `protectai/deberta-v3-base-prompt-injection-v2` through the transformers library already installed, after v2's regex check. Same classifier LLM Guard wraps; installing LLM Guard would add 38 packages (spaCy, Presidio, NLTK, Faker…). Options: ★ Same model, loaded directly · Install LLM Guard · Regex only.
+
 ### D-63 Hallmarking Regulations — Decided: **proceed with the 2021/2022/2026 amendments** ★
 - The principal 2018 Regulations stay a known gap. Options: ★ Proceed · Wait · Proceed and add later.
 
