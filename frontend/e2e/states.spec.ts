@@ -48,11 +48,11 @@ test.describe("Analyze", () => {
     expect(await box.evaluate((el) => el.scrollHeight - el.clientHeight)).toBeLessThanOrEqual(1);
   });
 
-  test("shows a queued state, then live steps in order", async ({ page }) => {
+  test("while answering: the typed words, a calm indicator and Stop; no retrieval steps", async ({ page }) => {
     await mockReadEndpoints(page);
     await mockAskControllable(page);
     await page.goto("/");
-    await ask(page);
+    await ask(page, "Is Fe 500D better than Fe 500 for a two-storey house?");
     await page.waitForFunction(() => (window as unknown as { __sse: unknown }).__sse);
     await page.evaluate(() => {
       const s = (window as unknown as { __sse: { push: (e: string, d: unknown) => void } }).__sse;
@@ -60,28 +60,29 @@ test.describe("Analyze", () => {
       s.push("queued", {});
     });
     await expect(page.getByText("Another question is being answered. Yours is next.")).toBeVisible();
-    await expect(page.getByRole("button", { name: "Stop answering" })).toBeVisible();
+    await expect(page.getByText("Is Fe 500D better than Fe 500 for a two-storey house?")).toBeVisible(); // owner: show my words
     const steps = recordedEvents("steel-compare").filter(([e]) => e === "step");
-    for (let i = 0; i < 4; i++) {
-      await page.evaluate((ev) => (window as unknown as { __sse: { push: (e: string, d: unknown) => void } }).__sse.push("step", ev), steps[i][1]);
-      await expect(page.getByText(`Step ${i + 2} of 9`)).toBeVisible();
-    }
-    await expect(page.getByText("Matched IS 1786")).toBeVisible();
-    await shot(page, "steps");
+    for (const [, d] of steps.slice(0, 4))
+      await page.evaluate((ev) => (window as unknown as { __sse: { push: (e: string, d: unknown) => void } }).__sse.push("step", ev), d);
+    await expect(page.getByTestId("answering")).toContainText("FRIDAY is finding the answer");
+    await expect(page.getByText("Matched IS 1786")).toHaveCount(0); // the process is not shown
+    await expect(page.getByText(/Step \d of 9/)).toHaveCount(0);
+    await shot(page, "answering");
     await a11y(page);
   });
 
-  test("Stop cancels and puts the question back", async ({ page }) => {
+  test("Stop ends the wait and puts the question back, even for the first question", async ({ page }) => {
     await mockReadEndpoints(page);
     await mockAskControllable(page);
     await page.goto("/");
     await ask(page, "What is the yield strength of Fe 415?");
-    await page.getByRole("button", { name: "Stop answering" }).click();
+    await page.getByTestId("answering").getByRole("button", { name: "Stop" }).click();
+    await expect(page.getByTestId("stopped")).toBeVisible();
     await expect(page.getByLabel("Your question")).toHaveValue("What is the yield strength of Fe 415?");
     await expect(page.getByRole("button", { name: "Send question" })).toBeEnabled();
   });
 
-  test("answered card: verdict, why, sources, trust note, follow-ups; raw question never shown", async ({ page }) => {
+  test("answered card: verdict, why, sources list, trust note, follow-ups; no steps, no side panel", async ({ page }) => {
     await mockReadEndpoints(page);
     await mockAskRecorded(page, ["steel-compare"]);
     await page.goto("/");
@@ -89,9 +90,13 @@ test.describe("Analyze", () => {
     const card = page.getByTestId("verdict-card");
     await expect(card).toHaveAttribute("data-status", "answered");
     await expect(card.getByRole("heading", { level: 2 })).toContainText("Fe 500D");
-    await expect(page.getByText("98765")).toHaveCount(0); // only the server's redacted card.question appears
+    await expect(page.getByText("98765")).toHaveCount(0); // after the answer only the server's redacted question shows
     await expect(page.getByLabel("Your question")).toHaveValue("");
     await expect(card.getByText(/Why we're sure · 5 records/)).toBeVisible();
+    await expect(card.getByText("IS-1786-2008-A3").first()).toBeVisible();
+    await expect(card.getByText(/0\.2 percent proof stress\/yield stress, Min/)).toHaveCount(0); // original_text (D-65)
+    await expect(card.getByRole("button", { name: /How we checked/ })).toHaveCount(0);
+    await expect(page.getByRole("complementary", { name: "Source details" })).toHaveCount(0);
     await expect(page.getByTestId("trust-note")).toContainText("Not in FRIDAY's data");
     await expect(page.getByTestId("follow-ups").getByRole("button")).not.toHaveCount(0);
     await expect(page.getByRole("tab", { name: /New answer graph ready/ })).toBeVisible();
@@ -99,37 +104,44 @@ test.describe("Analyze", () => {
     await a11y(page);
   });
 
-  test("clicking a source opens its stored values and document, never BIS clause text", async ({ page }) => {
+  test("one conversation thread: questions and answers one after the other, oldest first", async ({ page }) => {
     await mockReadEndpoints(page);
-    await mockAskRecorded(page, ["steel-compare"]);
+    const c = { ...cards()["offtopic"], status: "couldnt_confirm", question_n: 3, question: "Exact chloride limit for every cement?", message: "FRIDAY couldn't confirm an answer to this against its records." };
+    await mockAskRecorded(page, ["gold-1g", "offtopic", [["session", { session_id: "a".repeat(32), new: false }], ["card", { card: c }]]]);
     await page.goto("/");
-    await ask(page);
-    await page.getByTestId("verdict-card").getByRole("button", { name: /Fe 500D: Yield strength/ }).click();
-    const panel = page.getByRole("complementary", { name: "Source details" });
-    await expect(panel.getByText("Stored values")).toBeVisible();
-    await expect(panel.getByText("IS-1786-2008-A3")).toBeVisible();
-    await expect(panel.getByText("Original text")).toHaveCount(0);
-    await expect(panel.getByText(/0\.2 percent proof stress\/yield stress, Min/)).toHaveCount(0); // original_text (D-65)
-    await expect(panel.getByText("Connected to")).toBeVisible(); // panel fully loaded before the screenshot
-    await page.waitForTimeout(200);
-    await shot(page, "source-panel");
+    for (const q of ["a", "b", "c"]) {
+      await ask(page, q);
+      await expect(page.getByTestId("answering")).toHaveCount(0);
+    }
+    const cardsOnPage = page.getByTestId("verdict-card");
+    await expect(cardsOnPage).toHaveCount(3);
+    await expect(cardsOnPage.nth(0)).toHaveAttribute("data-status", "answered");
+    await expect(cardsOnPage.nth(1)).toHaveAttribute("data-status", "refused");
+    await expect(cardsOnPage.nth(2)).toHaveAttribute("data-status", "couldnt_confirm");
+    await expect(page.getByText("Outside what FRIDAY covers")).toBeVisible();
+    // the ask bar stays docked at the bottom of the screen
+    const bar = (await page.getByLabel("Your question").boundingBox())!;
+    expect(bar.y + bar.height).toBeGreaterThan(page.viewportSize()!.height - 120);
+    await shot(page, "thread", true);
     await a11y(page);
   });
 
-  test("refused and couldn't-confirm are calm cards with a way forward", async ({ page }) => {
+  test("the FRIDAY logo goes home and keeps the conversation", async ({ page }) => {
     await mockReadEndpoints(page);
-    const c = { ...cards()["offtopic"], status: "couldnt_confirm", question_n: 2, question: "Exact chloride limit for every cement?", message: "FRIDAY couldn't confirm an answer to this against its records." };
-    await mockAskRecorded(page, ["offtopic", [["session", { session_id: "a".repeat(32), new: false }], ["card", { card: c }]]]);
+    await mockAskRecorded(page, ["gold-1g", "gold-followup", "steel-compare"]);
     await page.goto("/");
-    await ask(page, "best cricket bat?");
-    await expect(page.getByTestId("verdict-card")).toHaveAttribute("data-status", "refused");
-    await expect(page.getByText("Outside what FRIDAY covers")).toBeVisible();
-    await expect(page.getByRole("tab", { name: /New answer graph ready/ })).toHaveCount(0);
-    await ask(page, "chloride?");
-    await expect(page.getByTestId("verdict-card").first()).toHaveAttribute("data-status", "couldnt_confirm");
-    await expect(page.getByText("Earlier in this conversation")).toBeVisible();
-    await shot(page, "non-answers", true);
-    await a11y(page);
+    await ask(page, "a");
+    await expect(page.getByTestId("verdict-card")).toHaveCount(1);
+    await page.getByRole("tab", { name: /Knowledge Graph/ }).click();
+    await page.getByRole("button", { name: "FRIDAY home" }).click();
+    await expect(page.getByText("Unravelling BIS")).toBeVisible();
+    await expect(page.getByText(/Cement, TMT bars and structural steel, gold hallmarking: answered/)).toHaveCount(0);
+    await page.getByRole("button", { name: /Back to your conversation · 1 question/ }).click();
+    await expect(page.getByTestId("verdict-card")).toHaveCount(1);
+    // asking from home continues the same conversation
+    await page.getByRole("button", { name: "FRIDAY home" }).click();
+    await ask(page, "b");
+    await expect(page.getByTestId("verdict-card")).toHaveCount(2);
   });
 
   test("429 shows a countdown and blocks sending until it ends", async ({ page }) => {
@@ -159,7 +171,7 @@ test.describe("Analyze", () => {
     await mockAskRecorded(page, ["gold-1g", second]);
     await page.goto("/");
     await ask(page, "a");
-    await expect(page.getByTestId("verdict-card")).toBeVisible();
+    await expect(page.getByTestId("verdict-card")).toHaveCount(1);
     await ask(page, "b");
     await expect(page.getByTestId("session-notice")).toContainText("started a new one");
   });
@@ -171,7 +183,7 @@ test.describe("Analyze", () => {
     await ask(page, "a");
     await expect(page.getByTestId("verdict-card")).toBeVisible();
     await ask(page, "b");
-    await expect(page.getByText("Earlier in this conversation")).toBeVisible();
+    await expect(page.getByTestId("verdict-card")).toHaveCount(2);
     await page.getByRole("button", { name: /History/ }).click();
     const dialog = page.getByRole("dialog", { name: "This conversation" });
     await expect(dialog.getByText("Q2")).toBeVisible();

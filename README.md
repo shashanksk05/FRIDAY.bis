@@ -13,7 +13,7 @@ BIS documents are precise but hard to use. A single answer can depend on a stand
 - **Grounded in official sources only.** Every value comes from a BIS standard, amendment, Gazette order or BIS publication, and keeps its source URL, page and clause (D-04).
 - **Whole records, not fragments.** Search runs on small pieces, but the answer step receives the complete record (every row, grade, amendment and superseding order), so no limit is lost to chunking (D-11, D-79).
 - **Every claim is checked.** Each claim in an answer cites graph nodes. Numbers, units, dates and IS / S.O. codes are compared with the stored values. Claims that don't match are removed, and if the verdict itself fails, FRIDAY says it couldn't confirm an answer instead of guessing (D-26, D-82).
-- **Reasoning you can see.** Each pipeline step streams a plain-language line as it finishes, and the Knowledge Graph tab draws only the nodes the answer used (D-17, D-76).
+- **Reasoning you can see.** Every answer lists the records behind it with document, page and clause, and the Knowledge Graph tab draws only the nodes the answer used. Each pipeline step also leaves a plain-language line in the request's trace (D-76, D-102).
 - **Layered and debuggable.** Data, preprocessing, every backend layer and the frontend run and can be inspected on their own. Every request leaves a JSON trace (D-28, D-38).
 
 ## Coverage
@@ -52,7 +52,7 @@ flowchart LR
 4. **Assemble** fetches each hit as a complete record, follows `SUPERSEDED_BY` chains to the current version, and builds the subgraph the page draws (D-76, D-79).
 5. **Answer and fact check** generate claims that cite node ids, verify each one, retry once, escalate to a stronger model if needed, and otherwise fall back to a safe card (D-81, D-82).
 
-The pipeline is a LangGraph state graph (`backend/friday/pipeline/graph.py`). The API streams each step to the page as server-sent events, then sends the card (D-84).
+The pipeline is a LangGraph state graph (`backend/friday/pipeline/graph.py`). The API streams each step as server-sent events, then sends the card (D-84). The page shows a single "finding the answer" line while it waits, then adds the card to the conversation thread (D-102).
 
 ## Measured, not assumed
 

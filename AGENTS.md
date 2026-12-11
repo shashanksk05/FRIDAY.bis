@@ -10,7 +10,7 @@ These rules come from the owner's own instructions. Follow them strictly.
 2. **Research first, then ask, then plan.** The owner asked for online research before decisions, and explicitly said "Don't plan anything" until the questions were answered. Don't write an implementation plan or code until the owner approves the step.
 3. **Don't reopen settled decisions.** Everything in `docs/01-decisions.md` is decided. Reopen one only if new evidence contradicts it, and then present the evidence and ask.
 4. **Layered and debuggable.** The owner wants "every layer of the pipeline properly separated for layer debugging": data, preprocessing, backend layers and frontend. Each layer must be runnable and inspectable on its own.
-5. **Readable for everyone.** FRIDAY is for all users, not only consumers (D-102), so don't write for, or name, one particular audience. Answers must be plain-language verdict cards, with the reasoning ("why these nodes were chosen") visible in a demo-friendly way.
+5. **Readable for everyone.** FRIDAY is for all users, not only consumers (D-103), so don't write for, or name, one particular audience. Answers must be plain-language verdict cards, with the reasoning ("why these nodes were chosen") visible in a demo-friendly way.
 6. **Never commit secrets.** The Gemini key lives only in a local `.env`, which is git-ignored. This repository is **public**.
 
 ## Where things stand (short version)

@@ -24,6 +24,7 @@ export interface AskState {
   retryAt: number | null; // epoch ms when a 429 lifts
   sessionId: string | null;
   sessionRestarted: boolean; // server said new:true although we had sent a session id
+  stopped: boolean; // the user pressed Stop on the last question
 }
 
 export const initialAsk: AskState = {
@@ -36,6 +37,7 @@ export const initialAsk: AskState = {
   retryAt: null,
   sessionId: null,
   sessionRestarted: false,
+  stopped: false,
 };
 
 export type AskAction =
@@ -72,6 +74,7 @@ export function askReducer(s: AskState, a: AskAction): AskState {
         error: null,
         retryAt: null,
         sessionRestarted: false,
+        stopped: false,
       };
     case "activity":
       return s.phase === "sending" || s.phase === "queued" || s.phase === "streaming" ? { ...s, lastActivity: a.now } : s;
@@ -116,7 +119,7 @@ export function askReducer(s: AskState, a: AskAction): AskState {
     case "ended_without_card":
       return s.phase === "done" || s.phase === "failed" ? s : { ...s, phase: "failed", error: MESSAGES.ended };
     case "stopped":
-      return { ...s, phase: "idle", steps: [], error: null };
+      return { ...s, phase: "idle", steps: [], error: null, stopped: true };
     case "rate_limit_over":
       return s.phase === "rate_limited" ? { ...s, phase: "idle", retryAt: null, error: null } : s;
     case "new_session":

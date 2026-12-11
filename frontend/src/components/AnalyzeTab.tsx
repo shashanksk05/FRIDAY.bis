@@ -1,150 +1,213 @@
-// Analyze tab (D-96, D-101). On open: only the centred teal hero (name, tagline, ask bar with examples inside);
-// the details sit below it. Once a question is asked the hero shrinks and the steps, the verdict card, earlier
-// answers and the 380 px source panel appear under it, centred.
+// Analyze tab (D-96, D-101, owner's chat change 2026-12-11). Before the first question: the centred teal hero
+// with the ask bar, and the details below. After it: one conversation thread, questions and answers one after
+// the other (oldest first), with the ask bar docked at the bottom. The retrieval steps and the side source
+// panel are not shown (owner's request).
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { ArrowDown, ArrowLeft, Info, RotateCcw, Square, X } from "lucide-react";
 import { scrollBehavior } from "@/lib/motion";
-import { useEffect, useRef, useState } from "react";
-import { ArrowDown, ChevronDown, Info, RotateCcw, X } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { isBusy } from "@/state/askMachine";
-import { useApp, type Answer } from "@/state/store";
-import { familyOfId, useKnownFamilies, useOverview } from "@/graph/useOverview";
+import { useApp } from "@/state/store";
+import { useOverview } from "@/graph/useOverview";
 import { FAM } from "@/graph/familyStyle";
 import type { Family } from "@/graph/model";
 import { AskBox } from "./AskBox";
-import { RecordDetails } from "./RecordDetails";
-import { StatusTag, VerdictCard } from "./VerdictCard";
-import { StepList } from "./StepList";
+import { VerdictCard } from "./VerdictCard";
 
 export function AnalyzeTab() {
-  const ask = useApp((s) => s.ask);
-  const answers = useApp((s) => s.answers);
-  const dispatch = useApp((s) => s.dispatch);
-  const busy = isBusy(ask.phase);
-  const latest = answers[answers.length - 1];
-  const earlier = answers.slice(0, -1).reverse();
-  const showLatest = latest && !busy && ask.phase !== "failed" ? latest : null;
-  const fresh = !answers.length && ask.phase === "idle";
-  const headingRef = useRef<HTMLDivElement>(null);
-  const resultsRef = useRef<HTMLDivElement>(null);
-  const [announce, setAnnounce] = useState("");
-
-  // when an answer lands: announce it, and move focus to it (WCAG 4.1.3)
-  const lastKey = latest?.key;
-  useEffect(() => {
-    if (!lastKey || !latest) return;
-    const c = latest.card;
-    setAnnounce(c.status === "answered" ? `Answer ready: ${c.verdict}` : `FRIDAY couldn't answer: ${c.message}`);
-    headingRef.current?.focus({ preventScroll: true });
-    headingRef.current?.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [lastKey]);
-  // when a question starts, bring the steps into view
-  useEffect(() => {
-    if (ask.phase === "sending") resultsRef.current?.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
-  }, [ask.phase]);
-
-  return (
-    <div>
-      <div className="sr-only" role="status" aria-live="polite">
-        {announce}
-      </div>
-      <Hero fresh={fresh} />
-
-      {!fresh && (
-        <div ref={resultsRef} className="mx-auto grid w-full max-w-[1200px] scroll-mt-16 grid-cols-[minmax(0,1fr)_380px] gap-8 px-8 pt-8 pb-16">
-          <div className="min-w-0 space-y-6">
-            {ask.sessionRestarted && (
-              <Notice onClose={() => dispatch({ type: "dismiss_notice" })}>
-                Your earlier conversation had expired, so FRIDAY started a new one. Follow-up questions will not see the earlier answers.
-              </Notice>
-            )}
-
-            {(ask.phase === "failed" || ask.phase === "not_ready") && ask.error && (
-              <div role="alert" className="flex items-start gap-3 rounded-[10px] border border-amber bg-amber-100 px-4 py-3" data-testid="ask-error">
-                <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-amber-text" strokeWidth={2} />
-                <div className="flex-1 text-ui text-ink">
-                  <p>{ask.error}</p>
-                  <p className="mt-1 text-meta text-muted">Your question is back in the box above. Press send to try again.</p>
-                </div>
-              </div>
-            )}
-
-            {ask.phase === "rate_limited" && ask.retryAt && <RateLimit retryAt={ask.retryAt} message={ask.error} />}
-
-            {busy && <StepList ask={ask} />}
-
-            {showLatest && (
-              <div ref={headingRef} tabIndex={-1} id={`answer-${showLatest.key}`} className="scroll-mt-16 outline-none">
-                <VerdictCard card={showLatest.card} entryKey={showLatest.key} latest />
-              </div>
-            )}
-
-            {(earlier.length > 0 || (latest && !showLatest)) && (
-              <section aria-labelledby="earlier-title" className="pt-2">
-                <h2 id="earlier-title" className="kicker mb-2">
-                  Earlier in this conversation
-                </h2>
-                <ul className="space-y-2">
-                  {(showLatest ? earlier : [...answers].reverse()).map((a) => (
-                    <EarlierAnswer key={a.key} answer={a} />
-                  ))}
-                </ul>
-              </section>
-            )}
-          </div>
-          <SourcePanel />
-        </div>
-      )}
-
+  const started = useApp((s) => s.started);
+  const home = useApp((s) => s.home);
+  const fresh = !started;
+  const showHero = fresh || home;
+  // keyed so switching between home and the thread fades instead of jumping
+  return showHero ? (
+    <div key="home" className="animate-fade-in">
+      <Hero />
       <Details />
+    </div>
+  ) : (
+    <div key="thread" className="animate-fade-in">
+      <Thread />
     </div>
   );
 }
 
-function Hero({ fresh }: { fresh: boolean }) {
+function Thread() {
+  const ask = useApp((s) => s.ask);
+  const answers = useApp((s) => s.answers);
+  const dispatch = useApp((s) => s.dispatch);
+  const busy = isBusy(ask.phase);
+  const pendingText = useApp((s) => s.pendingText);
+  const stop = useApp((s) => s.stop);
+  const [announce, setAnnounce] = useState("");
+  const pendingRef = useRef<HTMLLIElement>(null);
+  const lastKey = answers[answers.length - 1]?.key;
+
+  // a new question: show its place at the bottom of the thread
+  useLayoutEffect(() => {
+    if (ask.phase === "sending") pendingRef.current?.scrollIntoView({ behavior: scrollBehavior(), block: "end" });
+  }, [ask.phase]);
+  // its answer arrived: bring the start of that turn into view and announce it (WCAG 4.1.3)
+  useEffect(() => {
+    if (!lastKey) return;
+    const a = answers[answers.length - 1];
+    setAnnounce(a.card.status === "answered" ? `Answer ready: ${a.card.verdict}` : `FRIDAY couldn't answer: ${a.card.message}`);
+    const el = document.getElementById(`answer-${lastKey}`);
+    el?.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
+    el?.focus({ preventScroll: true });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lastKey]);
+
   return (
-    <section
-      aria-labelledby="hero-title"
-      className={cn("hero-bg on-dark relative flex flex-col items-center px-8 text-center", fresh ? "min-h-[calc(100vh-48px)] justify-center py-16" : "py-10")}
-    >
-      <div className="w-full max-w-[820px]">
-        {fresh ? (
-          <>
-            <h1 id="hero-title" className="text-[88px] leading-none font-semibold tracking-[0.14em] text-white">
-              <span className="bg-[linear-gradient(transparent_58%,rgb(224_165_38/0.9)_58%,rgb(224_165_38/0.9)_86%,transparent_86%)] px-3 [box-decoration-break:clone]">
-                FRIDAY
-              </span>
-            </h1>
-            <p className="mt-6 font-serif text-[34px] leading-tight font-semibold text-white">Unravelling BIS</p>
-            <p className="mt-3 text-[18px] leading-7 text-white/75">Ask what you want to understand about BIS.</p>
-            <p className="mx-auto mt-2 max-w-[60ch] text-ui text-white/55">
-              Cement, TMT bars and structural steel, gold hallmarking: answered from the Indian Standards and orders, every number checked
-              against the records.
-            </p>
-          </>
-        ) : (
-          <h1 id="hero-title" className="mb-4 flex items-baseline justify-center gap-3 text-white">
-            <span className="text-[26px] font-semibold tracking-[0.14em]">FRIDAY</span>
-            <span className="font-serif text-[20px] text-white/80">Unravelling BIS</span>
-          </h1>
+    <div className="flex min-h-[calc(100vh-48px)] flex-col">
+      <div className="sr-only" role="status" aria-live="polite">
+        {announce}
+      </div>
+      <ol className="mx-auto w-full max-w-[820px] flex-1 space-y-8 px-6 pt-8 pb-10" aria-label="This conversation">
+        {answers.map((a, i) => (
+          <li key={a.key} id={`answer-${a.key}`} tabIndex={-1} className="scroll-mt-16 space-y-3 outline-none">
+            <QuestionBubble n={a.card.question_n} text={a.card.question} />
+            <VerdictCard card={a.card} entryKey={a.key} latest={i === answers.length - 1 && !busy} />
+          </li>
+        ))}
+        {busy && (
+          <li ref={pendingRef} className="scroll-mt-16 space-y-3">
+            <QuestionBubble pending text={pendingText ?? undefined} />
+            <Answering queued={ask.phase === "queued"} startedAt={ask.startedAt} onStop={stop} />
+          </li>
         )}
-        <div className={fresh ? "mt-10" : ""}>
-          <AskBox compact={!fresh} />
+        {ask.stopped && ask.phase === "idle" && (
+          <li className="animate-fade-in">
+            <div role="status" className="flex items-center gap-3 rounded-[12px] border border-rule bg-surface px-4 py-3 text-ui text-ink" data-testid="stopped">
+              <Square aria-hidden className="size-3.5 fill-current text-muted" />
+              Stopped. Your question is back in the box below, ready to edit or send again.
+            </div>
+          </li>
+        )}
+        {ask.sessionRestarted && (
+          <li>
+            <Notice onClose={() => dispatch({ type: "dismiss_notice" })}>
+              Your earlier conversation had expired, so FRIDAY started a new one. Follow-up questions will not see the earlier answers.
+            </Notice>
+          </li>
+        )}
+        {(ask.phase === "failed" || ask.phase === "not_ready") && ask.error && (
+          <li>
+            <div role="alert" className="flex items-start gap-3 rounded-[12px] border border-amber bg-amber-100 px-4 py-3" data-testid="ask-error">
+              <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-amber-text" strokeWidth={2} />
+              <div className="flex-1 text-ui text-ink">
+                <p>{ask.error}</p>
+                <p className="mt-1 text-meta text-muted">Your question is back in the box below. Press send to try again.</p>
+              </div>
+            </div>
+          </li>
+        )}
+        {ask.phase === "rate_limited" && ask.retryAt && (
+          <li>
+            <RateLimit retryAt={ask.retryAt} message={ask.error} />
+          </li>
+        )}
+      </ol>
+
+      {/* the ask bar, docked at the bottom of the screen */}
+      <div className="sticky bottom-0 z-20 bg-gradient-to-t from-paper via-paper/95 to-paper/0 px-6 pt-6 pb-5">
+        <div className="mx-auto max-w-[820px]">
+          <AskBox docked />
         </div>
       </div>
-      {fresh && (
-        <a
-          href="#details"
-          onClick={(e) => {
-            e.preventDefault();
-            document.getElementById("details")?.scrollIntoView({ behavior: scrollBehavior() });
-          }}
-          className="absolute bottom-6 flex items-center gap-1.5 text-meta text-white/60 hover:text-white"
+    </div>
+  );
+}
+
+/** The user's side of a turn. Only the server's redacted question is ever shown (privacy rule). */
+/** The user's side of a turn: the typed words while waiting, then the server's cleaned-up version. */
+function QuestionBubble({ n, text, pending }: { n?: number; text?: string; pending?: boolean }) {
+  return (
+    <div className="flex animate-fade-in justify-end">
+      <div className="max-w-[80%] rounded-[18px] rounded-br-[6px] bg-brand px-4 py-2.5 text-white">
+        <div className="text-[11px] font-medium tracking-[0.04em] text-white/60 uppercase">{pending ? "You asked" : `Question ${n ?? ""}`}</div>
+        <p className="text-prose whitespace-pre-wrap">{text ?? "…"}</p>
+      </div>
+    </div>
+  );
+}
+
+/** While FRIDAY works: one calm line, no pipeline steps (owner's request). */
+function Answering({ queued, startedAt, onStop }: { queued: boolean; startedAt: number | null; onStop: () => void }) {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    const t = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(t);
+  }, []);
+  const secs = startedAt ? Math.floor((now - startedAt) / 1000) : 0;
+  return (
+    <div className="flex animate-fade-in items-center gap-3 rounded-[12px] border border-rule bg-surface px-5 py-3" data-testid="answering">
+      <span aria-hidden className="flex gap-1">
+        {[0, 1, 2].map((i) => (
+          <span key={i} className="size-2 animate-pulse-dot rounded-full bg-brand-700" style={{ animationDelay: `${i * 0.2}s` }} />
+        ))}
+      </span>
+      <p className="text-ui text-ink" role="status">
+        {queued ? "Another question is being answered. Yours is next." : "FRIDAY is finding the answer in the standards…"}
+      </p>
+      <span className="ml-auto flex items-center gap-3">
+        {secs >= 10 && (
+          <span className="ident text-meta text-muted" data-dynamic>
+            {secs} s · usually 10–30 s
+          </span>
+        )}
+        <button
+          type="button"
+          onClick={onStop}
+          className="flex h-8 items-center gap-1.5 rounded-full border border-control px-3 text-ui text-ink transition-colors hover:border-ink hover:bg-sunk"
         >
-          How FRIDAY answers
-          <ArrowDown aria-hidden className="size-4" />
-        </a>
-      )}
+          <Square aria-hidden className="size-3 fill-current" />
+          Stop
+        </button>
+      </span>
+    </div>
+  );
+}
+
+function Hero() {
+  const answers = useApp((s) => s.answers);
+  const started = useApp((s) => s.started);
+  const leaveHome = useApp((s) => s.leaveHome);
+  return (
+    <section aria-labelledby="hero-title" className="hero-bg on-dark relative flex min-h-[calc(100vh-48px)] flex-col items-center justify-center px-8 py-16 text-center">
+      <div className="w-full max-w-[820px]">
+        <h1 id="hero-title" className="text-[88px] leading-none font-semibold tracking-[0.14em] text-white">
+          <span className="bg-[linear-gradient(transparent_58%,rgb(224_165_38/0.9)_58%,rgb(224_165_38/0.9)_86%,transparent_86%)] px-3 [box-decoration-break:clone]">
+            FRIDAY
+          </span>
+        </h1>
+        <p className="mt-6 font-serif text-[34px] leading-tight font-semibold text-white">Unravelling BIS</p>
+        <p className="mt-3 text-[18px] leading-7 text-white/75">Ask what you want to understand about BIS.</p>
+        <div className="mt-10">
+          <AskBox />
+        </div>
+        {started && (
+          <button
+            type="button"
+            onClick={leaveHome}
+            className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-1.5 text-ui text-white transition-colors hover:bg-white/10"
+          >
+            <ArrowLeft aria-hidden className="size-4" />
+            Back to your conversation{answers.length > 0 ? ` · ${answers.length} ${answers.length === 1 ? "question" : "questions"}` : ""}
+          </button>
+        )}
+      </div>
+      <a
+        href="#details"
+        onClick={(e) => {
+          e.preventDefault();
+          document.getElementById("details")?.scrollIntoView({ behavior: scrollBehavior() });
+        }}
+        className="absolute bottom-6 flex items-center gap-1.5 text-meta text-white/60 hover:text-white"
+      >
+        How FRIDAY answers
+        <ArrowDown aria-hidden className="size-4" />
+      </a>
     </section>
   );
 }
@@ -213,85 +276,6 @@ function Details() {
         </div>
       </div>
     </section>
-  );
-}
-
-function EarlierAnswer({ answer }: { answer: Answer }) {
-  const [open, setOpen] = useState(false);
-  const c = answer.card;
-  return (
-    <li id={`answer-${answer.key}`} className="scroll-mt-20">
-      {open ? (
-        <div className="space-y-1">
-          <button type="button" onClick={() => setOpen(false)} className="flex items-center gap-1 text-meta text-muted hover:text-ink">
-            <ChevronDown aria-hidden className="size-4 rotate-180" /> Collapse Q{c.question_n}
-          </button>
-          <VerdictCard card={c} entryKey={answer.key} latest={false} />
-        </div>
-      ) : (
-        <button
-          type="button"
-          onClick={() => setOpen(true)}
-          aria-expanded={false}
-          className="grid w-full grid-cols-[auto_1fr_auto] items-baseline gap-x-3 rounded-[12px] border border-rule bg-surface px-4 py-3 text-left hover:border-control"
-        >
-          <span className="ident text-meta text-muted">Q{c.question_n ?? "?"}</span>
-          <span className="min-w-0">
-            <span className="block truncate text-ui text-ink">{c.question}</span>
-            <span className="mt-0.5 block truncate text-meta text-muted">{c.status === "answered" ? c.verdict : c.message}</span>
-          </span>
-          <StatusTag status={c.status} />
-        </button>
-      )}
-    </li>
-  );
-}
-
-function SourcePanel() {
-  const sel = useApp((s) => s.sourceSel);
-  const select = useApp((s) => s.selectSource);
-  const answers = useApp((s) => s.answers);
-  const known = useKnownFamilies();
-  const viewNode = sel ? answers.flatMap((a) => a.card.graph.nodes).find((n) => n.id === sel.id) : undefined;
-  return (
-    <aside aria-label="Source details" className="sticky top-[80px] max-h-[calc(100vh-112px)] self-start overflow-y-auto rounded-[12px] border border-rule bg-surface">
-      {sel ? (
-        <div className="relative p-5">
-          <button
-            type="button"
-            onClick={() => select(null)}
-            className="absolute top-3 right-3 grid size-8 place-items-center rounded-[4px] text-muted hover:bg-sunk hover:text-ink"
-            aria-label="Close source details"
-          >
-            <X className="size-4" />
-          </button>
-          <RecordDetails key={sel.id} id={sel.id} family={familyOfId(sel.id, known)} viewNode={viewNode} fallbackTitle={sel.title} />
-        </div>
-      ) : (
-        <div className="p-5">
-          <div className="kicker mb-2">Source details</div>
-          <p className="text-ui text-ink">Click a record under “Why we're sure” to see where the answer comes from.</p>
-          <dl className="mt-4 space-y-3 text-meta">
-            <div>
-              <dt className="font-medium text-ink">Document, page and clause</dt>
-              <dd className="text-muted">The official standard, amendment or order the value was taken from.</dd>
-            </div>
-            <div>
-              <dt className="font-medium text-ink">Stored values</dt>
-              <dd className="text-muted">The exact limits FRIDAY checked the answer against.</dd>
-            </div>
-            <div>
-              <dt className="font-medium text-ink">Why it's in this answer</dt>
-              <dd className="text-muted">Whether you named it, the answer used it, or it links the two.</dd>
-            </div>
-          </dl>
-          <p className="mt-4 border-t border-rule pt-3 text-meta text-muted">
-            FRIDAY is a local demo built from public BIS documents. It is not an official BIS service and can't verify a licence or HUID
-            number.
-          </p>
-        </div>
-      )}
-    </aside>
   );
 }
 

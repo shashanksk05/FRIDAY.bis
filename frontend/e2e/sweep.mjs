@@ -33,29 +33,29 @@ const SCENES = {
     mocks: async (p) => { await mockReadEndpoints(p); await mockAskControllable(p); },
     run: async (p) => { await ask(p, "Is Fe 500D better than Fe 500?"); await p.waitForFunction(() => window.__sse); await p.evaluate(() => { window.__sse.push("session", { session_id: "a".repeat(32), new: true }); window.__sse.push("queued", {}); }); await p.getByText("Yours is next").waitFor(); },
   },
-  "analyze-steps": {
+  "analyze-answering": {
     mocks: async (p) => { await mockReadEndpoints(p); await mockAskControllable(p); },
-    run: async (p) => {
-      await ask(p, "What is the minimum yield strength of Fe 500D TMT bars?");
-      await p.waitForFunction(() => window.__sse);
-      const ev = recordedEvents("steel-compare").filter(([e]) => e !== "card").slice(0, 5);
-      await p.evaluate((ev) => ev.forEach(([e, d]) => window.__sse.push(e, d)), ev);
-      await p.getByText("Step 5 of 9").waitFor();
-    },
+    run: async (p) => { await ask(p, "Is Fe 500D better than Fe 500?"); await p.waitForFunction(() => window.__sse); await p.evaluate(() => window.__sse.push("session", { session_id: "a".repeat(32), new: true })); await p.getByTestId("answering").waitFor(); },
+  },
+  "analyze-thread-pending": {
+    mocks: async (p) => { await mockReadEndpoints(p); await mockAskRecorded(p, ["gold-1g", "steel-compare"]); },
+    run: async (p) => { await ask(p, "a"); await waitCard(p); await p.waitForTimeout(300); await ask(p, "b"); await p.getByTestId("verdict-card").nth(1).waitFor(); await p.waitForTimeout(400); },
+  },
+  "analyze-pending-words": {
+    mocks: async (p) => { await mockReadEndpoints(p); await mockAskControllable(p); },
+    run: async (p) => { await ask(p, "Is Fe 500D better than Fe 500 for a two-storey house?"); await p.waitForFunction(() => window.__sse); await p.evaluate(() => window.__sse.push("session", { session_id: "a".repeat(32), new: true })); await p.getByTestId("answering").waitFor(); await p.waitForTimeout(300); },
+  },
+  "analyze-stopped": {
+    mocks: async (p) => { await mockReadEndpoints(p); await mockAskControllable(p); },
+    run: async (p) => { await ask(p, "Is Fe 500D better than Fe 500 for a two-storey house?"); await p.getByTestId("answering").waitFor(); await p.getByTestId("answering").getByRole("button", { name: "Stop" }).click(); await p.getByTestId("stopped").waitFor(); const v = await p.getByLabel("Your question").inputValue(); if (!v.includes("two-storey")) throw new Error("question not restored after Stop: " + JSON.stringify(v)); await p.waitForTimeout(300); },
+  },
+  "home-with-conversation": {
+    mocks: async (p) => { await mockReadEndpoints(p); await mockAskRecorded(p, ["gold-1g", "steel-compare"]); },
+    run: async (p) => { await ask(p, "a"); await waitCard(p); await ask(p, "b"); await p.getByTestId("verdict-card").nth(1).waitFor(); await p.getByRole("button", { name: "FRIDAY home" }).click(); await p.getByText(/Back to your conversation/).waitFor(); await p.waitForTimeout(400); },
   },
   "analyze-answered": { full: true, mocks: async (p) => { await mockReadEndpoints(p); await mockAskRecorded(p, ["gold-1g"]); }, run: async (p) => { await ask(p, "x"); await waitCard(p); } },
   "analyze-what-to-do": { full: true, mocks: async (p) => { await mockReadEndpoints(p); await mockAskRecorded(p, ["cement-buy"]); }, run: async (p) => { await ask(p, "x"); await waitCard(p); } },
   "analyze-trust-note": { full: true, mocks: async (p) => { await mockReadEndpoints(p); await mockAskRecorded(p, ["steel-compare"]); }, run: async (p) => { await ask(p, "x"); await waitCard(p); } },
-  "analyze-source-panel": {
-    full: true,
-    mocks: async (p) => { await mockReadEndpoints(p); await mockAskRecorded(p, ["steel-compare"]); },
-    run: async (p) => { await ask(p, "x"); await waitCard(p); await p.getByTestId("verdict-card").getByRole("button", { name: /Yield strength/ }).first().click(); await p.getByText("Stored values").waitFor(); },
-  },
-  "analyze-steps-open": {
-    full: true,
-    mocks: async (p) => { await mockReadEndpoints(p); await mockAskRecorded(p, ["gold-1g"]); },
-    run: async (p) => { await ask(p, "x"); await waitCard(p); await p.getByRole("button", { name: /How we checked/ }).click(); },
-  },
   "analyze-refused": { full: true, mocks: async (p) => { await mockReadEndpoints(p); await mockAskRecorded(p, ["offtopic"]); }, run: async (p) => { await ask(p, "x"); await waitCard(p); } },
   "analyze-couldnt-confirm": {
     full: true,
@@ -71,7 +71,7 @@ const SCENES = {
     mocks: async (p) => { await mockReadEndpoints(p); await mockAskRecorded(p, ["gold-1g", "gold-followup", "steel-compare"]); },
     run: async (p) => {
       for (const q of ["a", "b", "c"]) { await ask(p, q); await p.getByText(/Q\d/).first().waitFor(); await p.waitForTimeout(150); }
-      await p.getByText("Earlier in this conversation").waitFor();
+      await p.getByTestId("verdict-card").nth(2).waitFor(); await p.waitForTimeout(400);
     },
   },
   "analyze-error": {

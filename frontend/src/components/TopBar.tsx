@@ -11,6 +11,7 @@ export function TopBar() {
   const count = useApp((s) => s.answers.length);
   const setHistoryOpen = useApp((s) => s.setHistoryOpen);
   const newConversation = useApp((s) => s.newConversation);
+  const goHome = useApp((s) => s.goHome);
 
   const tabBtn = (t: Tab, label: string, marker?: boolean) => (
     <button
@@ -20,7 +21,7 @@ export function TopBar() {
       aria-selected={tab === t}
       onClick={() => setTab(t)}
       className={cn(
-        "relative flex h-12 items-center gap-2 px-1 text-ui font-medium",
+        "relative flex h-12 items-center gap-2 px-1 text-ui font-medium transition-colors duration-200 after:transition-opacity after:duration-200",
         tab === t ? "text-white after:absolute after:inset-x-0 after:bottom-0 after:h-[2px] after:bg-amber" : "text-white/70 hover:text-white",
       )}
     >
@@ -38,9 +39,15 @@ export function TopBar() {
   const ghost = "flex h-8 items-center gap-1.5 rounded-full border border-white/25 px-3 text-ui text-white hover:bg-white/10";
   return (
     <header className="on-dark sticky top-0 z-30 flex h-12 shrink-0 items-center gap-8 border-b border-white/10 bg-brand px-6">
-      <span className="text-[17px] font-semibold tracking-[0.14em] text-white">
+      <button
+        type="button"
+        onClick={goHome}
+        aria-label="FRIDAY home"
+        title="Home"
+        className="rounded-[4px] text-[17px] font-semibold tracking-[0.14em] text-white transition-opacity hover:opacity-80"
+      >
         FRIDAY
-      </span>
+      </button>
       <nav role="tablist" aria-label="Sections" className="flex items-center gap-6">
         {tabBtn("analyze", "Analyze")}
         {tabBtn("graph", "Knowledge Graph", unseen)}
