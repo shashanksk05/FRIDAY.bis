@@ -37,6 +37,9 @@ PRODUCT_ALIASES = {
 }
 
 
+QUALITY_SUFFIXES = {"a", "br", "b0", "bo", "c", "cu", "acu", "brcu", "b0cu", "ccu"}  # IS 2062 qualities (+ Cu)
+
+
 def norm(s: str) -> str:
     """'Fe 500 D' -> 'fe500d'; '22 carat' / '22 kt' -> '22k'."""
     s = s.lower().replace("carat", "k").replace("karat", "k").replace("kt", "k")
@@ -110,6 +113,12 @@ def resolve(intent, index: GraphIndex, question: str | None = None) -> Resolved:
     for written in intent.grades:
         key = norm(written)
         cands = [gid for gid, g in index.grades.items() if norm(g["code"]) == key]
+        if not cands:  # "E 250 BR", "E 350 Cu": grade + IS 2062 quality suffix (never "Fe 600S" -> Fe 600)
+            cands = [
+                gid
+                for gid, g in index.grades.items()
+                if key.startswith(norm(g["code"])) and key[len(norm(g["code"])) :] in QUALITY_SUFFIXES
+            ]
         if out.standard_ids:  # prefer grades of the standards already identified
             cands = [g for g in cands if index.grades[g]["standard_id"] in out.standard_ids] or cands
         if cands:
@@ -119,5 +128,11 @@ def resolve(intent, index: GraphIndex, question: str | None = None) -> Resolved:
                 if sid not in out.standard_ids:
                     out.standard_ids.append(sid)
         else:
-            out.unmatched_grades.append(written)
+            # a product name in the grade list ("PPC", "TMT") is a product, not an unknown grade
+            alias_hits = [isnum for isnum, aliases in PRODUCT_ALIASES.items() if key in {norm(x) for x in aliases}]
+            if alias_hits:
+                for isnum in alias_hits:
+                    out.standard_ids += [sid for sid in index.standards_for(isnum) if sid not in out.standard_ids]
+            else:
+                out.unmatched_grades.append(written)
     return out

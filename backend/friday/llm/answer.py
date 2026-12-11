@@ -34,6 +34,9 @@ contain the answer, say so in the verdict and list what is missing in not_in_dat
 Rules:
 - Every claim cites the ids (the text inside [brackets] in the context) of every line it uses, in node_ids.
 - Copy numbers and units exactly as the context gives them; do not round, convert or combine them.
+- Answer with the specific values that settle the question: state the numbers with their conditions, exclusions
+  and dates. For a comparison, give each side's value and say what the difference means.
+- Never say the data lacks something if the context has values that answer it.
 - Start the verdict with a direct answer ("Yes", "No", "It depends", or the value asked for).
 - If a line is marked "BIS guidance, not law", say it is BIS guidance.
 - If something is deferred or not enforced today, say so with the date.

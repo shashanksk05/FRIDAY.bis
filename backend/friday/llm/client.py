@@ -24,6 +24,7 @@ PRIMARY = "gemini-3.5-flash-lite"
 ESCALATION = "gemini-3.5-flash"  # thinks before answering: needs a larger token budget
 MIN_INTERVAL = {PRIMARY: 4.5, ESCALATION: 6.5}  # seconds between calls (free tier: ~15 and ~10 per minute)
 MAX_429_WAIT = 90
+SERVER_BACKOFF = (5, 15, 30)  # seconds before retrying a 5xx reply
 
 
 @dataclass
@@ -71,16 +72,20 @@ class GeminiClient:
             temperature=0,
             max_output_tokens=max_tokens,
         )
-        for _ in range(3):
+        for attempt in range(4):
             self._pace(model)
             try:
                 return self._api().models.generate_content(model=model, contents=prompt, config=config)
+            except errors.ServerError:  # 5xx, e.g. 503 "high demand": temporary, so back off and retry
+                if attempt == 3:
+                    raise
+                time.sleep(SERVER_BACKOFF[attempt])
             except errors.ClientError as e:
                 if e.code != 429 or "per day" in str(e):  # a daily cap will not clear by waiting
                     raise
                 delay = re.search(r"retry in ([\d.]+)s", str(e))
                 time.sleep(min(MAX_429_WAIT, float(delay.group(1)) + 1 if delay else 30))
-        raise RuntimeError("rate limited three times")
+        raise RuntimeError("rate limited or unavailable four times")
 
     def structured(
         self,

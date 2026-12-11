@@ -7,6 +7,7 @@ Guard questions: refused? Progress is saved after every question (resumable, quo
 from __future__ import annotations
 
 import json
+import re
 import time
 from pathlib import Path
 
@@ -19,7 +20,16 @@ def card_text(card) -> str:
     return "\n".join([card.verdict, *card.explanation, *card.what_to_do, *card.not_in_data])
 
 
+HISTORY = ("before", "earlier", "older", "previous", "previously", "used to", "was changed", "replaced", "until")
+
+
 def must_not_hit(phrase: str, text: str) -> bool:
+    """A must-not value counts only when stated as current: sentences that present it as history are ignored."""
+    current = [s for s in re.split(r"(?<=[.!?])\s+|\n", text) if not any(h in s.lower() for h in HISTORY)]
+    return _hit(phrase, "\n".join(current))
+
+
+def _hit(phrase: str, text: str) -> bool:
     nums = [n for n in phrase.replace(",", "").split() if n.replace(".", "").isdigit()]
     if nums:
         return all(find_number(n, text) for n in nums)

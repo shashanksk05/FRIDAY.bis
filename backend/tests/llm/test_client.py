@@ -47,3 +47,21 @@ def test_attempts_never_hold_the_key(monkeypatch):
     c, _ = _client([(GOOD, "STOP")], monkeypatch)
     res = c.structured("sys", "q", Intent)
     assert set(res.attempts[0]) <= {"model", "status", "ms", "finish_reason", "raw", "error"}
+
+
+def test_server_error_is_retried(monkeypatch):
+    from google.genai import errors
+
+    monkeypatch.setattr(llm, "MIN_INTERVAL", {PRIMARY: 0, ESCALATION: 0})
+    monkeypatch.setattr(llm, "SERVER_BACKOFF", (0, 0, 0))
+    calls = []
+
+    class Flaky:
+        def generate_content(self, model, contents, config):
+            calls.append(model)
+            if len(calls) < 3:
+                raise errors.ServerError(503, {"error": {"message": "high demand", "status": "UNAVAILABLE"}})
+            return SimpleNamespace(text=GOOD, candidates=[SimpleNamespace(finish_reason="STOP")])
+
+    res = GeminiClient(settings=object(), client=SimpleNamespace(models=Flaky())).structured("s", "q", Intent)
+    assert res.ok and res.model == PRIMARY and len(calls) == 3
