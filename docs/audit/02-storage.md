@@ -1,5 +1,7 @@
 # Audit 2: v2 storage and indexing
 
+> Note (2026-12-12): `reference/friday-v2-snapshot/` was removed from the working tree. Restore with `git checkout 6a8555c -- reference/`.
+
 _Subagent audit, 2026-12-10, read-only. File:line refers to `reference/friday-v2-snapshot/`._
 
 ## 1. Neo4j schema

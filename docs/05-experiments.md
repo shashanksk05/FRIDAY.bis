@@ -1,5 +1,7 @@
 # Experiments (2026-12-10, on the v2 data and code)
 
+> Note (2026-12-12): `reference/friday-v2-snapshot/` was removed from the working tree. To read the files this page cites: `git checkout 6a8555c -- reference/`.
+
 All experiments ran on the owner's old laptop (Intel i3-1005G1, CPU only) against `reference/friday-v2-snapshot/` with the in-memory store. How to rerun them: `experiments/README.md`.
 
 ## E1: First trace of one query (`probe.py`)

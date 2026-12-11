@@ -6,24 +6,36 @@ This repository is the **clean rebuild (v3)** of an earlier prototype. So far th
 
 1. An audit of the old system (v2), done by five parallel audits plus manual checks.
 2. Research into data sources, frameworks, guardrails, structured output and embeddings.
-3. 40 design decisions taken by the project owner, with the reasoning for each.
+3. 102 design decisions taken by the project owner, with the reasoning for each.
 4. Experiments on retrieval quality using the old data.
-5. The v3 skeleton: one package per pipeline layer, with the `config` and `trace` layers built, and Neo4j in Docker.
+5. The v3 system: every pipeline layer, the FastAPI backend, the React frontend and Docker for all of it.
 
 ## Running
 
-Needs Docker and [uv](https://docs.astral.sh/uv/).
+Needs [Docker](https://docs.docker.com/get-docker/) (Docker Desktop running). For development and tests also Node 24+ and [uv](https://docs.astral.sh/uv/).
 
 ```sh
-cp .env.example .env            # then fill in GEMINI_API_KEY and NEO4J_PASSWORD
-docker compose --env-file .env -f infra/docker-compose.yml up -d --wait
+git clone https://github.com/shashanksk05/FRIDAY.bis.git && cd FRIDAY.bis
+cp .env.example .env            # then fill in GEMINI_API_KEY and NEO4J_PASSWORD (the only secrets; .env is git-ignored)
+docker compose --env-file .env -f infra/docker-compose.yml up -d --build
+```
+
+Wait 1–2 minutes (the first start also downloads ~1 GB of local models), then open <http://127.0.0.1:5173>. Check with `docker ps` (neo4j, backend and frontend should say "healthy") or `curl http://127.0.0.1:8000/api/health`.
+Stop: `docker compose --env-file .env -f infra/docker-compose.yml down`. Neo4j Browser: <http://127.0.0.1:7474>.
+
+The graph data is loaded from `data/csv/` on the first start. The BIS PDFs themselves are copyrighted and are not in this repository (`data/raw/` is git-ignored), so rebuilding the CSVs from the PDFs needs the owner's downloads; running FRIDAY does not.
+
+Backend only, without Docker:
+
+```sh
+docker compose --env-file .env -f infra/docker-compose.yml up -d --wait neo4j
 cd backend
 uv sync
 uv run python -m friday.config --ping-neo4j   # where settings come from; is Neo4j up?
 uv run pytest
 ```
 
-Neo4j Browser is at <http://127.0.0.1:7474>. Every layer runs alone with `uv run python -m friday.<layer>`.
+Every layer runs alone with `uv run python -m friday.<layer>`. Frontend development and tests: see [`frontend/README.md`](frontend/README.md).
 
 ### Ask FRIDAY
 
@@ -49,13 +61,13 @@ API (full list and event format at the top of `backend/friday/api/app.py`):
 Each layer runs in its own container on the private network `friday-bis` (D-89). From the repo root:
 
 ```sh
-docker compose --env-file .env -f infra/docker-compose.yml up -d --build   # neo4j, loader (runs once), backend
+docker compose --env-file .env -f infra/docker-compose.yml up -d --build   # neo4j, loader (runs once), backend, frontend
 docker compose -f infra/docker-compose.yml logs loader                     # what the first-start load did
 docker compose -f infra/docker-compose.yml logs -f backend
 curl http://127.0.0.1:8000/api/health
 ```
 
-The first start downloads the local models (~1 GB) into the `models` volume, so the backend takes a few minutes to report healthy. The loader loads the graph only when Neo4j is empty; `docker compose -f infra/docker-compose.yml run --rm loader python -m friday.loader.boot --force` reloads it. Ports: Neo4j 127.0.0.1:7474/7687, API 127.0.0.1:8000, frontend (to come) 127.0.0.1:5173.
+The first start downloads the local models (~1 GB) into the `models` volume, so the backend takes a few minutes to report healthy. The loader loads the graph only when Neo4j is empty; `docker compose -f infra/docker-compose.yml run --rm loader python -m friday.loader.boot --force` reloads it. Ports: Neo4j 127.0.0.1:7474/7687, API 127.0.0.1:8000, **the page 127.0.0.1:5173**.
 
 ### Evaluation
 
@@ -96,7 +108,7 @@ experiments/
   README.md                   how to rerun the experiments
   scripts/                    the exact scripts used (they target the v2 code)
   data/                       eval question set and raw outputs
-reference/friday-v2-snapshot/ the v2 code and its 102-record dataset (no secrets), for reference only
+frontend/                     React page + nginx (D-91..D-102), Dockerfile, unit and Playwright tests
 ```
 
-The old v2 repository is <https://github.com/shashanksk05/FRIDAY>. The snapshot in `reference/` includes local changes that were never committed there.
+The old v2 repository is <https://github.com/shashanksk05/FRIDAY>. A snapshot of v2 (including local edits that were never committed there) was kept in `reference/` until commit `6a8555c`; to look at it: `git checkout 6a8555c -- reference/`.

@@ -1,5 +1,7 @@
 # Audit 1: v2 dataset amount and quality
 
+> Note (2026-12-12): `reference/friday-v2-snapshot/` was removed from the working tree. Restore with `git checkout 6a8555c -- reference/`.
+
 _Subagent audit, 2026-12-10, read-only. Scripts: `experiments/scripts/audit*.py`, `a4.py`. Line numbers refer to `reference/friday-v2-snapshot/backend/data/*.json`._
 
 Summary: the data is accurate where it could be checked. Its weak points are thin records, boilerplate-heavy chunks and loose IDs.

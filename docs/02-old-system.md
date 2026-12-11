@@ -1,5 +1,7 @@
 # How FRIDAY v2 works
 
+> Note (2026-12-12): `reference/friday-v2-snapshot/` was removed from the working tree. To read the files this page cites: `git checkout 6a8555c -- reference/`.
+
 The code is in `reference/friday-v2-snapshot/`: v2 HEAD `6030ad7` of <https://github.com/shashanksk05/FRIDAY> plus uncommitted local edits to README, config.py, llm.py, docker-compose.yml, requirements.txt and tests/test_core.py. File:line references in the audit docs point into this snapshot.
 
 ## 1. Stack
