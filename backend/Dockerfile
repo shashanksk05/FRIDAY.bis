@@ -32,7 +32,7 @@ RUN useradd --create-home --uid 1000 friday \
 USER friday
 
 EXPOSE 8000
-HEALTHCHECK --interval=15s --timeout=5s --start-period=180s --retries=5 \
+HEALTHCHECK --interval=15s --timeout=5s --start-period=600s --retries=5 \
     CMD python -c "import json,sys,urllib.request; sys.exit(0 if json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/health'))['ok'] else 1)"
 
 CMD ["uvicorn", "friday.api.app:app", "--host", "0.0.0.0", "--port", "8000"]

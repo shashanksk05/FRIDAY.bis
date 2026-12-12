@@ -20,7 +20,7 @@ cp .env.example .env            # then fill in GEMINI_API_KEY and NEO4J_PASSWORD
 docker compose --env-file .env -f infra/docker-compose.yml up -d --build
 ```
 
-Wait 1–2 minutes (the first start also downloads ~1 GB of local models), then open <http://127.0.0.1:5173>. Check with `docker ps` (neo4j, backend and frontend should say "healthy") or `curl http://127.0.0.1:8000/api/health`.
+Wait 1–2 minutes on a normal start, or up to about 5 minutes the very first time (it downloads ~1 GB of local models and builds the search index), then open <http://127.0.0.1:5173>. Check with `docker ps` (neo4j, backend and frontend should say "healthy") or `curl http://127.0.0.1:8000/api/health`.
 Stop: `docker compose --env-file .env -f infra/docker-compose.yml down`. Neo4j Browser: <http://127.0.0.1:7474>.
 
 The graph data is loaded from `data/csv/` on the first start. The BIS PDFs themselves are copyrighted and are not in this repository (`data/raw/` is git-ignored), so rebuilding the CSVs from the PDFs needs the owner's downloads; running FRIDAY does not.
