@@ -78,6 +78,24 @@ class RateLimiter:
             return True, 0.0
 
 
+def wait_for_neo4j(driver, tries: int = 60, pause: float = 3.0, sleep=time.sleep):
+    """Retry until Neo4j accepts connections (about 3 minutes). When Docker Desktop restarts it starts every
+    container at once and ignores depends_on, so the backend can come up before Neo4j listens on bolt; one failed
+    try used to leave the backend broken until restarted by hand. Wrong passwords fail at once, not after 3 min."""
+    from neo4j.exceptions import AuthError
+
+    for attempt in range(tries):
+        try:
+            driver.verify_connectivity()
+            return
+        except AuthError:
+            raise
+        except Exception:
+            if attempt == tries - 1:
+                raise
+            sleep(pause)
+
+
 class Runtime:
     """Everything expensive is created once at start-up: Neo4j driver, models, Gemini client."""
 
@@ -99,7 +117,7 @@ class Runtime:
 
             s = load_settings()
             self.driver = GraphDatabase.driver(s.neo4j_uri, auth=(s.neo4j_user, s.neo4j_password))
-            self.driver.verify_connectivity()
+            wait_for_neo4j(self.driver)
             self.session = self.driver.session()
             self.chain = Chain(self.session)
             self.graph = GraphView(self.driver)

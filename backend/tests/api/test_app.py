@@ -167,3 +167,45 @@ def test_traces_bounds_and_unknown_trace():
         assert c.get("/api/traces", params={"n": 1000}).status_code == 422
         r = c.get("/api/traces/nonexistent-id")
         assert r.status_code == 404 and "/" not in r.json()["detail"]
+
+
+# ---------------------------------------------------------------------------------- start-up: wait for Neo4j
+class FlakyDriver:
+    def __init__(self, fail_times, exc=None):
+        self.fail_times, self.calls, self.exc = fail_times, 0, exc
+
+    def verify_connectivity(self):
+        self.calls += 1
+        if self.calls <= self.fail_times:
+            raise self.exc or ConnectionRefusedError("neo4j still starting")
+
+
+def test_wait_for_neo4j_retries_until_it_answers():
+    from friday.api.app import wait_for_neo4j
+
+    d = FlakyDriver(fail_times=3)
+    wait_for_neo4j(d, tries=10, pause=0, sleep=lambda s: None)
+    assert d.calls == 4
+
+
+def test_wait_for_neo4j_gives_up_after_the_last_try():
+    import pytest
+
+    from friday.api.app import wait_for_neo4j
+
+    d = FlakyDriver(fail_times=99)
+    with pytest.raises(ConnectionRefusedError):
+        wait_for_neo4j(d, tries=5, pause=0, sleep=lambda s: None)
+    assert d.calls == 5
+
+
+def test_wait_for_neo4j_does_not_retry_a_wrong_password():
+    import pytest
+    from neo4j.exceptions import AuthError
+
+    from friday.api.app import wait_for_neo4j
+
+    d = FlakyDriver(fail_times=99, exc=AuthError("bad password"))
+    with pytest.raises(AuthError):
+        wait_for_neo4j(d, tries=5, pause=0, sleep=lambda s: None)
+    assert d.calls == 1
